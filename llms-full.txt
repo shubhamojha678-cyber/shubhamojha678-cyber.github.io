@@ -8,7 +8,7 @@ Hours: 12 noon–10:00 PM IST, Monday to Saturday; Sunday closed. Languages: Hin
 The chamber takes matters at Jodhpur in bail and criminal defence, property and mutation (नामांतरण), land revenue, maintenance and family law, cheque bounce, writ petitions and DRT/SARFAESI — at the Rajasthan High Court (Principal Seat, Jodhpur) and the District and Sessions Courts, Jodhpur.
 Full text of the main pages: https://shubhamojhaandassociates.com/llms-full.txt
 
-This file holds the full text of the main pages, current on 2026-11-27. Index: https://shubhamojhaandassociates.com/llms.txt
+This file holds the full text of the main pages, current on 2026-11-29. Index: https://shubhamojhaandassociates.com/llms.txt
 
 
 ---
@@ -1947,118 +1947,6 @@ Namantaran Kaise Kare Rajasthan — Dakhil Kharij Puri Process | Apna Khata
 
 ---
 
-# Stay Order in Execution Proceedings: CPC Order 21 and Order 41
-URL: https://shubhamojhaandassociates.com/articles/stay-orders-execution-proceedings-balancing-equities.html
-
-Home › Articles › Civil Law
-
-# Papers in hand? A photo of the notice, order or petition can be sent on WhatsApp to +91 70230 51275, or call the same number (Mon–Sat, 12 noon – 10 PM).
-
-Filing an appeal does not stop execution of a decree. A stay must be applied for and separately granted, either by the appellate court under Order XLI Rule 5 of the Code of Civil Procedure, 1908, or briefly by the executing court under Order XXI Rule 26. The court must be satisfied of substantial loss, no unreasonable delay, and security.
-
-At a glance
-
-An appeal by itself stays nothing — execution is not stayed by reason only of an appeal having been preferred; stay has to be separately ordered (Order XLI Rule 5(1), CPC)
- 
-The three conditions for a stay — substantial loss, an application made without unreasonable delay, and security for due performance of the decree (Order XLI Rule 5(3), CPC)
- 
-The executing court's power is a stopgap — stay for a reasonable time so the judgment-debtor can reach the decree-passing or the appellate court, and the court shall require security or impose conditions before granting it (Order XXI Rule 26, CPC)
- 
-Time to execute a decree — 12 years from when the decree or order becomes enforceable; a decree granting a perpetual injunction carries no period of limitation at all (Article 136, Limitation Act, 1963)
- 
-Time to set aside an execution sale — 60 days from the date of the sale, including on an application by the judgment-debtor (Article 127); the ground is material irregularity or fraud in publishing or conducting the sale, and substantial injury must be proved (Order XXI Rule 90)
- 
-Paying off the sale before it is confirmed — deposit five per cent of the purchase money for the auction-purchaser plus the amount specified in the sale proclamation for the decree-holder (Order XXI Rule 89); once no such application survives, the sale is confirmed and becomes absolute (Order XXI Rule 92)
- 
-Forum — the executing court decides every question of execution, discharge or satisfaction of the decree, and not a separate suit (Section 47, CPC); stay pending appeal is for the appellate court
-
-Jurisdiction. The Code of Civil Procedure, 1908 and the Limitation Act, 1963 are central statutes and apply across India. The execution practice described below is drawn from the civil courts at Jodhpur and the Rajasthan High Court, but the provisions themselves are the same in every State. Consultation by telephone and video is available for clients based outside Rajasthan; Section 30 of the Advocates Act, 1961 entitles an advocate to practise throughout India.
-
-In October 2025, the Supreme Court in Lifestyle Equities C.V. v. Amazon Technologies Inc. (2025 INSC 1190) did something that practitioners had long needed — it laid down, in one place, a comprehensive set of principles governing when appellate courts should grant stay of execution of a decree. The bench of Justices J.B. Pardiwala and K.V. Viswanathan made clear that deposit of the decretal amount is not a mandatory precondition for stay, but equally, that unconditional stay — without any deposit or security — is reserved for genuinely exceptional cases where the decree is "egregiously perverse" or "riddled with patent illegalities." The judgment is now the starting point for any serious discussion on stay in execution proceedings.
-
-But to appreciate why this clarity matters, one needs to understand the daily reality of execution courts. A decree, once passed, is only as good as its enforcement. And in Indian litigation, there is an old and deeply frustrating truth: winning the suit is half the battle; executing the decree is the other half. Stay applications are where judgment-debtors make their last stand, and where decree-holders risk watching their hard-won rights dissolve into years of further delay.
-
-## The statutory architecture
-
-The Code of Civil Procedure, 1908, provides two distinct forums for seeking stay of execution. The first is the executing court itself, under Order XXI Rules 26 to 29. The second — and far more commonly invoked — is the appellate court, under Order XLI Rule 5.
-
-Order XXI Rule 26 empowers the executing court to stay execution for a "reasonable time" to allow the judgment-debtor to approach the decree-passing court or the appellate court for a stay order. But this is a limited, interim power. The executing court must require the judgment-debtor to furnish security or fulfil conditions before granting even this temporary reprieve. Rule 29 adds a further ground: where a suit is pending between the same parties, the executing court may stay execution on such terms as it thinks fit. If the decree is for payment of money and the court grants stay without requiring security, it must record its reasons — a safeguard against casual orders that leave decree-holders unprotected.
-
-Order XLI Rule 5 is the principal provision. When an appeal is filed against a decree, the appellate court may order stay of execution. Sub-rule (3) requires the court to record "sufficient cause" supported by cogent and adequate reasons. The provision contemplates that security or deposit may be required — but as Lifestyle Equities now confirms, this is not mandatory in every case.
-
-Section 47 of the CPC sits alongside these provisions. It requires the executing court to determine all questions arising between the parties regarding execution, discharge, or satisfaction of the decree. The executing court cannot go beyond the decree or rewrite its terms. But it can — and must — examine whether the decree is a nullity, whether conditions precedent for execution are satisfied, and whether circumstances have changed since the decree was passed.
-
-## The three-factor test
-
-The Supreme Court in Lifestyle Equities distilled the governing test for stay under Order XLI Rule 5(3) into three factors. First, whether the applicant would suffer substantial loss if stay is not granted. Second, whether the application has been made without unreasonable delay. And third, whether the applicant has offered security for due performance of the decree.
-
-These are not new factors — they are embedded in the text of the rule itself. But the Court's contribution was in clarifying the weight each factor carries. Substantial loss is not merely financial inconvenience. It must be loss that is difficult or impossible to reverse — demolition of a structure, dispossession from a family home, forced sale of a business as a going concern. The time factor cuts both ways: an applicant who sleeps on their rights for months before seeking stay weakens their claim, but a judgment-debtor who applies promptly demonstrates genuine apprehension of irreparable harm.
-
-Security is where the real balancing happens. For money decrees, the default expectation is that the judgment-debtor will deposit some amount or furnish a bank guarantee. The Court held that unconditional stay — no deposit, no security — demands a "high threshold." It is available only where the decree is facially untenable or involves exceptional circumstances. In all other cases, the court should calibrate the security requirement to the facts: full deposit, partial deposit, security over immovable property, or a combination.
-
-## Money decrees versus property decrees
-
-The distinction matters. In a money decree, if the judgment-debtor deposits the amount with the court, the decree-holder's interest is substantially protected — the money earns interest, and if the appeal fails, disbursement is straightforward. The harm from premature execution is that the judgment-debtor parts with money that may never be recovered if the appeal succeeds. Courts therefore tend to require deposit but allow stay upon deposit.
-
-Property decrees are harder. A decree for possession of immovable property, once executed, creates facts on the ground — occupation, construction, alteration — that are difficult to reverse. Conversely, if stay is granted and the appeal takes five years (as appeals routinely do), the decree-holder is denied possession of property that a court has already adjudicated to be rightfully theirs. In our practice at the Jodhpur bench, we routinely see cases where agricultural land remains in the judgment-debtor's possession for years after a decree, with the decree-holder unable to cultivate or develop it.
-
-The Supreme Court in Periyammal v. V. Rajamani (2025 INSC 329) addressed this imbalance directly. The bench of Justices Pardiwala and Pankaj Mithal directed High Courts to ensure that pending execution petitions are disposed of within six months. This is a striking directive. It signals that the Supreme Court is no longer willing to tolerate the gap between decree and execution — and that stay applications must be decided on merit, not left to languish on the board.
-
-## The end of automatic lapse
-
-One of the most significant developments — often overlooked in discussions about execution — is the Constitution Bench decision in High Court Bar Association, Allahabad v. State of U.P. (2024 INSC 150). A five-judge bench led by the then Chief Justice overruled Asian Resurfacing of Road Agency v. CBI (2018) 16 SCC 299, which had mandated that stay orders automatically lapse after six months if the matter is not heard.
-
-The Asian Resurfacing rule had created chaos. Stay orders granted by High Courts in execution-related appeals would vanish overnight — not because the court reconsidered the equities, but because the six-month clock had run out. Decree-holders would rush to execute, judgment-debtors would rush to get fresh stay, and the cycle repeated. The Constitution Bench held that this was impermissible. An interim order can only end by disposal of the main case or by a judicial order vacating it after hearing the parties. No automatic guillotine.
-
-For execution proceedings, this has a direct practical consequence. Once a stay of execution is granted by an appellate court, it continues until the appeal is heard — unless the decree-holder moves for vacation of stay and persuades the court that circumstances have changed. This places a premium on the initial stay order being correctly decided, because it will likely endure for the life of the appeal.
-
-## Rajasthan-specific considerations
-
-Practitioners before the Rajasthan High Court should note a significant procedural clarification from 2025. A single-judge bench clarified that orders under Section 47 CPC, when read with Order XXI Rules 58, 97, and 99 (relating to claims by third parties and resistance to execution), are treated as "decrees" and are therefore appealable under Section 96 CPC. All other Section 47 orders — such as those deciding questions of adjustment or satisfaction — are not appealable and must be challenged by way of revision. This distinction determines the remedy available and, consequently, whether stay can be sought under Order XLI Rule 5 (in appeal) or only under the revisional jurisdiction of the High Court under Section 115 CPC.
-
-The Rajasthan High Court has also affirmed, in a 2025 civil revision, that a prohibitory injunction decree can be executed through restoration of possession under Order XXI Rule 32(5). Where the judgment-debtor violates the injunction by unlawful dispossession, the decree-holder need not resort to contempt proceedings alone — execution is an equally valid and often more effective remedy. This is particularly relevant in land disputes across Rajasthan, where khatedar (recorded tenant) rights, khasra-khatauni entries, and physical possession often diverge, and where injunction decrees are the primary shield against encroachment.
-
-## The anti-delay imperative
-
-The current judicial mood is unmistakably hostile to delay in execution. The Supreme Court in M/s Shree Chamundi Mopeds Ltd. v. Church of South India Trust Association (2024) held that delay alone does not nullify the enforceability of a decree, and that estoppel cannot be used to bar enforcement of a valid, final decree. The message is consistent across recent judgments: a decree-holder has a vested right in the fruits of the decree, and the court's duty is to ensure those fruits are delivered.
-
-Stay applications, therefore, must be genuinely meritorious. The judgment-debtor who files a stay application as a matter of course — without demonstrating substantial loss, without offering security, without showing that the decree suffers from any legal infirmity — is unlikely to find a sympathetic hearing. Courts are increasingly requiring detailed affidavits setting out specific, tangible harm, not boilerplate assertions of "irreparable injury."
-
-## Practical guidance
-
-For decree-holders, the key is not to be passive. Once a decree is passed, move for execution promptly. If the judgment-debtor seeks stay, oppose it vigorously and insist on adequate security. If stay is granted without conditions, move for vacation of stay with evidence of changed circumstances or the judgment-debtor's ability to pay. The Periyammal directive gives decree-holders a powerful argument: the executing court is now expected to dispose of execution within six months, and stay applications should not be used to circumvent this timeline.
-
-For judgment-debtors, the advice is equally clear. File the stay application without delay. Offer security — even if partial — because courts view the willingness to secure the decree as evidence of good faith. Focus on demonstrating that the appeal raises substantial questions of law or fact, and that execution would cause harm that cannot be undone if the appeal succeeds. A judgment-debtor who offers to deposit fifty per cent of the decretal amount or to furnish a bank guarantee is far more likely to obtain stay than one who offers nothing and argues that the decree is wrong.
-
-Stay orders in execution proceedings are not about defeating decrees. They are about preserving the subject matter of the appeal so that justice, when it is finally done, can be effective. The recent Supreme Court judgments have drawn these lines with unusual clarity. The task for practitioners — and for the courts in Rajasthan and elsewhere — is to apply them with discipline.
-
-Execution and the appeal against the decree often lie in different courts. For matters at Jodhpur, the forums are set out on the page on which court in Jodhpur hears which matter.
-
-A secured creditor enforcing its own security is on a different track altogether: under Section 13(1) of the SARFAESI Act that enforcement proceeds without the intervention of court or tribunal, and Section 34 keeps the civil court out of any matter the Debts Recovery Tribunal is empowered to determine, so there is no execution court to ask for a stay. That route, stage by stage, is set out on the page on a bank notice under SARFAESI at Jodhpur.
-
-The above is general legal information based on Indian law as of April 2026, and should not be taken as legal advice on any specific matter. For guidance on your case, please consult an advocate. — Shubham Ojha & Associates
-
-Related Articles
-
-Civil Remedies
- 
-When Can You File a Writ Petition? Understanding Articles 226 & 227
-
-Property
- 
-Property Disputes in Rajasthan: Partition, Title and the Revenue Courts
-
-Property
- 
-Tenant Eviction in Rajasthan: Grounds and Procedure Under the Rent Control Act
-
-As per the Bar Council of India rules, advocates are not permitted to solicit work or advertise. By visiting this site you acknowledge that you are seeking information on your own initiative and there has been no solicitation, advertisement or inducement by the firm or its members.
-
-📞 Call
- 💬 WhatsApp
-
----
-
 # SARFAESI धारा 13(2) नोटिस: 60 दिन की मियाद, कब्ज़ा और DRT
 URL: https://shubhamojhaandassociates.com/articles/sarfaesi-notice-section-13-drt-rajasthan-hi.html
 
@@ -2193,6 +2081,237 @@ DRT में stay के लिए कितने दिन के भीत�
 चेक बाउंस — धारा 138 NI Act की पूरी जानकारी
  राजस्व विधि
 राजस्थान में भू-राजस्व विधि: नामांतरण, खसरा एवं राजस्व न्यायालय
+
+बार काउंसिल ऑफ इंडिया सूचना: यह वेबसाइट केवल सूचना हेतु है और इसे विधिक परामर्श नहीं माना जाए। इस वेबसाइट को देखने मात्र से अधिवक्ता-मुवक्किल संबंध स्थापित नहीं होता।
+
+📞 Call Now
+ 💬 WhatsApp
+
+---
+
+# Stay Order in Execution Proceedings: CPC Order 21 and Order 41
+URL: https://shubhamojhaandassociates.com/articles/stay-orders-execution-proceedings-balancing-equities.html
+
+Home › Articles › Civil Law
+
+# Papers in hand? A photo of the notice, order or petition can be sent on WhatsApp to +91 70230 51275, or call the same number (Mon–Sat, 12 noon – 10 PM).
+
+Filing an appeal does not stop execution of a decree. A stay must be applied for and separately granted, either by the appellate court under Order XLI Rule 5 of the Code of Civil Procedure, 1908, or briefly by the executing court under Order XXI Rule 26. The court must be satisfied of substantial loss, no unreasonable delay, and security.
+
+At a glance
+
+An appeal by itself stays nothing — execution is not stayed by reason only of an appeal having been preferred; stay has to be separately ordered (Order XLI Rule 5(1), CPC)
+ 
+The three conditions for a stay — substantial loss, an application made without unreasonable delay, and security for due performance of the decree (Order XLI Rule 5(3), CPC)
+ 
+The executing court's power is a stopgap — stay for a reasonable time so the judgment-debtor can reach the decree-passing or the appellate court, and the court shall require security or impose conditions before granting it (Order XXI Rule 26, CPC)
+ 
+Time to execute a decree — 12 years from when the decree or order becomes enforceable; a decree granting a perpetual injunction carries no period of limitation at all (Article 136, Limitation Act, 1963)
+ 
+Time to set aside an execution sale — 60 days from the date of the sale, including on an application by the judgment-debtor (Article 127); the ground is material irregularity or fraud in publishing or conducting the sale, and substantial injury must be proved (Order XXI Rule 90)
+ 
+Paying off the sale before it is confirmed — deposit five per cent of the purchase money for the auction-purchaser plus the amount specified in the sale proclamation for the decree-holder (Order XXI Rule 89); once no such application survives, the sale is confirmed and becomes absolute (Order XXI Rule 92)
+ 
+Forum — the executing court decides every question of execution, discharge or satisfaction of the decree, and not a separate suit (Section 47, CPC); stay pending appeal is for the appellate court
+
+Jurisdiction. The Code of Civil Procedure, 1908 and the Limitation Act, 1963 are central statutes and apply across India. The execution practice described below is drawn from the civil courts at Jodhpur and the Rajasthan High Court, but the provisions themselves are the same in every State. Consultation by telephone and video is available for clients based outside Rajasthan; Section 30 of the Advocates Act, 1961 entitles an advocate to practise throughout India.
+
+In October 2025, the Supreme Court in Lifestyle Equities C.V. v. Amazon Technologies Inc. (2025 INSC 1190) did something that practitioners had long needed — it laid down, in one place, a comprehensive set of principles governing when appellate courts should grant stay of execution of a decree. The bench of Justices J.B. Pardiwala and K.V. Viswanathan made clear that deposit of the decretal amount is not a mandatory precondition for stay, but equally, that unconditional stay — without any deposit or security — is reserved for genuinely exceptional cases where the decree is "egregiously perverse" or "riddled with patent illegalities." The judgment is now the starting point for any serious discussion on stay in execution proceedings.
+
+But to appreciate why this clarity matters, one needs to understand the daily reality of execution courts. A decree, once passed, is only as good as its enforcement. And in Indian litigation, there is an old and deeply frustrating truth: winning the suit is half the battle; executing the decree is the other half. Stay applications are where judgment-debtors make their last stand, and where decree-holders risk watching their hard-won rights dissolve into years of further delay.
+
+## The statutory architecture
+
+The Code of Civil Procedure, 1908, provides two distinct forums for seeking stay of execution. The first is the executing court itself, under Order XXI Rules 26 to 29. The second — and far more commonly invoked — is the appellate court, under Order XLI Rule 5.
+
+Order XXI Rule 26 empowers the executing court to stay execution for a "reasonable time" to allow the judgment-debtor to approach the decree-passing court or the appellate court for a stay order. But this is a limited, interim power. The executing court must require the judgment-debtor to furnish security or fulfil conditions before granting even this temporary reprieve. Rule 29 adds a further ground: where a suit is pending between the same parties, the executing court may stay execution on such terms as it thinks fit. If the decree is for payment of money and the court grants stay without requiring security, it must record its reasons — a safeguard against casual orders that leave decree-holders unprotected.
+
+Order XLI Rule 5 is the principal provision. When an appeal is filed against a decree, the appellate court may order stay of execution. Sub-rule (3) requires the court to record "sufficient cause" supported by cogent and adequate reasons. The provision contemplates that security or deposit may be required — but as Lifestyle Equities now confirms, this is not mandatory in every case.
+
+Section 47 of the CPC sits alongside these provisions. It requires the executing court to determine all questions arising between the parties regarding execution, discharge, or satisfaction of the decree. The executing court cannot go beyond the decree or rewrite its terms. But it can — and must — examine whether the decree is a nullity, whether conditions precedent for execution are satisfied, and whether circumstances have changed since the decree was passed.
+
+## The three-factor test
+
+The Supreme Court in Lifestyle Equities distilled the governing test for stay under Order XLI Rule 5(3) into three factors. First, whether the applicant would suffer substantial loss if stay is not granted. Second, whether the application has been made without unreasonable delay. And third, whether the applicant has offered security for due performance of the decree.
+
+These are not new factors — they are embedded in the text of the rule itself. But the Court's contribution was in clarifying the weight each factor carries. Substantial loss is not merely financial inconvenience. It must be loss that is difficult or impossible to reverse — demolition of a structure, dispossession from a family home, forced sale of a business as a going concern. The time factor cuts both ways: an applicant who sleeps on their rights for months before seeking stay weakens their claim, but a judgment-debtor who applies promptly demonstrates genuine apprehension of irreparable harm.
+
+Security is where the real balancing happens. For money decrees, the default expectation is that the judgment-debtor will deposit some amount or furnish a bank guarantee. The Court held that unconditional stay — no deposit, no security — demands a "high threshold." It is available only where the decree is facially untenable or involves exceptional circumstances. In all other cases, the court should calibrate the security requirement to the facts: full deposit, partial deposit, security over immovable property, or a combination.
+
+## Stay of a decree while the appeal is pending: Order 41 Rule 5
+
+The practitioner's question is rarely whether a stay is possible. It is which court to ask, on what day, and what has to be in hand when the asking is done. Order XLI Rule 5 answers all three, and it repays reading sub-rule by sub-rule rather than as a single proposition.
+
+Sub-rule (2) is the one most often missed. Where an application for stay of execution of an appealable decree is made before the expiration of the time allowed for appealing, the court which passed the decree may itself order execution to be stayed on sufficient cause being shown. So between pronouncement of the decree and the last day of limitation for the appeal, the trial court at Jodhpur is a competent forum for a stay, and it is usually the nearer one. That window closes when limitation closes. After it, only the appellate court can act under sub-rule (1).
+
+Whichever of the two courts is moved, sub-rule (3) binds it in the same terms: no order for stay shall be made under sub-rule (1) or sub-rule (2) unless the court is satisfied that substantial loss may result to the applicant unless the order is made, that the application has been made without unreasonable delay, and that security has been given for the due performance of such decree or order as may ultimately be binding on the applicant. Sub-rule (4) permits an ex parte order for stay pending the hearing of the application, but it does so expressly "subject to the provisions of sub-rule (3)". An ex parte stay is therefore not a relaxation of the three satisfactions; it is the same order made urgently.
+
+For money decrees the Code adds a hard edge. Rule 1(3) of the same Order provides that where the appeal is against a decree for payment of money, the appellant shall, within such time as the appellate court may allow, deposit the amount disputed in the appeal or furnish such security in respect of it as the court thinks fit. Rule 5(5) then states that notwithstanding anything in the foregoing sub-rules, where the appellant fails to make that deposit or furnish that security, the court shall not make an order staying execution. This is consistent with what Lifestyle Equities held: no deposit is a mandatory precondition for the court to consider a stay, but once the court has fixed the amount and the time under Rule 1(3), compliance stops being a matter for negotiation. A judgment-debtor who treats that direction as an opening offer loses the stay by operation of Rule 5(5), and not on the merits.
+
+Two further sub-provisions decide outcomes on the ground. The Explanation to Rule 5(1) provides that an appellate court's stay order takes effect from the date it is communicated to the court of first instance, but that pending receipt of the order, an affidavit sworn by the appellant on his personal knowledge stating that a stay has been granted shall be acted upon by the court of first instance. In practice the certified copy takes days to travel while an attachment or a sale date does not wait, and that affidavit is what holds the position in the execution court in the interval. Rule 6(2) is stronger still: where an order has been made for the sale of immovable property in execution and an appeal from the decree is pending, the sale shall, on the application of the judgment-debtor to the court which made that order, be stayed on such terms as to security or otherwise as that court thinks fit until the appeal is disposed of. The obligation is expressed as "shall", and the application goes to the court that ordered the sale. Rule 6(1) is its counterweight for the decree-holder: where execution of a decree under appeal has been ordered, the court which passed the decree shall require security for restitution of any property taken in execution, or for payment of its value.
+
+One trap closes the subject. Where the appeal is filed after limitation and is accompanied by an application for condonation of delay, Rule 3A(3) forbids the court from making any order for stay of execution of the decree so long as it has not, after the hearing under Rule 11, decided to hear the appeal. A late appeal therefore buys no protection at all until the delay itself has been dealt with, and execution continues meanwhile.
+
+## Money decrees versus property decrees
+
+The distinction matters. In a money decree, if the judgment-debtor deposits the amount with the court, the decree-holder's interest is substantially protected — the money earns interest, and if the appeal fails, disbursement is straightforward. The harm from premature execution is that the judgment-debtor parts with money that may never be recovered if the appeal succeeds. Courts therefore tend to require deposit but allow stay upon deposit.
+
+Property decrees are harder. A decree for possession of immovable property, once executed, creates facts on the ground — occupation, construction, alteration — that are difficult to reverse. Conversely, if stay is granted and the appeal takes five years (as appeals routinely do), the decree-holder is denied possession of property that a court has already adjudicated to be rightfully theirs. In our practice at the Jodhpur bench, we routinely see cases where agricultural land remains in the judgment-debtor's possession for years after a decree, with the decree-holder unable to cultivate or develop it.
+
+The Supreme Court in Periyammal v. V. Rajamani (2025 INSC 329) addressed this imbalance directly. The bench of Justices Pardiwala and Pankaj Mithal directed High Courts to ensure that pending execution petitions are disposed of within six months. This is a striking directive. It signals that the Supreme Court is no longer willing to tolerate the gap between decree and execution — and that stay applications must be decided on merit, not left to languish on the board.
+
+## The end of automatic lapse
+
+One of the most significant developments — often overlooked in discussions about execution — is the Constitution Bench decision in High Court Bar Association, Allahabad v. State of U.P. (2024 INSC 150). A five-judge bench led by the then Chief Justice overruled Asian Resurfacing of Road Agency v. CBI (2018) 16 SCC 299, which had mandated that stay orders automatically lapse after six months if the matter is not heard.
+
+The Asian Resurfacing rule had created chaos. Stay orders granted by High Courts in execution-related appeals would vanish overnight — not because the court reconsidered the equities, but because the six-month clock had run out. Decree-holders would rush to execute, judgment-debtors would rush to get fresh stay, and the cycle repeated. The Constitution Bench held that this was impermissible. An interim order can only end by disposal of the main case or by a judicial order vacating it after hearing the parties. No automatic guillotine.
+
+For execution proceedings, this has a direct practical consequence. Once a stay of execution is granted by an appellate court, it continues until the appeal is heard — unless the decree-holder moves for vacation of stay and persuades the court that circumstances have changed. This places a premium on the initial stay order being correctly decided, because it will likely endure for the life of the appeal.
+
+## Rajasthan-specific considerations
+
+Practitioners before the Rajasthan High Court should note a significant procedural clarification from 2025. A single-judge bench clarified that orders under Section 47 CPC, when read with Order XXI Rules 58, 97, and 99 (relating to claims by third parties and resistance to execution), are treated as "decrees" and are therefore appealable under Section 96 CPC. All other Section 47 orders — such as those deciding questions of adjustment or satisfaction — are not appealable and must be challenged by way of revision. This distinction determines the remedy available and, consequently, whether stay can be sought under Order XLI Rule 5 (in appeal) or only under the revisional jurisdiction of the High Court under Section 115 CPC.
+
+The Rajasthan High Court has also affirmed, in a 2025 civil revision, that a prohibitory injunction decree can be executed through restoration of possession under Order XXI Rule 32(5). Where the judgment-debtor violates the injunction by unlawful dispossession, the decree-holder need not resort to contempt proceedings alone — execution is an equally valid and often more effective remedy. This is particularly relevant in land disputes across Rajasthan, where khatedar (recorded tenant) rights, khasra-khatauni entries, and physical possession often diverge, and where injunction decrees are the primary shield against encroachment.
+
+## At the Rajasthan High Court, Jodhpur: the stay application goes with the appeal
+
+Stay of execution is not a standalone proceeding. It is an incident of an appeal, which means the first decision is which appeal is competent, and the stay application is drawn to match it.
+
+A first appeal lies under Section 96 from every decree passed by a court exercising original jurisdiction, including a decree passed ex parte; no appeal lies from a consent decree under Section 96(3), and Section 96(4) bars an appeal except on a question of law from a decree in a suit of Small Cause nature where the value of the subject-matter does not exceed ten thousand rupees. A second appeal lies to the High Court under Section 100 from an appellate decree, but only if the Court is satisfied that the case involves a substantial question of law, and Section 100(3) requires the memorandum itself to state that question precisely. A civil miscellaneous appeal lies under Section 104 read with Order XLIII Rule 1 against the orders that rule lists, and in execution and property matters at this Bench three of its clauses do most of the work: clause (r) for orders under Order XXXIX Rules 1, 2, 2A, 4 or 10, which is the route for temporary injunction orders; clause (d) for an order rejecting an application to set aside an ex parte decree; and clause (j) for an order under Order XXI Rule 72 or Rule 92 setting aside or refusing to set aside a sale.
+
+The stay power travels with each of them, and it does so by two bridges in the Code rather than by analogy. Section 108 applies the provisions of Part VII relating to appeals from original decrees, so far as may be, to appeals from appellate decrees and to appeals from orders. Order XLIII Rule 2 says the same thing from the other side: the rules of Order XLI apply, so far as may be, to appeals from orders. The consequence is that the three satisfactions of Rule 5(3) govern a stay application in a second appeal and in a civil miscellaneous appeal exactly as they govern one in a first appeal. Order XLI Rule 8 completes the set by making the powers under Rules 5 and 6 exercisable where the appeal is or may be preferred not from the decree but from an order made in execution of that decree, which is the provision that matters once a Section 47 order has been held appealable on the reasoning set out above.
+
+What goes on the file with the application follows from Rule 5(3) rather than from habit. Rule 1(1) requires the memorandum of appeal to be accompanied by a copy of the judgment, and the decree appealed from is what fixes exactly what is being executed. Substantial loss under clause (a) then has to be shown from the stage execution has actually reached, so the execution court's own record is what proves it: the notice issued to the judgment-debtor, the attachment order, the warrant of delivery of possession, or the sale proclamation and the date fixed for sale. An application that recites irreparable injury without annexing the step that threatens it invites the answer that nothing is imminent. Clause (b) is answered by dates, so the application should state when the decree was passed, when its copy was obtained, and when the execution step came to the appellant's knowledge. Clause (c) is answered by an offer, and an offer that is specific and already arranged carries further than a general undertaking to furnish security if directed. Where the decree is for money, the appellant should come to the first hearing ready for a direction under Rule 1(3), because Rule 5(5) will otherwise shut the stay out.
+
+In practice the stay application is moved along with the memorandum and is listed with the appeal when it first reaches the board for admission. Because an interim order no longer lapses by efflux of time after High Court Bar Association, Allahabad, what the bench records on that first day frequently governs the whole life of the appeal. That is an argument for preparing the stay application as carefully as the grounds of appeal, and for not leaving it to be filed later as an afterthought.
+
+## The anti-delay imperative
+
+The current judicial mood is unmistakably hostile to delay in execution. The Supreme Court in M/s Shree Chamundi Mopeds Ltd. v. Church of South India Trust Association (2024) held that delay alone does not nullify the enforceability of a decree, and that estoppel cannot be used to bar enforcement of a valid, final decree. The message is consistent across recent judgments: a decree-holder has a vested right in the fruits of the decree, and the court's duty is to ensure those fruits are delivered.
+
+Stay applications, therefore, must be genuinely meritorious. The judgment-debtor who files a stay application as a matter of course — without demonstrating substantial loss, without offering security, without showing that the decree suffers from any legal infirmity — is unlikely to find a sympathetic hearing. Courts are increasingly requiring detailed affidavits setting out specific, tangible harm, not boilerplate assertions of "irreparable injury."
+
+## Practical guidance
+
+For decree-holders, the key is not to be passive. Once a decree is passed, move for execution promptly. If the judgment-debtor seeks stay, oppose it vigorously and insist on adequate security. If stay is granted without conditions, move for vacation of stay with evidence of changed circumstances or the judgment-debtor's ability to pay. The Periyammal directive gives decree-holders a powerful argument: the executing court is now expected to dispose of execution within six months, and stay applications should not be used to circumvent this timeline.
+
+For judgment-debtors, the advice is equally clear. File the stay application without delay. Offer security — even if partial — because courts view the willingness to secure the decree as evidence of good faith. Focus on demonstrating that the appeal raises substantial questions of law or fact, and that execution would cause harm that cannot be undone if the appeal succeeds. A judgment-debtor who offers to deposit fifty per cent of the decretal amount or to furnish a bank guarantee is far more likely to obtain stay than one who offers nothing and argues that the decree is wrong.
+
+Stay orders in execution proceedings are not about defeating decrees. They are about preserving the subject matter of the appeal so that justice, when it is finally done, can be effective. The recent Supreme Court judgments have drawn these lines with unusual clarity. The task for practitioners — and for the courts in Rajasthan and elsewhere — is to apply them with discipline.
+
+Execution and the appeal against the decree often lie in different courts. For matters at Jodhpur, the forums are set out on the page on which court in Jodhpur hears which matter.
+
+A secured creditor enforcing its own security is on a different track altogether: under Section 13(1) of the SARFAESI Act that enforcement proceeds without the intervention of court or tribunal, and Section 34 keeps the civil court out of any matter the Debts Recovery Tribunal is empowered to determine, so there is no execution court to ask for a stay. That route, stage by stage, is set out on the page on a bank notice under SARFAESI at Jodhpur.
+
+Frequently asked questions
+
+Does filing an appeal automatically stop execution of the decree?
+No, and this is the most expensive misunderstanding in execution practice. Order XLI Rule 5(1) of the Code of Civil Procedure, 1908 states that an appeal shall not operate as a stay of proceedings under the decree, and that execution shall not be stayed by reason only of an appeal having been preferred. A separate stay application has to be moved and separately granted. Until that happens the decree-holder is entitled to press execution, which is why a judgment-debtor who files the appeal but leaves the stay application for later frequently finds an attachment already ordered by the time he returns to court.
+
+How long does a decree-holder have to execute a decree?
+Twelve years, under Article 136 of the Limitation Act, 1963, counted from the date on which the decree or order becomes enforceable. Where the decree or a subsequent order directs payment of money or delivery of property at a certain date or at recurring periods, time runs from the default in respect of which execution is sought. One decree is outside limitation altogether: the proviso to Article 136 says that an application to enforce a decree granting a perpetual injunction is not subject to any period of limitation.
+
+My property has been auctioned in execution. How long do I have to challenge the sale?
+Sixty days from the date of the sale, under Article 127 of the Limitation Act, 1963, and the article expressly covers an application made by the judgment-debtor himself. The ground available under Order XXI Rule 90 CPC is material irregularity or fraud in publishing or conducting the sale. Two limits inside that rule decide most of these applications: Rule 90(2) requires the applicant to prove on facts that he sustained substantial injury by reason of the irregularity or fraud, and Rule 90(3) shuts out any ground that could have been taken on or before the date the sale proclamation was drawn up. The Explanation adds that a mere absence of, or defect in, attachment is not by itself a ground.
+
+Can the auction sale be stopped by simply paying the money?
+It can, provided the applicant moves before the sale is confirmed. Order XXI Rule 89 CPC lets a person claiming an interest in the property have the sale set aside by depositing in court five per cent of the purchase money for payment to the auction-purchaser, together with the amount specified in the sale proclamation as that for the recovery of which the sale was ordered, less anything the decree-holder has received since. Rule 89 and Rule 90 cannot be run in parallel: Rule 89(2) bars a person who has applied under Rule 90 from prosecuting a Rule 89 application unless he withdraws the earlier one. Once no such application survives, the court confirms the sale under Rule 92 and the sale becomes absolute.
+
+Can a separate suit be filed to challenge the way a decree is being executed?
+No. Section 47(1) of the Code of Civil Procedure, 1908 requires that all questions arising between the parties to the suit in which the decree was passed, or their representatives, and relating to the execution, discharge or satisfaction of the decree, shall be determined by the court executing the decree and not by a separate suit. In the civil courts at Jodhpur this is where execution objections are in fact fought, by application in the execution court itself. A fresh suit raising the same grievance ordinarily meets an objection under Section 47 at the threshold and adds a round of litigation without advancing the point.
+
+The above is general legal information based on Indian law as of April 2026, and should not be taken as legal advice on any specific matter. For guidance on your case, please consult an advocate. — Shubham Ojha & Associates
+
+Related Articles
+
+Civil Remedies
+ 
+When Can You File a Writ Petition? Understanding Articles 226 & 227
+
+Property
+ 
+Property Disputes in Rajasthan: Partition, Title and the Revenue Courts
+
+Property
+ 
+Tenant Eviction in Rajasthan: Grounds and Procedure Under the Rent Control Act
+
+As per the Bar Council of India rules, advocates are not permitted to solicit work or advertise. By visiting this site you acknowledge that you are seeking information on your own initiative and there has been no solicitation, advertisement or inducement by the firm or its members.
+
+📞 Call
+ 💬 WhatsApp
+
+---
+
+# बेटी का पैतृक संपत्ति में अधिकार: Vineeta Sharma के बाद
+URL: https://shubhamojhaandassociates.com/articles/daughter-ancestral-property-rights-rajasthan-hi.html
+
+मुख्य पृष्ठ›
+ विधिक जानकारी›
+ बेटी का पैतृक संपत्ति में अधिकार
+
+संपत्ति विधि
+
+# बेटी का पैतृक संपत्ति में अधिकार: विनीता शर्मा निर्णय के बाद की स्थिति
+
+लेखक: शुभम ओझा, BA LL.B., LL.M., ICWA (Foundation) | अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर
+ जून 2026
+
+हिंदू उत्तराधिकार अधिनियम, 1956 की धारा 6 (2005 संशोधन) और विनीता शर्मा बनाम राकेश शर्मा (2020) के अनुसार बेटी जन्म से ही पैतृक/सहदायिकी (coparcenary) संपत्ति में पुत्र के समान सहदायिक है। यह अधिकार जन्मसिद्ध है — इसके लिए 9 सितंबर 2005 को पिता का जीवित होना आवश्यक नहीं, और विवाह से यह अधिकार समाप्त नहीं होता।
+
+एक नज़र में
+
+सहदायिक अधिकार — बेटी जन्म से पुत्र के समान सहदायिक (coparcener); धारा 6, हिंदू उत्तराधिकार अधिनियम, 1956 (2005 संशोधन)
+ 
+अग्रणी निर्णय — विनीता शर्मा बनाम राकेश शर्मा (2020): अधिकार जन्मसिद्ध, 9 सितंबर 2005 को पिता का जीवित होना आवश्यक नहीं
+ 
+विवाहित बेटी — विवाह से हिस्सा न कम होता है, न समाप्त
+ 
+कृषि भूमि — राजस्थान में खातेदारी भूमि में भी समान हिस्सा; नामांतरण एवं राजस्व न्यायालय में बँटवारा
+ 
+अपवाद — 20 दिसंबर 2004 से पूर्व का पंजीकृत बँटवारा या न्यायालय-डिक्री से हुआ विभाजन संरक्षित
+ 
+मंच (forum) — बँटवारे का वाद सिविल न्यायालय में; कृषि भूमि हेतु राजस्व न्यायालय
+
+हिंदू उत्तराधिकार अधिनियम, 1956 एक केंद्रीय कानून है और पूरे भारत में समान रूप से लागू होता है — यह सभी हिंदू, बौद्ध, जैन एवं सिख परिवारों पर लागू होता है। 2005 संशोधन ने कृषि भूमि से जुड़ी पुरानी राज्य-अपवाद व्यवस्था (धारा 4(2)) को भी हटा दिया। नीचे दिए गए राजस्थान/जोधपुर के उदाहरण केवल दृष्टांत हैं; कानून वही रहता है। फ़ोन/वीडियो परामर्श राजस्थान के बाहर के मुवक्किलों के लिए भी उपलब्ध है।
+
+▶ इस विषय पर वीडियो · 8:38
+
+Pita Ki Sampatti Me Beti Ka Haq — Puri Process | Vineeta Sharma 2020 Ke Baad
+
+हिंदू उत्तराधिकार अधिनियम, 1956 में वर्ष 2005 के संशोधन ने पुत्रियों को सहदायिकी (coparcenary) संपत्ति में पुत्रों के समान अधिकार दिया। संशोधित धारा 6 के अनुसार, सहदायिक की पुत्री जन्म से ही उसी प्रकार सहदायिक बन जाती है जैसे पुत्र, और उसके वही अधिकार एवं दायित्व होते हैं। यह अधिकार पैतृक संपत्ति, कृषि भूमि तथा संयुक्त हिंदू परिवार की संपत्ति पर समान रूप से लागू होता है।
+ 
+वर्षों तक यह प्रश्न विवादित रहा कि क्या यह अधिकार केवल तभी मिलेगा जब 2005 में पिता जीवित हो। उच्चतम न्यायालय की तीन-न्यायाधीशीय पीठ ने विनीता शर्मा बनाम राकेश शर्मा (2020) में निर्णायक रूप से स्पष्ट किया कि बेटी का सहदायिक अधिकार जन्म से उत्पन्न होता है और यह इस बात पर निर्भर नहीं करता कि 9 सितंबर 2005 को पिता जीवित था या नहीं। अर्थात् पिता का जीवित होना आवश्यक नहीं — अधिकार जन्मसिद्ध है।
+ 
+विवाह से अधिकार समाप्त नहीं होता। एक विवाहित बेटी भी समान सहदायिक बनी रहती है और पैतृक संपत्ति के बँटवारे की माँग कर सकती है। विवाह के कारण उसका हिस्सा न तो कम होता है और न समाप्त — यह एक व्यापक किंतु ग़लत धारणा है।
+ 
+राजस्थान में बेटी को कृषि भूमि (खातेदारी) में भी पुत्र के समान हिस्सा प्राप्त है। विनीता शर्मा के पश्चात् यह स्थिति और स्पष्ट हुई है। बेटी राजस्व अभिलेखों में अपने हिस्से के नामांतरण की माँग कर सकती है तथा आवश्यकता होने पर राजस्व न्यायालय में बँटवारे का दावा प्रस्तुत कर सकती है।
+ 
+अधिकार का दावा कैसे करें: बेटी संबंधित संपत्ति का बँटवारा माँगते हुए सिविल न्यायालय में बँटवारे का वाद (कृषि भूमि हेतु राजस्व न्यायालय में) प्रस्तुत कर सकती है, और अपने हिस्से की घोषणा एवं भौतिक पृथक्करण की प्रार्थना कर सकती है। यदि अन्य सह-हिस्सेदारों ने उसके हिस्से से इनकार करते हुए संपत्ति बेच दी हो, तो वह उस अंतरण को अपने अविभाजित हित की सीमा तक चुनौती दे सकती है।
+ 
+व्यवहार में सबसे अधिक भारी मंच (forum) का भेद पड़ता है, और यही वह जगह है जहाँ हक़ होते हुए भी दावा अटक जाता है। खातेदारी भूमि का बँटवारा राजस्थान काश्तकारी अधिनियम, 1955 की धारा 53 के अधीन होता है; उस अधिनियम की तृतीय अनुसूची इस वाद के लिए न्यायालय सहायक कलक्टर (Assistant Collector) बताती है, और परिसीमा वाले स्तंभ में उसके सामने None लिखा है। अर्थात् धारा 53 के बँटवारे पर कोई परिसीमा-अवधि चलती ही नहीं। विवाहित बेटी को प्रायः यह कहकर लौटा दिया जाता है कि अब बहुत देर हो गई। अनुसूची ऐसा नहीं कहती। दूसरी ओर धारा 207(2) सिविल न्यायालय को ऐसा वाद सुनने से रोकती है, और उसका स्पष्टीकरण जोड़ता है कि सिविल न्यायालय से माँगी गई राहत बड़ी, अतिरिक्त या भिन्न होने मात्र से मंच नहीं बदल जाता; इसलिए शहर का मकान और खातेदारी भूमि एक ही वाद-पत्र में नहीं जोड़े जा सकते। जोधपुर में अधिवक्ता: कौन-सा दावा किस मंच पर जाता है, यह अलग से क्रमवार रखा गया है।
+ 
+एक और भेद यहीं जोड़ लेना उपयोगी है, क्योंकि विवाहित बेटी के मामले में दोनों रास्ते साथ-साथ खुलते हैं। पारिवारिक न्यायालय अधिनियम, 1984 की धारा 7(1) के स्पष्टीकरण का खंड (c) पति-पत्नी के बीच सम्पत्ति के विवाद को Family Court के पास भेजता है, और खंड (f) तथा (g) भरण-पोषण एवं अवयस्क की अभिरक्षा को। बेटी का अपने पिता या भाइयों के विरुद्ध सहदायिकी का दावा इनमें से किसी खंड में नहीं आता — वह उसी मंच पर रहता है जो ऊपर बताया गया है, अर्थात् सिविल न्यायालय और खातेदारी भूमि में सहायक कलक्टर। इसलिए एक ही परिवार के दो मुकदमे प्रायः दो अलग अदालतों में चलते हैं: बँटवारे का वाद अपने मंच पर, और तलाक, भरण-पोषण या बच्चों की अभिरक्षा का मामला जोधपुर के फैमिली कोर्ट में, जहाँ उस अधिनियम की धारा 8 उस क्षेत्र के सिविल न्यायालय और मजिस्ट्रेट, दोनों की शक्ति हटा देती है।
+ 
+कुछ अपवाद ध्यान योग्य हैं: 20 दिसंबर 2004 से पूर्व हुए पंजीकृत बँटवारे या न्यायालय-डिक्री से तय विभाजन संरक्षित हैं, और स्वअर्जित संपत्ति का स्वामी अपनी इच्छानुसार वसीयत कर सकता है (उस पर जन्मसिद्ध अधिकार नहीं)। बँटवारे या उत्तराधिकार के दावे में परिसीमा एवं तथ्यों की भूमिका होती है, अतः विशिष्ट मामले में अधिवक्ता से परामर्श उचित है।
+ 
+जब बेटी स्वयं विदेश में रहती हो, तो हिस्सा प्रायः इसलिए संकट में नहीं आता कि अधिकार कमज़ोर है, बल्कि इसलिए कि नामांतरण और बँटवारा उसकी अनुपस्थिति में तय हो जाता है। ऐसी स्थिति में विशेष मुख्तारनामा (special power of attorney) और परिसीमा की अवधि निर्णायक हो जाती है — देखें विदेश में रहते हुए राजस्थान की विरासती भूमि को सुरक्षित रखना (English)।
+ 
+यह लेख केवल सामान्य जानकारी हेतु है और इसे विधिक परामर्श नहीं माना जाए। अपने विशिष्ट मामले में मार्गदर्शन हेतु किसी योग्य अधिवक्ता से परामर्श करें।
+
+शुभम ओझा एवं एसोसिएट्स
+ 
+अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर  ·  दूरभाष: +91 70230 51275  ·  WhatsApp
+
+संबंधित लेख
+
+संपत्ति विधि
+राजस्थान में बँटवारे का वाद: पारिवारिक संपत्ति का विभाजन
+ संपत्ति विधि
+राजस्थान में कृषि भूमि का बँटवारा: धारा 53
+ संपत्ति विधि
+राजस्थान में संपत्ति विवाद: एक विस्तृत मार्गदर्शिका
 
 बार काउंसिल ऑफ इंडिया सूचना: यह वेबसाइट केवल सूचना हेतु है और इसे विधिक परामर्श नहीं माना जाए। इस वेबसाइट को देखने मात्र से अधिवक्ता-मुवक्किल संबंध स्थापित नहीं होता।
 
@@ -2358,177 +2477,6 @@ Cheque Bounce under Section 138 of the Negotiable Instruments Act
 Bar Council of India Notice: This website is for informational purposes only and does not constitute legal advice. Visiting this website does not create an attorney-client relationship.
 
 📞 Call
- 💬 WhatsApp
-
----
-
-# बेटी का पैतृक संपत्ति में अधिकार: Vineeta Sharma के बाद
-URL: https://shubhamojhaandassociates.com/articles/daughter-ancestral-property-rights-rajasthan-hi.html
-
-मुख्य पृष्ठ›
- विधिक जानकारी›
- बेटी का पैतृक संपत्ति में अधिकार
-
-संपत्ति विधि
-
-# बेटी का पैतृक संपत्ति में अधिकार: विनीता शर्मा निर्णय के बाद की स्थिति
-
-लेखक: शुभम ओझा, BA LL.B., LL.M., ICWA (Foundation) | अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर
- जून 2026
-
-हिंदू उत्तराधिकार अधिनियम, 1956 की धारा 6 (2005 संशोधन) और विनीता शर्मा बनाम राकेश शर्मा (2020) के अनुसार बेटी जन्म से ही पैतृक/सहदायिकी (coparcenary) संपत्ति में पुत्र के समान सहदायिक है। यह अधिकार जन्मसिद्ध है — इसके लिए 9 सितंबर 2005 को पिता का जीवित होना आवश्यक नहीं, और विवाह से यह अधिकार समाप्त नहीं होता।
-
-एक नज़र में
-
-सहदायिक अधिकार — बेटी जन्म से पुत्र के समान सहदायिक (coparcener); धारा 6, हिंदू उत्तराधिकार अधिनियम, 1956 (2005 संशोधन)
- 
-अग्रणी निर्णय — विनीता शर्मा बनाम राकेश शर्मा (2020): अधिकार जन्मसिद्ध, 9 सितंबर 2005 को पिता का जीवित होना आवश्यक नहीं
- 
-विवाहित बेटी — विवाह से हिस्सा न कम होता है, न समाप्त
- 
-कृषि भूमि — राजस्थान में खातेदारी भूमि में भी समान हिस्सा; नामांतरण एवं राजस्व न्यायालय में बँटवारा
- 
-अपवाद — 20 दिसंबर 2004 से पूर्व का पंजीकृत बँटवारा या न्यायालय-डिक्री से हुआ विभाजन संरक्षित
- 
-मंच (forum) — बँटवारे का वाद सिविल न्यायालय में; कृषि भूमि हेतु राजस्व न्यायालय
-
-हिंदू उत्तराधिकार अधिनियम, 1956 एक केंद्रीय कानून है और पूरे भारत में समान रूप से लागू होता है — यह सभी हिंदू, बौद्ध, जैन एवं सिख परिवारों पर लागू होता है। 2005 संशोधन ने कृषि भूमि से जुड़ी पुरानी राज्य-अपवाद व्यवस्था (धारा 4(2)) को भी हटा दिया। नीचे दिए गए राजस्थान/जोधपुर के उदाहरण केवल दृष्टांत हैं; कानून वही रहता है। फ़ोन/वीडियो परामर्श राजस्थान के बाहर के मुवक्किलों के लिए भी उपलब्ध है।
-
-▶ इस विषय पर वीडियो · 8:38
-
-Pita Ki Sampatti Me Beti Ka Haq — Puri Process | Vineeta Sharma 2020 Ke Baad
-
-हिंदू उत्तराधिकार अधिनियम, 1956 में वर्ष 2005 के संशोधन ने पुत्रियों को सहदायिकी (coparcenary) संपत्ति में पुत्रों के समान अधिकार दिया। संशोधित धारा 6 के अनुसार, सहदायिक की पुत्री जन्म से ही उसी प्रकार सहदायिक बन जाती है जैसे पुत्र, और उसके वही अधिकार एवं दायित्व होते हैं। यह अधिकार पैतृक संपत्ति, कृषि भूमि तथा संयुक्त हिंदू परिवार की संपत्ति पर समान रूप से लागू होता है।
- 
-वर्षों तक यह प्रश्न विवादित रहा कि क्या यह अधिकार केवल तभी मिलेगा जब 2005 में पिता जीवित हो। उच्चतम न्यायालय की तीन-न्यायाधीशीय पीठ ने विनीता शर्मा बनाम राकेश शर्मा (2020) में निर्णायक रूप से स्पष्ट किया कि बेटी का सहदायिक अधिकार जन्म से उत्पन्न होता है और यह इस बात पर निर्भर नहीं करता कि 9 सितंबर 2005 को पिता जीवित था या नहीं। अर्थात् पिता का जीवित होना आवश्यक नहीं — अधिकार जन्मसिद्ध है।
- 
-विवाह से अधिकार समाप्त नहीं होता। एक विवाहित बेटी भी समान सहदायिक बनी रहती है और पैतृक संपत्ति के बँटवारे की माँग कर सकती है। विवाह के कारण उसका हिस्सा न तो कम होता है और न समाप्त — यह एक व्यापक किंतु ग़लत धारणा है।
- 
-राजस्थान में बेटी को कृषि भूमि (खातेदारी) में भी पुत्र के समान हिस्सा प्राप्त है। विनीता शर्मा के पश्चात् यह स्थिति और स्पष्ट हुई है। बेटी राजस्व अभिलेखों में अपने हिस्से के नामांतरण की माँग कर सकती है तथा आवश्यकता होने पर राजस्व न्यायालय में बँटवारे का दावा प्रस्तुत कर सकती है।
- 
-अधिकार का दावा कैसे करें: बेटी संबंधित संपत्ति का बँटवारा माँगते हुए सिविल न्यायालय में बँटवारे का वाद (कृषि भूमि हेतु राजस्व न्यायालय में) प्रस्तुत कर सकती है, और अपने हिस्से की घोषणा एवं भौतिक पृथक्करण की प्रार्थना कर सकती है। यदि अन्य सह-हिस्सेदारों ने उसके हिस्से से इनकार करते हुए संपत्ति बेच दी हो, तो वह उस अंतरण को अपने अविभाजित हित की सीमा तक चुनौती दे सकती है।
- 
-व्यवहार में सबसे अधिक भारी मंच (forum) का भेद पड़ता है, और यही वह जगह है जहाँ हक़ होते हुए भी दावा अटक जाता है। खातेदारी भूमि का बँटवारा राजस्थान काश्तकारी अधिनियम, 1955 की धारा 53 के अधीन होता है; उस अधिनियम की तृतीय अनुसूची इस वाद के लिए न्यायालय सहायक कलक्टर (Assistant Collector) बताती है, और परिसीमा वाले स्तंभ में उसके सामने None लिखा है। अर्थात् धारा 53 के बँटवारे पर कोई परिसीमा-अवधि चलती ही नहीं। विवाहित बेटी को प्रायः यह कहकर लौटा दिया जाता है कि अब बहुत देर हो गई। अनुसूची ऐसा नहीं कहती। दूसरी ओर धारा 207(2) सिविल न्यायालय को ऐसा वाद सुनने से रोकती है, और उसका स्पष्टीकरण जोड़ता है कि सिविल न्यायालय से माँगी गई राहत बड़ी, अतिरिक्त या भिन्न होने मात्र से मंच नहीं बदल जाता; इसलिए शहर का मकान और खातेदारी भूमि एक ही वाद-पत्र में नहीं जोड़े जा सकते। जोधपुर में अधिवक्ता: कौन-सा दावा किस मंच पर जाता है, यह अलग से क्रमवार रखा गया है।
- 
-एक और भेद यहीं जोड़ लेना उपयोगी है, क्योंकि विवाहित बेटी के मामले में दोनों रास्ते साथ-साथ खुलते हैं। पारिवारिक न्यायालय अधिनियम, 1984 की धारा 7(1) के स्पष्टीकरण का खंड (c) पति-पत्नी के बीच सम्पत्ति के विवाद को Family Court के पास भेजता है, और खंड (f) तथा (g) भरण-पोषण एवं अवयस्क की अभिरक्षा को। बेटी का अपने पिता या भाइयों के विरुद्ध सहदायिकी का दावा इनमें से किसी खंड में नहीं आता — वह उसी मंच पर रहता है जो ऊपर बताया गया है, अर्थात् सिविल न्यायालय और खातेदारी भूमि में सहायक कलक्टर। इसलिए एक ही परिवार के दो मुकदमे प्रायः दो अलग अदालतों में चलते हैं: बँटवारे का वाद अपने मंच पर, और तलाक, भरण-पोषण या बच्चों की अभिरक्षा का मामला जोधपुर के फैमिली कोर्ट में, जहाँ उस अधिनियम की धारा 8 उस क्षेत्र के सिविल न्यायालय और मजिस्ट्रेट, दोनों की शक्ति हटा देती है।
- 
-कुछ अपवाद ध्यान योग्य हैं: 20 दिसंबर 2004 से पूर्व हुए पंजीकृत बँटवारे या न्यायालय-डिक्री से तय विभाजन संरक्षित हैं, और स्वअर्जित संपत्ति का स्वामी अपनी इच्छानुसार वसीयत कर सकता है (उस पर जन्मसिद्ध अधिकार नहीं)। बँटवारे या उत्तराधिकार के दावे में परिसीमा एवं तथ्यों की भूमिका होती है, अतः विशिष्ट मामले में अधिवक्ता से परामर्श उचित है।
- 
-जब बेटी स्वयं विदेश में रहती हो, तो हिस्सा प्रायः इसलिए संकट में नहीं आता कि अधिकार कमज़ोर है, बल्कि इसलिए कि नामांतरण और बँटवारा उसकी अनुपस्थिति में तय हो जाता है। ऐसी स्थिति में विशेष मुख्तारनामा (special power of attorney) और परिसीमा की अवधि निर्णायक हो जाती है — देखें विदेश में रहते हुए राजस्थान की विरासती भूमि को सुरक्षित रखना (English)।
- 
-यह लेख केवल सामान्य जानकारी हेतु है और इसे विधिक परामर्श नहीं माना जाए। अपने विशिष्ट मामले में मार्गदर्शन हेतु किसी योग्य अधिवक्ता से परामर्श करें।
-
-शुभम ओझा एवं एसोसिएट्स
- 
-अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर  ·  दूरभाष: +91 70230 51275  ·  WhatsApp
-
-संबंधित लेख
-
-संपत्ति विधि
-राजस्थान में बँटवारे का वाद: पारिवारिक संपत्ति का विभाजन
- संपत्ति विधि
-राजस्थान में कृषि भूमि का बँटवारा: धारा 53
- संपत्ति विधि
-राजस्थान में संपत्ति विवाद: एक विस्तृत मार्गदर्शिका
-
-बार काउंसिल ऑफ इंडिया सूचना: यह वेबसाइट केवल सूचना हेतु है और इसे विधिक परामर्श नहीं माना जाए। इस वेबसाइट को देखने मात्र से अधिवक्ता-मुवक्किल संबंध स्थापित नहीं होता।
-
-📞 Call Now
- 💬 WhatsApp
-
----
-
-# धारा 53 Rajasthan Tenancy Act: कृषि भूमि का बँटवारा कैसे होता है
-URL: https://shubhamojhaandassociates.com/articles/agricultural-land-partition-rajasthan-tenancy-act-hi.html
-
-मुख्य पृष्ठ›
- विधिक जानकारी›
- राजस्थान में कृषि भूमि का बँटवारा
-
-संपत्ति विधि
-
-# राजस्थान में कृषि भूमि का बँटवारा: काश्तकारी अधिनियम की धारा 53 एवं राजस्व न्यायालय
-
-लेखक: शुभम ओझा, BA LL.B., LL.M., ICWA (Foundation) | अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर
- जून 2026
-
-खातेदारी कृषि भूमि का बँटवारा राजस्थान काश्तकारी अधिनियम, 1955 की धारा 53 के अंतर्गत राजस्व न्यायालय में होता है, सिविल न्यायालय में नहीं। अधिनियम की तीसरी अनुसूची (Third Schedule) की प्रविष्टि 3 इस विभाजन-वाद का न्यायालय Assistant Collector नामित करती है, court fee एक रुपया रखती है, और परिसीमा के दोनों स्तंभों में "None" छापती है। अर्थात् इस बँटवारे पर कोई limitation नहीं चलती।
- 
-राजस्थान में खातेदारी कृषि भूमि का बँटवारा सामान्य सिविल बँटवारे से भिन्न है। इसका शासन राजस्थान काश्तकारी अधिनियम, 1955 की धारा 53 द्वारा होता है, और यह राजस्व न्यायालयों के क्षेत्राधिकार में आता है — सिविल न्यायालय के नहीं। खातेदारी भूमि का बँटवारा करने वाली सिविल न्यायालय की डिक्री गंभीर क्षेत्राधिकार-आपत्ति के अधीन रहती है।
- 
-सही न्यायालय: तीसरी अनुसूची की प्रविष्टि 3 धारा 53 के "suit for division of holding" का न्यायालय Assistant Collector नामित करती है। व्यवहार में यही वाद उपखंड अधिकारी (SDO) के समक्ष चलता है, और वह ग़लत दरवाज़ा नहीं है। कारण अधिनियम में ही है: धारा 5(40) के अनुसार "Sub-Divisional Officer" का अर्थ ही एक या अधिक उपखंडों का प्रभार रखने वाला Assistant Collector है, और धारा 5(4) Assistant Collector को राजस्थान टेरिटोरियल डिवीजन्स ऑर्डिनेंस, 1949 या तत्समय प्रवृत्त किसी अन्य विधि के अधीन नियुक्त अधिकारी बताती है। इसलिए वाद-पत्र उस भूमि पर क्षेत्राधिकार रखने वाले Assistant Collector के नाम प्रस्तुत होता है, चाहे उस पद पर बैठा अधिकारी SDO कहलाता हो। कौन अधिकारी कहाँ पदस्थ है, यह पदस्थापन का प्रश्न है, अधिनियम का नहीं। जो भूल वास्तव में महँगी पड़ती है वह दूसरी है: खातेदारी कृषि भूमि के बँटवारे का वाद सिविल न्यायालय में दायर कर देना। मकान या शहरी भूखंड के लिए सिविल न्यायालय। खातेदारी कृषि भूमि के लिए राजस्व न्यायालय।
-
-धारा 53(2): बँटवारा किन दो तरीक़ों से होता है
- 
-राजस्थान काश्तकारी अधिनियम, 1955 (Rajasthan Tenancy Act, 1955), धारा 53(2) एवं (4)-(5)। उपधारा (1) तथा (3) 11-11-1992 से विलोपित। पाठ 16-10-2026 को देखा गया।
- 
-(2)A division of a holding shall be effected in the following manner—
- 
-(i)by agreement between the co-tenants in respect of— (a) such division of the holding; and (b) the distribution of rent over the several portions into which the holding is so divided; or
- 
-(ii)by the decree or order of competent court passed in a suit by one or more of the co-tenants for the purpose of dividing the holding and distributing the rent thereof over the several portions into which it is divided.
- 
-सार: बँटवारा केवल दो रास्तों से होता है, सहकाश्तकारों के आपसी agreement से या सक्षम न्यायालय की decree से। और दोनों रास्तों में दो काम होने चाहिए: भूमि का विभाजन, तथा उन हिस्सों पर rent का वितरण। केवल भूमि बाँट देना धारा 53(2) का उत्तर नहीं है। दोनों शर्तें अनिवार्य हैं।
- 
-उसी धारा की उपधारा (4): विभाजन के प्रत्येक वाद में सभी सहकाश्तकार और landholder पक्षकार बनाए जाने चाहिए। उपधारा (5): एक से अधिक holding के विभाजन का एक ही वाद तभी चलेगा, जब पक्षकार वही हों।
-
-प्रक्रिया: उपखंड अधिकारी हिस्सेदारों एवं हिस्सों का निर्धारण करता है, राजस्व अभिलेखों (जमाबंदी) की जाँच करता है, और भूमि का हदबंदी द्वारा विभाजन कराकर पृथक् खातों में नामांतरण का आदेश देता है। जहाँ टाइटल ही विवादित हो (केवल हिस्से नहीं), वहाँ पहले सिविल न्यायालय में स्वामित्व का निर्धारण आवश्यक हो सकता है, फिर राजस्व न्यायालय बँटवारा करता है।
- 
-विनीता शर्मा (2020) के बाद यह सुस्पष्ट है कि बेटी को कृषि भूमि में भी पुत्र के समान हिस्सा प्राप्त है। अतः खातेदारी भूमि के बँटवारे में पुत्रियों को भी सम्मिलित किया जाना चाहिए; उन्हें छोड़कर किया गया बँटवारा चुनौती-योग्य होता है।
- 
-यह बात धारा 53(4) से जुड़कर और तीख़ी हो जाती है। उस उपधारा के अनुसार विभाजन के प्रत्येक वाद में सभी सहकाश्तकार और landholder पक्षकार बनाए जाने चाहिए। अतः जो बेटी जमाबंदी में सह-खातेदार दर्ज है, वह आवश्यक पक्षकार (necessary party) है। उसे छोड़कर कराया गया विभाजन केवल चुनौती-योग्य नहीं रहता, वह पक्षकारों का दोष अपने साथ लिए होता है। वह दोष आगे अपने आप नहीं सुधरता। और धारा 53(5) के अनुसार दो या अधिक खातों का एक ही वाद तभी चलेगा जब पक्षकार वही हों। दो गाँवों के दो खाते, पर हिस्सेदार अलग-अलग, तो दो अलग वाद।
- 
-कई परिवार न्यायालय जाए बिना पारिवारिक समझौते या आपसी सहमति से कृषि भूमि का बँटवारा कर लेते हैं, जिसे राजस्व अभिलेखों में नामांतरित करा लिया जाता है। एक न्यायसंगत एवं सद्भावपूर्ण पारिवारिक समझौता आबद्धकारी होता है तथा लंबी मुकदमेबाज़ी से बचाता है; तथापि भविष्य के विवाद टालने हेतु इसे लिखित/पंजीकृत एवं अभिलेखों में अद्यतन कराना श्रेयस्कर है।
- 
-पर एक बात ध्यान में रहनी चाहिए। धारा 53(2)(i) का agreement दो विषयों पर होना चाहिए, भूमि के विभाजन पर और उन हिस्सों पर rent के वितरण पर। जो पारिवारिक समझौता भूमि बाँट देता है और rent के वितरण पर चुप रह जाता है, वह उपखंड (b) का उत्तर नहीं देता, और आगे राजस्व अभिलेख में चढ़ाना भी वही वितरण होता है।
- 
-एक उपबंध ऐसा भी है जो विभाजन से पहले ही असर करता है। धारा 5(17) के परंतुक के अनुसार, Chapter III-B (भूमि की ceiling) के प्रयोजन से, जहाँ भूमि एक से अधिक व्यक्ति सहकाश्तकार या सह-हिस्सेदार के रूप में रखते हैं, वहाँ प्रत्येक का हिस्सा उसका पृथक् holding माना जाएगा, चाहे विभाजन वास्तव में हुआ हो या न हुआ हो। परिवार सामान्यतः यह मानकर चलते हैं कि जब तक खाता बँटा नहीं, वह एक ही holding है। ceiling के प्रश्न पर ऐसा नहीं है। गणना हिस्से की होती है।
- 
-विभाजन का वाद लंबित रहते हुए लगान और खर्च का हिसाब भी उठ खड़ा होता है। धारा 155 उसका उत्तर देती है: जिस सहकाश्तकार ने दूसरे सहकाश्तकार के खाते का rent चुकाया है, या जिससे वह rent वसूल कर लिया गया है, वह उस राशि के लिए उस सहकाश्तकार पर वाद लाकर वसूली कर सकता है। खेत एक भाई जोत रहा हो और लगान दूसरे ने भरा हो, तो यह धारा काम आती है। लगान का हिसाब अलग चलता है।
- 
-उपखंड अधिकारी के बँटवारा आदेश से असंतुष्ट पक्ष राजस्व पदानुक्रम में क्रमशः अपील कर सकता है, और अंततः राजस्व मंडल, अजमेर तक। मंडल के निर्णय की समीक्षा केवल राजस्थान उच्च न्यायालय में अनुच्छेद 226/227 के अंतर्गत होती है। यह "क्रमशः" किस क्रम में चलता है और हर पड़ाव पर कितने दिन मिलते हैं, यह काश्तकारी अधिनियम की धारा 223-224 तथा भू-राजस्व अधिनियम की धारा 75-78 से तय होता है; अपील की तीस, साठ और नब्बे दिन की अवधियाँ और प्रमाणित प्रति की धारा 79 की शर्त अलग से दी गई है। चूँकि क्षेत्राधिकार एवं अभिलेखों का सूक्ष्म विश्लेषण आवश्यक होता है, विशिष्ट मामले में अधिवक्ता से परामर्श उचित है।
- 
-जोधपुर में यह प्रश्न अक्सर इसी रूप में आता है कि वाद-पत्र किस अधिकारी के नाम बने। उत्तर अधिनियम देता है, पदनाम नहीं: भूमि जिस उपखंड में स्थित है, उस पर क्षेत्राधिकार रखने वाले Assistant Collector के नाम। जोधपुर में अधिवक्ता और राजस्व न्यायालयों की व्यवस्था पर शेष मंच तथा उनका क्रम अलग से दिया गया है।
- 
-राजस्थान में पैतृक कृषि भूमि के कई हिस्सेदार अब अन्य राज्यों या शहरों में रहते हैं। ऐसे मामलों में जोधपुर आए बिना, दूरभाष या वीडियो कॉल के माध्यम से भी प्रारंभिक परामर्श लिया जा सकता है।
-
-अक्सर पूछे जाने वाले सवाल
-
-राजस्थान में कृषि भूमि के बँटवारे का वाद किस न्यायालय में होता है?
-तीसरी अनुसूची की प्रविष्टि 3 धारा 53 के विभाजन-वाद का न्यायालय Assistant Collector बताती है, सिविल न्यायालय नहीं। व्यवहार में वही वाद उपखंड अधिकारी (SDO) के समक्ष चलता है, क्योंकि धारा 5(40) के अनुसार SDO का अर्थ ही एक या अधिक उपखंडों का प्रभार रखने वाला Assistant Collector है। वाद-पत्र उस भूमि पर क्षेत्राधिकार रखने वाले Assistant Collector के नाम प्रस्तुत होता है।
-
-क्या धारा 53 के बँटवारे पर कोई समय-सीमा चलती है?
-तीसरी अनुसूची इस प्रविष्टि के परिसीमा के दोनों स्तंभों में “None” छापती है और court fee एक रुपया रखती है। अर्थात् धारा 53 के विभाजन-वाद पर कोई limitation नहीं चलती। देर से आना अपने आप वाद को समाप्त नहीं करता।
-
-क्या कृषि भूमि के बँटवारे में बेटी को हिस्सा मिलता है?
-हाँ। विनीता शर्मा (2020) के बाद बेटी coparcener है और खातेदारी कृषि भूमि में भी पुत्र के समान हिस्सा रखती है। और जो बेटी जमाबंदी में सह-खातेदार दर्ज है, वह धारा 53(4) के अनुसार आवश्यक पक्षकार है, इसलिए उसे छोड़कर कराया गया विभाजन पक्षकारों का दोष लिए होता है।
-
-क्या कृषि भूमि का बँटवारा न्यायालय जाए बिना हो सकता है?
-हाँ। धारा 53(2)(i) सहकाश्तकारों के आपसी agreement से विभाजन की अनुमति देती है, पर agreement दो विषयों पर होना चाहिए: भूमि का विभाजन, और उन हिस्सों पर rent का वितरण। उसके बाद राजस्व अभिलेख में नामांतरण कराया जाता है। समझौते को लिखित एवं पंजीकृत करा लेना आगे का विवाद टालता है।
-
-यदि भूमि का स्वामित्व ही विवादित हो तो?
-जहाँ टाइटल विवादित हो, केवल हिस्से नहीं, वहाँ पहले सिविल न्यायालय में स्वामित्व का निर्धारण आवश्यक हो सकता है; उसके बाद राजस्व न्यायालय विभाजन करता है।
-
-यह लेख केवल सामान्य जानकारी हेतु है और इसे विधिक परामर्श नहीं माना जाए। अपने विशिष्ट मामले में मार्गदर्शन हेतु किसी योग्य अधिवक्ता से परामर्श करें।
-
-शुभम ओझा एवं एसोसिएट्स
- 
-अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर  ·  दूरभाष: +91 70230 51275  ·  WhatsApp
- 
-राज्य से बाहर के मुवक्किलों हेतु फोन/वीडियो कॉल पर परामर्श उपलब्ध।
-
-संबंधित लेख
-
-संपत्ति विधि
-राजस्थान में बँटवारे का वाद: पारिवारिक संपत्ति का विभाजन
- संपत्ति विधि
-बेटी का पैतृक संपत्ति में अधिकार: विनीता शर्मा के बाद
- संपत्ति विधि
-राजस्थान में भू-राजस्व विधि: नामांतरण, खसरा एवं राजस्व न्यायालय
-
-बार काउंसिल ऑफ इंडिया सूचना: यह वेबसाइट केवल सूचना हेतु है और इसे विधिक परामर्श नहीं माना जाए। इस वेबसाइट को देखने मात्र से अधिवक्ता-मुवक्किल संबंध स्थापित नहीं होता।
-
-📞 Call Now
  💬 WhatsApp
 
 ---
@@ -2825,6 +2773,101 @@ Land Revenue Laws in Rajasthan: Mutation, Khasra & Revenue Court Proceedings
 Bar Council of India Notice: This website is for informational purposes only and does not constitute legal advice. Visiting this website does not create an attorney-client relationship.
 
 📞 Call
+ 💬 WhatsApp
+
+---
+
+# धारा 53 Rajasthan Tenancy Act: कृषि भूमि का बँटवारा कैसे होता है
+URL: https://shubhamojhaandassociates.com/articles/agricultural-land-partition-rajasthan-tenancy-act-hi.html
+
+मुख्य पृष्ठ›
+ विधिक जानकारी›
+ राजस्थान में कृषि भूमि का बँटवारा
+
+संपत्ति विधि
+
+# राजस्थान में कृषि भूमि का बँटवारा: काश्तकारी अधिनियम की धारा 53 एवं राजस्व न्यायालय
+
+लेखक: शुभम ओझा, BA LL.B., LL.M., ICWA (Foundation) | अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर
+ जून 2026
+
+खातेदारी कृषि भूमि का बँटवारा राजस्थान काश्तकारी अधिनियम, 1955 की धारा 53 के अंतर्गत राजस्व न्यायालय में होता है, सिविल न्यायालय में नहीं। अधिनियम की तीसरी अनुसूची (Third Schedule) की प्रविष्टि 3 इस विभाजन-वाद का न्यायालय Assistant Collector नामित करती है, court fee एक रुपया रखती है, और परिसीमा के दोनों स्तंभों में "None" छापती है। अर्थात् इस बँटवारे पर कोई limitation नहीं चलती।
+ 
+राजस्थान में खातेदारी कृषि भूमि का बँटवारा सामान्य सिविल बँटवारे से भिन्न है। इसका शासन राजस्थान काश्तकारी अधिनियम, 1955 की धारा 53 द्वारा होता है, और यह राजस्व न्यायालयों के क्षेत्राधिकार में आता है — सिविल न्यायालय के नहीं। खातेदारी भूमि का बँटवारा करने वाली सिविल न्यायालय की डिक्री गंभीर क्षेत्राधिकार-आपत्ति के अधीन रहती है।
+ 
+सही न्यायालय: तीसरी अनुसूची की प्रविष्टि 3 धारा 53 के "suit for division of holding" का न्यायालय Assistant Collector नामित करती है। व्यवहार में यही वाद उपखंड अधिकारी (SDO) के समक्ष चलता है, और वह ग़लत दरवाज़ा नहीं है। कारण अधिनियम में ही है: धारा 5(40) के अनुसार "Sub-Divisional Officer" का अर्थ ही एक या अधिक उपखंडों का प्रभार रखने वाला Assistant Collector है, और धारा 5(4) Assistant Collector को राजस्थान टेरिटोरियल डिवीजन्स ऑर्डिनेंस, 1949 या तत्समय प्रवृत्त किसी अन्य विधि के अधीन नियुक्त अधिकारी बताती है। इसलिए वाद-पत्र उस भूमि पर क्षेत्राधिकार रखने वाले Assistant Collector के नाम प्रस्तुत होता है, चाहे उस पद पर बैठा अधिकारी SDO कहलाता हो। कौन अधिकारी कहाँ पदस्थ है, यह पदस्थापन का प्रश्न है, अधिनियम का नहीं। जो भूल वास्तव में महँगी पड़ती है वह दूसरी है: खातेदारी कृषि भूमि के बँटवारे का वाद सिविल न्यायालय में दायर कर देना। मकान या शहरी भूखंड के लिए सिविल न्यायालय। खातेदारी कृषि भूमि के लिए राजस्व न्यायालय।
+
+धारा 53(2): बँटवारा किन दो तरीक़ों से होता है
+ 
+राजस्थान काश्तकारी अधिनियम, 1955 (Rajasthan Tenancy Act, 1955), धारा 53(2) एवं (4)-(5)। उपधारा (1) तथा (3) 11-11-1992 से विलोपित। पाठ 16-10-2026 को देखा गया।
+ 
+(2)A division of a holding shall be effected in the following manner—
+ 
+(i)by agreement between the co-tenants in respect of— (a) such division of the holding; and (b) the distribution of rent over the several portions into which the holding is so divided; or
+ 
+(ii)by the decree or order of competent court passed in a suit by one or more of the co-tenants for the purpose of dividing the holding and distributing the rent thereof over the several portions into which it is divided.
+ 
+सार: बँटवारा केवल दो रास्तों से होता है, सहकाश्तकारों के आपसी agreement से या सक्षम न्यायालय की decree से। और दोनों रास्तों में दो काम होने चाहिए: भूमि का विभाजन, तथा उन हिस्सों पर rent का वितरण। केवल भूमि बाँट देना धारा 53(2) का उत्तर नहीं है। दोनों शर्तें अनिवार्य हैं।
+ 
+उसी धारा की उपधारा (4): विभाजन के प्रत्येक वाद में सभी सहकाश्तकार और landholder पक्षकार बनाए जाने चाहिए। उपधारा (5): एक से अधिक holding के विभाजन का एक ही वाद तभी चलेगा, जब पक्षकार वही हों।
+
+प्रक्रिया: उपखंड अधिकारी हिस्सेदारों एवं हिस्सों का निर्धारण करता है, राजस्व अभिलेखों (जमाबंदी) की जाँच करता है, और भूमि का हदबंदी द्वारा विभाजन कराकर पृथक् खातों में नामांतरण का आदेश देता है। जहाँ टाइटल ही विवादित हो (केवल हिस्से नहीं), वहाँ पहले सिविल न्यायालय में स्वामित्व का निर्धारण आवश्यक हो सकता है, फिर राजस्व न्यायालय बँटवारा करता है।
+ 
+विनीता शर्मा (2020) के बाद यह सुस्पष्ट है कि बेटी को कृषि भूमि में भी पुत्र के समान हिस्सा प्राप्त है। अतः खातेदारी भूमि के बँटवारे में पुत्रियों को भी सम्मिलित किया जाना चाहिए; उन्हें छोड़कर किया गया बँटवारा चुनौती-योग्य होता है।
+ 
+यह बात धारा 53(4) से जुड़कर और तीख़ी हो जाती है। उस उपधारा के अनुसार विभाजन के प्रत्येक वाद में सभी सहकाश्तकार और landholder पक्षकार बनाए जाने चाहिए। अतः जो बेटी जमाबंदी में सह-खातेदार दर्ज है, वह आवश्यक पक्षकार (necessary party) है। उसे छोड़कर कराया गया विभाजन केवल चुनौती-योग्य नहीं रहता, वह पक्षकारों का दोष अपने साथ लिए होता है। वह दोष आगे अपने आप नहीं सुधरता। और धारा 53(5) के अनुसार दो या अधिक खातों का एक ही वाद तभी चलेगा जब पक्षकार वही हों। दो गाँवों के दो खाते, पर हिस्सेदार अलग-अलग, तो दो अलग वाद।
+ 
+कई परिवार न्यायालय जाए बिना पारिवारिक समझौते या आपसी सहमति से कृषि भूमि का बँटवारा कर लेते हैं, जिसे राजस्व अभिलेखों में नामांतरित करा लिया जाता है। एक न्यायसंगत एवं सद्भावपूर्ण पारिवारिक समझौता आबद्धकारी होता है तथा लंबी मुकदमेबाज़ी से बचाता है; तथापि भविष्य के विवाद टालने हेतु इसे लिखित/पंजीकृत एवं अभिलेखों में अद्यतन कराना श्रेयस्कर है।
+ 
+पर एक बात ध्यान में रहनी चाहिए। धारा 53(2)(i) का agreement दो विषयों पर होना चाहिए, भूमि के विभाजन पर और उन हिस्सों पर rent के वितरण पर। जो पारिवारिक समझौता भूमि बाँट देता है और rent के वितरण पर चुप रह जाता है, वह उपखंड (b) का उत्तर नहीं देता, और आगे राजस्व अभिलेख में चढ़ाना भी वही वितरण होता है।
+ 
+एक उपबंध ऐसा भी है जो विभाजन से पहले ही असर करता है। धारा 5(17) के परंतुक के अनुसार, Chapter III-B (भूमि की ceiling) के प्रयोजन से, जहाँ भूमि एक से अधिक व्यक्ति सहकाश्तकार या सह-हिस्सेदार के रूप में रखते हैं, वहाँ प्रत्येक का हिस्सा उसका पृथक् holding माना जाएगा, चाहे विभाजन वास्तव में हुआ हो या न हुआ हो। परिवार सामान्यतः यह मानकर चलते हैं कि जब तक खाता बँटा नहीं, वह एक ही holding है। ceiling के प्रश्न पर ऐसा नहीं है। गणना हिस्से की होती है।
+ 
+विभाजन का वाद लंबित रहते हुए लगान और खर्च का हिसाब भी उठ खड़ा होता है। धारा 155 उसका उत्तर देती है: जिस सहकाश्तकार ने दूसरे सहकाश्तकार के खाते का rent चुकाया है, या जिससे वह rent वसूल कर लिया गया है, वह उस राशि के लिए उस सहकाश्तकार पर वाद लाकर वसूली कर सकता है। खेत एक भाई जोत रहा हो और लगान दूसरे ने भरा हो, तो यह धारा काम आती है। लगान का हिसाब अलग चलता है।
+ 
+उपखंड अधिकारी के बँटवारा आदेश से असंतुष्ट पक्ष राजस्व पदानुक्रम में क्रमशः अपील कर सकता है, और अंततः राजस्व मंडल, अजमेर तक। मंडल के निर्णय की समीक्षा केवल राजस्थान उच्च न्यायालय में अनुच्छेद 226/227 के अंतर्गत होती है। यह "क्रमशः" किस क्रम में चलता है और हर पड़ाव पर कितने दिन मिलते हैं, यह काश्तकारी अधिनियम की धारा 223-224 तथा भू-राजस्व अधिनियम की धारा 75-78 से तय होता है; अपील की तीस, साठ और नब्बे दिन की अवधियाँ और प्रमाणित प्रति की धारा 79 की शर्त अलग से दी गई है। चूँकि क्षेत्राधिकार एवं अभिलेखों का सूक्ष्म विश्लेषण आवश्यक होता है, विशिष्ट मामले में अधिवक्ता से परामर्श उचित है।
+ 
+जोधपुर में यह प्रश्न अक्सर इसी रूप में आता है कि वाद-पत्र किस अधिकारी के नाम बने। उत्तर अधिनियम देता है, पदनाम नहीं: भूमि जिस उपखंड में स्थित है, उस पर क्षेत्राधिकार रखने वाले Assistant Collector के नाम। जोधपुर में अधिवक्ता और राजस्व न्यायालयों की व्यवस्था पर शेष मंच तथा उनका क्रम अलग से दिया गया है।
+ 
+राजस्थान में पैतृक कृषि भूमि के कई हिस्सेदार अब अन्य राज्यों या शहरों में रहते हैं। ऐसे मामलों में जोधपुर आए बिना, दूरभाष या वीडियो कॉल के माध्यम से भी प्रारंभिक परामर्श लिया जा सकता है।
+
+अक्सर पूछे जाने वाले सवाल
+
+राजस्थान में कृषि भूमि के बँटवारे का वाद किस न्यायालय में होता है?
+तीसरी अनुसूची की प्रविष्टि 3 धारा 53 के विभाजन-वाद का न्यायालय Assistant Collector बताती है, सिविल न्यायालय नहीं। व्यवहार में वही वाद उपखंड अधिकारी (SDO) के समक्ष चलता है, क्योंकि धारा 5(40) के अनुसार SDO का अर्थ ही एक या अधिक उपखंडों का प्रभार रखने वाला Assistant Collector है। वाद-पत्र उस भूमि पर क्षेत्राधिकार रखने वाले Assistant Collector के नाम प्रस्तुत होता है।
+
+क्या धारा 53 के बँटवारे पर कोई समय-सीमा चलती है?
+तीसरी अनुसूची इस प्रविष्टि के परिसीमा के दोनों स्तंभों में “None” छापती है और court fee एक रुपया रखती है। अर्थात् धारा 53 के विभाजन-वाद पर कोई limitation नहीं चलती। देर से आना अपने आप वाद को समाप्त नहीं करता।
+
+क्या कृषि भूमि के बँटवारे में बेटी को हिस्सा मिलता है?
+हाँ। विनीता शर्मा (2020) के बाद बेटी coparcener है और खातेदारी कृषि भूमि में भी पुत्र के समान हिस्सा रखती है। और जो बेटी जमाबंदी में सह-खातेदार दर्ज है, वह धारा 53(4) के अनुसार आवश्यक पक्षकार है, इसलिए उसे छोड़कर कराया गया विभाजन पक्षकारों का दोष लिए होता है।
+
+क्या कृषि भूमि का बँटवारा न्यायालय जाए बिना हो सकता है?
+हाँ। धारा 53(2)(i) सहकाश्तकारों के आपसी agreement से विभाजन की अनुमति देती है, पर agreement दो विषयों पर होना चाहिए: भूमि का विभाजन, और उन हिस्सों पर rent का वितरण। उसके बाद राजस्व अभिलेख में नामांतरण कराया जाता है। समझौते को लिखित एवं पंजीकृत करा लेना आगे का विवाद टालता है।
+
+यदि भूमि का स्वामित्व ही विवादित हो तो?
+जहाँ टाइटल विवादित हो, केवल हिस्से नहीं, वहाँ पहले सिविल न्यायालय में स्वामित्व का निर्धारण आवश्यक हो सकता है; उसके बाद राजस्व न्यायालय विभाजन करता है।
+
+यह लेख केवल सामान्य जानकारी हेतु है और इसे विधिक परामर्श नहीं माना जाए। अपने विशिष्ट मामले में मार्गदर्शन हेतु किसी योग्य अधिवक्ता से परामर्श करें।
+
+शुभम ओझा एवं एसोसिएट्स
+ 
+अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर  ·  दूरभाष: +91 70230 51275  ·  WhatsApp
+ 
+राज्य से बाहर के मुवक्किलों हेतु फोन/वीडियो कॉल पर परामर्श उपलब्ध।
+
+संबंधित लेख
+
+संपत्ति विधि
+राजस्थान में बँटवारे का वाद: पारिवारिक संपत्ति का विभाजन
+ संपत्ति विधि
+बेटी का पैतृक संपत्ति में अधिकार: विनीता शर्मा के बाद
+ संपत्ति विधि
+राजस्थान में भू-राजस्व विधि: नामांतरण, खसरा एवं राजस्व न्यायालय
+
+बार काउंसिल ऑफ इंडिया सूचना: यह वेबसाइट केवल सूचना हेतु है और इसे विधिक परामर्श नहीं माना जाए। इस वेबसाइट को देखने मात्र से अधिवक्ता-मुवक्किल संबंध स्थापित नहीं होता।
+
+📞 Call Now
  💬 WhatsApp
 
 ---
@@ -3189,184 +3232,6 @@ FIR Registration: Your Rights Under BNSS 2023
 
 ---
 
-# Section 482 BNSS: Anticipatory Bail, Text, Grounds & Procedure
-URL: https://shubhamojhaandassociates.com/articles/anticipatory-bail-bnss.html
-
-Home
- ›
- Legal Insights
- ›
- Section 482 BNSS — Anticipatory Bail: Provision, Grounds & Procedure
-
-Criminal Law
-
-# Section 482 BNSS — Anticipatory Bail: Provision, Grounds & Procedure
-
-By Shubham Ojha, BA LL.B., LL.M., ICWA (Foundation) | Advocate, Rajasthan High Court, Jodhpur
- 
- April 2026
-
-In short: Section 482 of the BNSS, 2023 is the anticipatory bail provision — the successor to Section 438 CrPC. It allows a person who apprehends arrest on an accusation of a non-bailable offence to apply to the Court of Session or the High Court for a direction that, in the event of arrest, he shall be released on bail. Sub-section (2) sets out the conditions a court may attach; sub-section (3) covers arrest without warrant; and sub-section (4) bars anticipatory bail altogether for offences under Sections 65 and 70(2) of the BNS.
-
-Chamber page: anticipatory and regular bail matters at Jodhpur, the Sessions Court and the High Court.
-
-Anticipatory bail is a direction given in advance: if this person is arrested on this accusation, release him on bail. Section 482 of the Bharatiya Nagarik Suraksha Sanhita, 2023 carries that power. It replaced Section 438 of the Code of Criminal Procedure, 1973 on 1 July 2024. The Court of Session and the High Court hold the power concurrently. At Jodhpur almost every application goes to the Sessions Judge first, and reaches the Rajasthan High Court only if it fails there or if the case has a reason to start higher.
-
-Text of Section 482, Bharatiya Nagarik Suraksha Sanhita, 2023
-
-Bare Act, Act No. 46 of 2023 — reproduced verbatim. Replaces Section 438 of the Code of Criminal Procedure, 1973.
-
-(1)When any person has reason to believe that he may be arrested on an accusation of having committed a non-bailable offence, he may apply to the High Court or the Court of Session for a direction under this section; and that Court may, if it thinks fit, direct that in the event of such arrest, he shall be released on bail.
-
-(2)When the High Court or the Court of Session makes a direction under sub-section (1), it may include such conditions in such directions in the light of the facts of the particular case, as it may think fit, including— (i) a condition that the person shall make himself available for interrogation by a police officer as and when required; (ii) a condition that the person shall not, directly or indirectly, make any inducement, threat or promise to any person acquainted with the facts of the case so as to dissuade him from disclosing such facts to the Court or to any police officer; (iii) a condition that the person shall not leave India without the previous permission of the Court; (iv) such other condition as may be imposed under sub-section (3) of section 480, as if the bail were granted under that section.
-
-(3)If such person is thereafter arrested without warrant by an officer in charge of a police station on such accusation, and is prepared either at the time of arrest or at any time while in the custody of such officer to give bail, he shall be released on bail; and if a Magistrate taking cognizance of such offence decides that a warrant should be issued in the first instance against that person, he shall issue a bailable warrant in conformity with the direction of the Court under sub-section (1).
-
-(4)Nothing in this section shall apply to any case involving the arrest of any person on accusation of having committed an offence under section 65 and sub-section (2) of section 70 of the Bharatiya Nyaya Sanhita, 2023.
-
-Sub-section (4) refers to Sections 65 and 70(2) of the Bharatiya Nyaya Sanhita, 2023 — the offences of rape of a woman under sixteen years and gang rape of a woman under eighteen years.  ·  यह धारा हिंदी में पढ़ें →
-
-## What changed from Section 438 CrPC, and what did not
- 
-Read the two sections side by side and sub-sections (1), (2) and (3) are the same words. The cross-reference in clause (iv) of sub-section (2) moved from Section 437(3) CrPC to Section 480(3) BNSS, which is the matching provision on mandatory bail conditions. The real change is in sub-section (4). Section 438(4) CrPC listed Sections 376(3), 376AB, 376DA and 376DB of the Indian Penal Code. Section 482(4) BNSS lists Section 65 and Section 70(2) of the Bharatiya Nyaya Sanhita, which are the same offences renumbered: rape of a woman under sixteen, rape of a woman under twelve, and gang rape of a woman under eighteen.
- 
-So the test, the forum and the conditions are what they were in 1973. What changed around the section matters more. Section 35 BNSS now limits arrest itself, and Section 173(3) BNSS allows a preliminary enquiry before an FIR in a band of offences. Both are discussed below, because they decide whether an application is needed at all.
-
-## Who can apply, and when
- 
-The words are "reason to believe that he may be arrested". Three points follow from them.
- 
-First, no FIR is needed. In Gurbaksh Singh Sibbia v. State of Punjab (1980) a Constitution Bench held that registration of a case is not a condition precedent; what is needed is a belief founded on reasonable grounds, not a vague fear. A written complaint to the police, a notice to appear, or a threat of a complaint with the facts spelt out is enough to move. A bare "they may do something" is not.
- 
-Second, the offence must be non-bailable. For a bailable offence Section 478 BNSS gives bail as of right at the police station, so Section 482 has no work to do.
- 
-Third, arrest must be a real prospect. Section 35(1)(b) BNSS says that for an offence punishable up to seven years the police may arrest without warrant only if arrest is necessary for one of five listed reasons, and the officer must record those reasons in writing. Where arrest is not required, Section 35(3) obliges the officer to issue a notice to appear instead, and Section 35(5) says a person who complies with that notice shall not be arrested for that offence unless the officer records reasons why he ought to be. Section 35(7) adds that a person above sixty years or infirm, accused of an offence punishable with less than three years, cannot be arrested without prior permission of an officer not below Deputy Superintendent of Police. A person holding a Section 35(3) notice and attending on it is often safer than he thinks. The court will ask why he needs more.
- 
-There is one more clock. Section 173(3) BNSS lets the officer in charge, with permission of a Deputy Superintendent of Police, hold a preliminary enquiry for up to fourteen days before registering a case for a cognizable offence punishable with three years or more but less than seven. During those fourteen days there is no FIR yet, and an application founded on the complaint alone is possible if the facts are concrete.
-
-## Sessions Court or High Court at Jodhpur
- 
-Both courts have the power. Neither sub-section says which comes first. Practice at the Rajasthan High Court is settled: the Sessions Court is approached first, and the High Court on refusal or where the case has a reason to start there, such as a question the Sessions Judge cannot conveniently decide, or an accused who is a resident of another State and faces several cases. A direct application at the High Court is not barred, but the Bench will ask why the Sessions Court was bypassed, and the answer must be on the record.
- 
-At the principal seat at Jodhpur the application is registered as an S.B. Criminal Miscellaneous Bail Application under Section 482 BNSS. It is heard by a Single Bench. If arrest is imminent an urgent listing is sought, and the court commonly grants interim protection with a direction to join the investigation and lists the matter after the State files a reply with the case diary.
- 
-The order of forums also decides the papers. In the Sessions Court the application is filed with the FIR, the applicant's affidavit of facts and antecedents, and a copy of any notice received. At the High Court the refusal order of the Sessions Judge is added, and the grounds answer that order paragraph by paragraph.
-
-## What the court weighs
- 
-Section 482 does not list factors. The factors come from Sibbia and from thirty years of practice after it: the nature and gravity of the accusation; the applicant's antecedents, including whether he has earlier been in custody on conviction; the possibility of his fleeing; and whether the accusation is made with the object of injuring or humiliating him by having him arrested. Two further points carry weight at Jodhpur in practice. The first is parity: a co-accused on the same footing who already has bail. The second is the stage of investigation: once the charge-sheet is filed without arrest, the need for custodial interrogation has usually gone, and the court says so.
- 
-The court also asks what custodial interrogation would add. Where the evidence is documentary, a bank record or a registered deed, the answer is usually nothing, and that is a strong ground. Where the recovery of a weapon or of money is pending, the State presses for custody and the application is harder.
-
-## Conditions, bond and sureties
- 
-Section 482(2) lists three conditions by name: availability for interrogation, no inducement or threat to any person acquainted with the facts, and no leaving India without permission. Clause (iv) imports Section 480(3), which applies where the offence is punishable with seven years or more or falls under Chapter VI, VII or XVII of the BNS, and requires three further terms: attendance under the bond, no similar offence, and no tampering with evidence. In practice the order reads like a standard set: report to the investigating officer on fixed dates, surrender the passport where flight is a live concern, do not contact the complainant.
- 
-The bond is governed by Section 484 BNSS: its amount is fixed with regard to the circumstances of the case and shall not be excessive, and the High Court or Court of Session may reduce a bail amount demanded by a police officer or Magistrate. Section 485 requires the bond and the sureties' bonds to carry the conditions. Section 486 requires every surety to declare before the court how many persons he already stands surety for. A surety who hides an earlier bond risks the bail itself.
- 
-Breach of a condition is a ground for cancellation. Section 483(3) BNSS allows the High Court or Court of Session to direct that any person released on bail under Chapter XXXV be arrested and committed to custody. The protection is real, but it is conditional in both directions.
-
-## After the order
- 
-Sub-section (3) does two things. If the police arrest the person without warrant on that accusation and he is prepared to give bail, the officer in charge shall release him on bail; the direction binds the station. And if a Magistrate taking cognizance decides to issue a warrant in the first instance, it shall be a bailable warrant in conformity with the direction. The order therefore travels with the case into the trial court.
- 
-Does it lapse when the charge-sheet is filed? No. In Sushila Aggarwal v. State (NCT of Delhi) (2020) a Constitution Bench held that anticipatory bail need not be limited to a fixed period and does not end automatically on the filing of the charge-sheet or on summons; unless the granting court writes in a time limit, the protection continues until the end of the trial. A well-drafted order asks for exactly that.
- 
-If anticipatory bail is refused and the person is arrested, the remedy moves to regular bail under Section 480 before the Magistrate or under Section 483 before the Sessions Court or High Court. The arithmetic of custody then matters: Section 187(3) BNSS gives default bail after sixty days in custody for most offences and ninety days where the offence is punishable with death, life or ten years or more, if the charge-sheet is not filed by then.
-
-## Where Section 482 does not reach
- 
-The statutory bar in sub-section (4). No anticipatory bail for an accusation under Section 65 BNS (rape of a woman under sixteen, or under twelve) or Section 70(2) BNS (gang rape of a woman under eighteen). For regular bail in those cases Section 483(1) adds a second proviso: notice of the application to the Public Prosecutor within fifteen days of receipt of the notice, and Section 483(2) makes the presence of the informant or a person authorised by him obligatory at the hearing.
- 
-SC/ST (Prevention of Atrocities) Act, 1989. Section 18 says nothing in Section 438 of the Code applies to an accusation under that Act, and Section 18A(2), inserted in 2018, repeats the bar "notwithstanding any judgment or order or direction of any Court". Courts have examined whether the FIR discloses an offence under the Act at all, and where it does not the bar does not operate; where it does, no Section 482 application lies. The remedy against a Special Court order granting or refusing bail is an appeal to the High Court under Section 14A(2) of that Act, to be filed within ninety days under Section 14A(3), with an outer limit of one hundred and eighty days. That appeal, not a fresh bail application, is the route at Jodhpur.
- 
-NDPS Act, 1985. Section 37(1)(b) bars release on bail for offences under Sections 19, 24 and 27A and for offences involving commercial quantity unless the Public Prosecutor has been heard and the court is satisfied that there are reasonable grounds for believing the accused is not guilty and is not likely to offend while on bail. The section does not name anticipatory bail, but these twin conditions apply to it, and for a commercial quantity pre-arrest relief is rarely granted.
- 
-Economic offences. Section 482 applies, but Section 45 of the Prevention of Money-Laundering Act carries its own twin conditions and the Enforcement Directorate is a separate arresting agency, so a PMLA accusation is worked separately from the predicate offence.
-
-## Papers to gather before the first hearing
-
-The FIR, if registered. Section 173(2) BNSS gives the informant a free copy; the accused obtains it from the court record or the police website.
- 
-Any notice under Section 35(3) BNSS, with proof of the dates on which the applicant attended.
- 
-The complaint or the papers that found the apprehension, where there is no FIR yet.
- 
-Proof of residence and identity, and of the applicant's roots in the district: employment, property, family.
- 
-A list of earlier cases, if any, with their stage. Hiding an antecedent is the fastest way to lose the application.
- 
-Documents that answer the accusation: the agreement, the bank statement, the registered deed, the medical record. These are annexed, not argued from memory.
- 
-The Sessions Court's refusal order, when the application is at the High Court.
-
-## Step by step at Jodhpur
-
-Fix the offence and its punishment. If it is bailable, Section 478 applies and no application is needed. If it is in Section 482(4), the SC/ST Act or Section 37 NDPS, the route is different, as above.
- 
-Check Section 35. If a notice to appear has been issued, comply with it and keep the record. The application is stronger with that record and may be unnecessary.
- 
-Decide the forum: Sessions Court of the district where the case is registered, or the High Court with a reason on record.
- 
-Draft the grounds around the facts: how the apprehension arose, why custodial interrogation adds nothing, the applicant's roots, parity if any.
- 
-Seek interim protection on the first date with an undertaking to join the investigation.
- 
-On the final order, execute the bond and the sureties' bonds with the conditions written in, and serve a copy on the investigating officer and the police station.
- 
-Keep every condition. Attendance dates and passport surrender are checked when the State moves for cancellation.
-
-How these applications are actually moved, how urgency is sought and what a family should gather before the first hearing is set out in our guide to bail matters in the Jodhpur courts. The five kinds of bail under the BNSS, with default bail and the Section 479 half-sentence rule, are compared in Hindi at ज़मानत के प्रकार और प्रक्रिया.
- 
-Which court at Jodhpur takes which kind of matter, and what papers to carry to a first meeting, is set out on the page on advocates in Jodhpur and the forums there.
-
-Questions people ask before filing
-
-Can I apply for anticipatory bail before an FIR is registered?
-Yes. Section 482(1) BNSS speaks of reason to believe that one may be arrested, not of an FIR. In Gurbaksh Singh Sibbia v. State of Punjab (1980) the Supreme Court held that registration of a case is not a condition precedent, provided the apprehension rests on concrete facts. A complaint to the police, a Section 35(3) notice or a preliminary enquiry under Section 173(3) is enough to found an application if the accusation feared is spelt out.
-
-Should the application be filed in the Sessions Court or directly in the High Court?
-Both courts have concurrent power under Section 482 BNSS. At Jodhpur the settled practice is the Sessions Court first and the Rajasthan High Court on refusal, or where a reason to start higher is on record. A direct application is not barred, but the Bench asks why the Sessions Court was bypassed.
-
-Does anticipatory bail end when the charge-sheet is filed?
-No. In Sushila Aggarwal v. State (NCT of Delhi) (2020) a Constitution Bench held that the protection need not be limited in time and does not lapse on the filing of the charge-sheet or on summons. Unless the granting court writes in a time limit, it continues until the end of the trial, and Section 482(3) BNSS requires a Magistrate issuing a warrant in the first instance to make it bailable.
-
-Is anticipatory bail available in SC/ST Act or NDPS cases?
-Section 18 and Section 18A(2) of the SC/ST (Prevention of Atrocities) Act bar it where the FIR discloses an offence under that Act; the remedy against a Special Court order on bail is an appeal under Section 14A(2) within ninety days. In NDPS matters Section 37(1)(b) applies its twin conditions to offences under Sections 19, 24, 27A and to commercial quantity, so pre-arrest relief is rarely granted there.
-
-What conditions does the court usually impose?
-Section 482(2) BNSS names three: availability for interrogation, no inducement or threat to witnesses, and no leaving India without permission. Clause (iv) imports the Section 480(3) conditions for offences punishable with seven years or more. Courts commonly add passport surrender and fixed reporting dates. Breach allows cancellation under Section 483(3).
-
-Which offences are excluded by Section 482(4) BNSS?
-Accusations under Section 65 of the Bharatiya Nyaya Sanhita (rape of a woman under sixteen years, and under twelve years) and Section 70(2) (gang rape of a woman under eighteen years). In those cases only regular bail can be sought, with notice to the Public Prosecutor under the second proviso to Section 483(1) and the informant's presence under Section 483(2).
-
-This article is for informational purposes only and does not constitute legal advice. For specific legal guidance on your matter, please consult a qualified advocate.
-
-Shubham Ojha & Associates
- 
-Advocates, Rajasthan High Court, Jodhpur  ·  +91 70230 51275  ·  WhatsApp
-
-Related Articles
-
-Criminal Law
- 
-NDPS Act Defence: Key Strategies and Recent Supreme Court Judgments
-
-Criminal Law
- 
-Bail in India: Types, Procedure and Your Fundamental Right to Liberty
-
-Criminal Law
- 
-FIR Registration: Your Right Under Law and What to Do If Police Refuse
-
-Bar Council of India Notice: This website is for informational purposes only and does not constitute legal advice. Visiting this website does not create an attorney-client relationship.
-
-📞 Call
- 💬 WhatsApp
-
----
-
 # Writ Petition in the Rajasthan High Court: Articles 226 and 227
 URL: https://shubhamojhaandassociates.com/articles/writ-petition-articles-226-227.html
 
@@ -3455,6 +3320,81 @@ Service Law Matters: Challenging Government Orders Through Writ Petitions
 Criminal Law
  
 FIR Registration: Your Right Under Law and What to Do If Police Refuse
+
+Bar Council of India Notice: This website is for informational purposes only and does not constitute legal advice. Visiting this website does not create an attorney-client relationship.
+
+📞 Call
+ 💬 WhatsApp
+
+---
+
+# Property Disputes in Rajasthan: Partition, Title, Revenue Courts
+URL: https://shubhamojhaandassociates.com/articles/property-disputes-rajasthan.html
+
+Home
+ ›
+ Legal Insights
+ ›
+ Property Disputes in Rajasthan: Partition, Title and the Revenue Courts
+
+Property Law
+
+# Property Disputes in Rajasthan: Partition, Title and the Revenue Courts
+
+By Shubham Ojha, BA LL.B., LL.M., ICWA (Foundation) | Advocate, Rajasthan High Court, Jodhpur
+ 
+ April 2026
+
+Property disputes are among the most frequently litigated matters in Rajasthan, and the first question is rarely what the dispute is about. It is which forum can hear it at all. Jurisdiction is split between the civil courts under the Code of Civil Procedure, 1908, the revenue courts under the Rajasthan Tenancy Act, 1955 and the Rajasthan Land Revenue Act, 1956, and the Board of Revenue at the apex of the revenue hierarchy. The working test is the classification of the land. A title dispute over a non-agricultural plot belongs to the civil court. Anything touching khatedari rights, mutation or land classification belongs to the revenue side. Getting this wrong is expensive, because a plaint presented in the wrong forum is returned, and by the time it is filed again the other side has usually moved the revenue record along.
+
+A partition suit over agricultural land in Rajasthan is not a civil suit at all, and this is the point on which clients are most often misled. Section 53 of the Rajasthan Tenancy Act, 1955 governs the division of a holding. Entry 3 in the Part-Suits table of the Third Schedule makes a suit for division of a holding triable by the Assistant Collector, and prescribes no period of limitation for it. Section 207(1) places every suit listed in that Schedule before a revenue court, and Section 207(2) bars any other court from taking cognizance of it, or of any suit resting on a cause of action for which the revenue court could grant relief. Section 53(1) was omitted with effect from 11 November 1992. What survives is Section 53(2): a holding is divided either by agreement between the co-tenants covering both the division and the distribution of rent over the several portions, or by the decree or order of a competent court in a suit by one or more co-tenants. Section 53(4) requires every co-tenant and the landholder to be joined. Applications stall for months on that sub-section alone, because one absent co-tenant was treated as a formality.
+
+Where a partition does belong to the civil court, Order XX Rule 18 CPC is often cited as though it were the provision under which the suit is filed. It is not. A civil suit is instituted under Section 9; Rule 18 governs the form of the decree after the court has decided to partition. The distinction decides what happens next. Under Rule 18(1), where the decree relates to an estate assessed to the payment of revenue to the Government, the court declares the rights of the several parties but must direct the partition itself to be made by the Collector, or by a gazetted subordinate deputed by him, in accordance with Section 54 CPC. A Local Commissioner has no role in that class of case. The Commissioner belongs to Rule 18(2), which covers other immovable and movable property, where the court may pass a preliminary decree declaring shares and give such further directions as are required. Where a single dwelling cannot conveniently be divided, a sale and distribution of the proceeds may be sought instead of physical division.
+
+Title disputes arise when two parties claim ownership of the same property. The rule is that the plaintiff must prove their own title and cannot succeed on the weakness of the defendant’s (nemo dat quod non habet). Registered sale deeds, gift deeds, succession documents, mutation entries and proof of continuous possession are the ordinary material. One caution about the mutation entry: it is a fiscal record kept for the collection of revenue and does not by itself create or extinguish title, as the Rajasthan land revenue procedure sets out. Clients arrive at Jodhpur with a Jamabandi carrying their name and treat it as conclusive. It is evidence of what the revenue record says. It is not a decree of ownership.
+
+Adverse possession is commonly described as arising under Section 27 of the Limitation Act, 1963. Section 27 does less than that. It extinguishes the owner’s right once the period limited for a suit for possession has run out, and nothing more. The period comes from the Schedule. Article 65 gives twelve years for a suit for possession of immovable property based on title, counted from the date the defendant’s possession becomes adverse to the plaintiff, which is not the date on which possession began. Against the State the figure is different. Article 112 allows thirty years for a suit by or on behalf of the Central Government or a State Government. That one difference decides a great many encroachment matters over siwai chak and other government land in this district, where twelve years is assumed and thirty is the answer. There is also no rule that a woman’s property cannot be lost to adverse possession. The actual provision is narrow: Explanation (b) to Article 65 says that where the suit is by a Hindu or Muslim entitled to possession on the death of a Hindu or Muslim female, the defendant’s possession is deemed to become adverse only when that female dies. It postpones the starting point for the reversioner. It confers no immunity.
+
+For a buyer, due diligence in Rajasthan runs through two systems, and neither of them is a grievance portal. Revenue records, the Jamabandi and the Girdawari, are on Apna Khata at apnakhata.raj.nic.in. Registered instruments and the encumbrance position are checked through the registration department’s e-Panjiyan system and at the Sub-Registrar’s office for the tehsil in which the land falls. Pending litigation has to be searched separately on the district court and High Court portals, because nothing in a revenue record discloses an injunction. Where the seller claims through inheritance, ask for the succession document and not merely the mutation that followed it. An indemnity clause in the sale agreement is worth having, but it is a claim in damages against a person who may by then not be worth suing. The verification done before the deed is executed is worth more than the clause drafted afterwards.
+
+Before any of this is reached the civil side settles a smaller question: which court the plaint actually goes to. Section 16 CPC fixes that by the land and not by the parties. A suit for the recovery of immovable property, for partition, for foreclosure, sale or redemption of a mortgage, or for the determination of any other right to or interest in immovable property is instituted in the court within the local limits of whose jurisdiction the property is situate. The proviso is the exception worth knowing: where the relief sought can be entirely obtained through the defendant’s personal obedience, the suit may instead be brought where the defendant actually and voluntarily resides, carries on business or personally works for gain. Section 17 answers the case that recurs here, a family holding partly inside Jodhpur city and partly in a tehsil outside it. The suit may then be instituted in any court within whose limits any portion of the property is situate, but only if, in respect of the value of the subject-matter, the entire claim is cognizable by that court. Convenience does not decide it. That proviso does. Section 18 deals with the boundary that is itself uncertain: a court may record a statement of the uncertainty and proceed, and its decree stands as though the property lay within its limits, an appellate or revisional court refusing the objection later unless there was no reasonable ground for the uncertainty at institution and a failure of justice has followed. Choosing wrong is not fatal. It is slow. Order VII Rule 10 returns the plaint to be presented to the court in which the suit should have been instituted, with the date of presentation, the date of return and the reasons endorsed on it. Rule 10A is the sub-rule few plaintiffs use and most should: where the defendant has already appeared, the court must intimate its decision before returning the plaint, and on the plaintiff’s application it fixes the date of appearance before the court named for the fresh presentation and gives notice to both sides, so that no fresh summons is needed there. The price is that a plaintiff who applies under Rule 10A gives up the appeal against the order of return. Which of the forums at Jodhpur a property matter belongs to in the first place, civil or revenue, is sorted in a separate note on the courts at Jodhpur and which of them a property suit is presented to.
+
+Frequently asked questions
+
+Is a partition suit over agricultural land in Rajasthan filed in the civil court?
+No. Section 207(1) of the Rajasthan Tenancy Act, 1955 places every suit listed in the Third Schedule before a revenue court, and Entry 3 of that Schedule makes a suit for division of a holding triable by the Assistant Collector. Section 207(2) bars any other court from taking cognizance of it. A plaint for partition of khatedari land presented in the civil court at Jodhpur is returned.
+
+Does a Jamabandi entry or a mutation prove ownership?
+No. The Jamabandi is a fiscal record kept for the collection of revenue; a mutation entry records who pays, and does not by itself create or extinguish title. It is evidence of what the revenue record says. Ownership is proved through registered sale or gift deeds, succession documents and proof of possession, and the plaintiff must prove their own title rather than the weakness of the defendant's.
+
+Which civil court hears a suit about immovable property?
+Section 16 of the Code of Civil Procedure, 1908 fixes it by the land: a suit for recovery of immovable property, partition, or any right to or interest in it is instituted in the court within whose local limits the property is situate. Where the property lies in two jurisdictions, for example partly in Jodhpur city and partly in a tehsil outside it, Section 17 allows the suit in either.
+
+How long before adverse possession bars the owner's suit?
+Article 65 of the Schedule to the Limitation Act, 1963 gives twelve years for a suit for possession based on title, counted from the date the defendant's possession becomes adverse, not from the date it began. Against the Central or a State Government, Article 112 allows thirty years. Section 27 then extinguishes the owner's right once the period has run out; it does not itself confer title.
+
+Who actually divides revenue-paying land after a civil partition decree?
+Under Order XX Rule 18(1) of the Code of Civil Procedure, where the decree relates to an estate assessed to the payment of revenue to the Government, the court declares the rights of the parties but the partition itself is made by the Collector, or a gazetted subordinate deputed by him, under Section 54. A Local Commissioner is appointed only under Rule 18(2), for other immovable and movable property.
+
+This article is for informational purposes only and does not constitute legal advice. For specific legal guidance on your matter, please consult a qualified advocate.
+
+Shubham Ojha & Associates
+ 
+Advocates, Rajasthan High Court, Jodhpur  ·  +91 70230 51275  ·  WhatsApp
+
+Related Articles
+
+Civil Law
+ 
+Arbitration vs. Litigation: Choosing the Right Dispute Resolution Path
+
+Property Law
+ 
+Land Revenue Laws in Rajasthan: Mutation, Khasra & Revenue Court Proceedings
+
+Civil Law
+ 
+Specific Performance of Contracts: When Can You Force a Sale?
 
 Bar Council of India Notice: This website is for informational purposes only and does not constitute legal advice. Visiting this website does not create an attorney-client relationship.
 
