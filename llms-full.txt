@@ -8,7 +8,7 @@ Hours: 12 noon–10:00 PM IST, Monday to Saturday; Sunday closed. Languages: Hin
 The chamber takes matters at Jodhpur in bail and criminal defence, property and mutation (नामांतरण), land revenue, maintenance and family law, cheque bounce, writ petitions and DRT/SARFAESI — at the Rajasthan High Court (Principal Seat, Jodhpur) and the District and Sessions Courts, Jodhpur.
 Full text of the main pages: https://shubhamojhaandassociates.com/llms-full.txt
 
-This file holds the full text of the main pages, current on 2026-11-29. Index: https://shubhamojhaandassociates.com/llms.txt
+This file holds the full text of the main pages, current on 2026-11-30. Index: https://shubhamojhaandassociates.com/llms.txt
 
 
 ---
@@ -60,7 +60,7 @@ Agricultural land is different. Partition of khatedari land is a revenue suit un
  
 Both are often taken to be Jodhpur matters. Neither is heard here. A bank’s possession notice under the SARFAESI Act, 2002 is challenged by an application under Section 17 before the Debts Recovery Tribunal at Jaipur, within forty-five days of the measure; the stages before and after that application are on the chamber’s bank-notice page for Jodhpur borrowers. A revenue matter that has passed the Revenue Appellate Authority goes on to the Board of Revenue at Ajmer. A petition filed in the wrong place costs days that a forty-five-day limit cannot spare.
  
-Service disputes are the opposite case. A Central Government employee’s matter goes to the Central Administrative Tribunal, Jodhpur Bench, which does sit here. So does the Rajasthan High Court’s principal seat, and a State employee’s service order is usually challenged there, by a writ petition, or before the Rajasthan Civil Services Appellate Tribunal.
+Service disputes are the opposite case. A Central Government employee’s matter goes to the Central Administrative Tribunal, Jodhpur Bench, which does sit here. So does the Rajasthan High Court’s principal seat, and a State employee’s service order is usually challenged there, by a writ petition, or before the Rajasthan Civil Services Appellate Tribunal. Where the grievance is pension or gratuity withheld after retirement, a transfer, a suspension or a charge sheet, the stage the matter has reached decides both the authority whose order is carried to Court and what the petition can ask for on the first day.
 
 ## What to bring
  
@@ -1552,13 +1552,21 @@ This guide is written from the chamber of Shubham Ojha & Associates at Ratanada,
 
 ## Questions asked most often
 
-### Does the advocate have to be in Jodhpur?
+### Which bench of the Rajasthan High Court will hear a matter from Jodhpur?
  
-No. Section 30 of the Advocates Act permits appearance anywhere in India. The practical consideration is whether the advocate appears in that forum regularly, and whether someone can attend a listing at short notice.
+The principal seat of the Rajasthan High Court is at Jodhpur. Matters arising from the western districts — including Jodhpur, Barmer, Jaisalmer, Pali, Sirohi and Jalore — are filed at the Jodhpur Bench; matters from the Jaipur side are filed at the Jaipur Bench. The district in which the cause of action arose, not the address of the party, ordinarily decides the bench.
 
 ### My FIR is in another district but I live in Jodhpur. Where does the petition go?
  
 Ordinarily to the bench having jurisdiction over the district where the FIR was registered, not where the accused lives. The police station on the first page of the FIR usually settles it.
+
+### Is a bank auction or SARFAESI matter from Jodhpur heard in Jodhpur?
+ 
+No. An application under Section 17 of the SARFAESI Act, 2002 by a borrower in Rajasthan is filed before the Debts Recovery Tribunal at Jaipur, not before a court at Jodhpur. A writ petition against the measures may lie before the High Court at Jodhpur, but the Supreme Court has repeatedly held that the statutory remedy before the Tribunal is to be exhausted first.
+
+### Does an advocate have to be based in Jodhpur to appear at the Jodhpur Bench?
+ 
+No. An advocate enrolled with any State Bar Council may appear before any court in India under Section 30 of the Advocates Act, 1961. What matters in practice is whether the advocate regularly appears in the particular forum, because listing practice, filing procedure and registry objections differ between forums.
 
 ### Can a matter be discussed before any papers are filed?
  
@@ -2872,6 +2880,119 @@ URL: https://shubhamojhaandassociates.com/articles/agricultural-land-partition-r
 
 ---
 
+# FIR कैसे रद्द होती है: BNSS धारा 528 Quashing Petition
+URL: https://shubhamojhaandassociates.com/articles/fir-kaise-radad-karaen-bnss-528-hi.html
+
+मुख्य पृष्ठ›
+ विधिक जानकारी›
+ FIR Quashing — BNSS धारा 528
+
+आपराधिक विधि
+
+# FIR कैसे रद्द होती है — BNSS धारा 528 के तहत Quashing Petition
+
+लेखक: शुभम ओझा, BA LL.B., LL.M., ICWA (Foundation) | अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर
+ जून 2026
+
+अगर किसी के खिलाफ FIR दर्ज हो जाए — चाहे सच्ची हो या झूठी — तो सबसे पहला सवाल यही आता है: क्या इसे रद्द कराया जा सकता है? जवाब है: हाँ, कुछ परिस्थितियों में। FIR Quashing वह प्रक्रिया है जिसमें High Court अपनी inherent power का इस्तेमाल करके एक दर्ज FIR या पूरी आपराधिक कार्यवाही को पूरी तरह रद्द कर देती है। BNSS 2023 की धारा 528 (पुराने CrPC की धारा 482 का नया रूप) यही power देती है। Rajasthan HC को यह power प्राप्त है और वह इसका प्रयोग बहुत carefully करती है, क्योंकि यह एक extraordinary remedy है, routine नहीं। एक बात शुरू में ही समझ लें: quashing होती है FIR के face value पर, यानी petition के समय police की final report का इंतज़ार नहीं होता, न ही trial का।
+
+धारा 528 BNSS का मूल पाठ (Bare Act) और हिंदी सार
+
+भारतीय नागरिक सुरक्षा संहिता, 2023 (अधिनियम सं. 46 of 2023)। शीर्ष टिप्पणी: “Saving of inherent powers of High Court.” अंग्रेज़ी पाठ यथावत; हिंदी सार अनौपचारिक अनुवाद है, प्रामाणिक पाठ अंग्रेज़ी ही है। पाठ 23 सितम्बर 2026 को bare Act से मिलाया गया।
+
+528.Nothing in this Sanhita shall be deemed to limit or affect the inherent powers of the High Court to make such orders as may be necessary to give effect to any order under this Sanhita, or to prevent abuse of the process of any Court or otherwise to secure the ends of justice.
+
+हिंदी सार 528: इस संहिता की कोई भी बात High Court की उन अंतर्निहित (inherent) शक्तियों को सीमित या प्रभावित नहीं करेगी, जिनके तहत वह ऐसे आदेश कर सके जो इस संहिता के किसी आदेश को प्रभावी बनाने के लिए, या किसी न्यायालय की प्रक्रिया के दुरुपयोग (abuse of process) को रोकने के लिए, या न्याय के उद्देश्यों की पूर्ति के लिए आवश्यक हों।
+
+धारा 528 पुरानी CrPC की धारा 482 का शब्दशः वही पाठ है। केवल एक शब्द बदला है: “this Code” की जगह “this Sanhita”। इसीलिए धारा 482 पर बने सारे निर्णय R. P. Kapur (1960), Bhajan Lal (1992), Gian Singh (2012) आज भी उतने ही लागू हैं। ध्यान रहे, यह शक्ति केवल High Court के पास है; Sessions Court या Magistrate FIR quash नहीं कर सकते।  ·  Read this section in English →
+
+Rajasthan HC में quashing के जो grounds काम करते हैं वो मुख्यतः Supreme Court के दो landmark cases से आते हैं: R. P. Kapur v. State of Punjab (1960) और State of Haryana v. Bhajan Lal (1992)। सबसे मज़बूत ground यह है कि FIR में कोई cognizable offence face value पर भी नहीं बनता, यानी अगर FIR में लिखी गई सारी बातें सच मान भी लें, तो भी कानूनी अपराध नहीं बनता। दूसरा ground जो Jodhpur में बहुत frequently आता है: किसी civil या property dispute को criminal रंग दे दिया गया हो। पैसे का लेन-देन हो, ज़मीन का झगड़ा हो, business में मतभेद हो, और FIR दबाव बनाने के लिए ठोक दी गई हो। तीसरा ground जो courts बहुत seriously लेते हैं: दोनों parties के बीच genuine settlement हो गई हो। यह खासतौर पर compoundable offences में काम करता है।
+ 
+अब एक बात absolutely clear कर दें: कुछ cases में quashing नहीं मिलती, चाहे कितना भी ज़ोर लगाएं। Murder, rape, POCSO, NDPS, corruption जैसे heinous offences में HC quashing petition dismiss कर देती है। Supreme Court ने Narinder Singh v. State of Punjab (2014) में साफ कहा: serious और heinous offences में settlement का ground नहीं चलता, चाहे दोनों parties राज़ी हों। इन cases में quashing की जगह bail application पर focus करना कहीं ज़्यादा practical है। BNSS §482 (sessions court bail) और §483 (HC bail): ये रास्ते उन cases में ज़्यादा काम के हैं जहाँ quashing का scope नहीं है।
+ 
+Quashing petition High Court की criminal side में file होती है। इसके साथ सबसे ज़रूरी relief माँगी जाती है: Interim Stay on Arrest। यह petition pending रहने तक कोई गिरफ्तारी नहीं होती। यह practically बहुत valuable होता है। Rajasthan HC में generally petition file होते ही अगली या उसके बाद वाली date पर notice issue होती है और interim protection पर सुनवाई होती है। Timeline के बारे में honestly बताएं: final quashing में 6 महीने से 2 साल तक कुछ भी हो सकता है, court का workload और opposing party का cooperation बहुत कुछ तय करता है। पर interim protection आमतौर पर जल्दी मिल जाती है, और यही कारण है कि quashing petition को लोग जल्दी file करते हैं।
+ 
+Documents की बात करें तो quashing petition के लिए कम से कम ये चाहिए: FIR की certified copy (धारा 173(2) BNSS के तहत informant या victim को यह मुफ़्त और तुरंत मिलती है; आरोपी को FIR और बाक़ी police papers धारा 230 BNSS के तहत Magistrate से मिलते हैं, पेशी के चौदह दिन के भीतर, मुफ़्त), chargesheet अगर file हो चुकी है, settlement deed या agreement अगर ground वही है, और जो भी documents यह दिखाएं कि FIR दुर्भावनापूर्ण (malicious) है या civil dispute को criminal बनाया गया है। एक practical बात जो लोग अक्सर miss करते हैं: quashing petition file करने से पहले anticipatory bail का option भी साथ में explore करें। दोनों simultaneously चल सकती हैं। अगर petition में time लगे, तो anticipatory bail उस दौरान protect करती है। यह combined strategy Rajasthan HC में काफी common है और समझदारी भरी भी। अग्रिम और नियमित ज़मानत जोधपुर में किस क्रम में लगती हैं — पहले सेशन न्यायालय, फिर उच्च न्यायालय — और परिवार कौन-से कागज़ पहले जुटाए, यह जोधपुर में ज़मानत की प्रक्रिया में अलग से लिखा है।
+
+## राजस्थान हाईकोर्ट, जोधपुर में धारा 528 की याचिका: क्या लगता है, कैसे चलती है
+ 
+कौन-सी पीठ। यह पक्षकार के पते से तय नहीं होता। यह उस ज़िले से तय होता है जहाँ के थाने में FIR दर्ज हुई है। पश्चिमी ज़िलों — जोधपुर, बाड़मेर, जैसलमेर, पाली, सिरोही, जालोर — की FIR पर याचिका जोधपुर की मुख्यपीठ (Principal Seat) पर लगती है, और जयपुर तरफ़ के ज़िलों की जयपुर पीठ पर। कसौटी यही है कि cause of action कहाँ पैदा हुआ, या नीचे की अदालत कहाँ बैठती है। जोधपुर में रहने वाले व्यक्ति के विरुद्ध किसी पूर्वी ज़िले में FIR दर्ज हो जाए, तो याचिका जयपुर की ही होगी। कौन-सा कागज़ जोधपुर में किस अदालत के पास जाता है, यह जोधपुर के न्यायालय — कौन-सा मामला कहाँ पर अलग से लिखा है। याचिका High Court की criminal side में S.B. Criminal Misc. Petition के रूप में दाख़िल होती है, और उस बेंच के सामने लगती है जिसे उस समय लागू roster में criminal miscellaneous matters दिए गए हों।
+ 
+फाइल में क्या लगता है। कम से कम चार चीज़ें। FIR की प्रति। chargesheet, अगर दाख़िल हो चुकी है। नीचे की अदालत के वे आदेश जिनका असर मामले पर पड़ा है — remand, cognizance, process। और अगर आधार समझौता है, तो वह समझौता लिखित और विधिवत् हस्ताक्षरित रूप में। FIR की प्रति किस अधिकार से मिलती है, यह ऊपर कागज़ों वाले हिस्से में दिया जा चुका है — धारा 173(2) BNSS informant और victim को वह मुफ़्त और तत्काल (forthwith) दिलाती है। जोधपुर में धारा 528 की याचिका के साथ शपथ-पत्र (affidavit) नहीं लगाया जाता; index, synopsis और petition इसी रूप में पेश होते हैं।
+ 
+रोक की प्रार्थना अलग अर्ज़ी में होती है। गिरफ़्तारी पर या आगे की कार्यवाही पर अंतरिम रोक (interim stay) मुख्य याचिका की प्रार्थना के भीतर नहीं माँगी जाती। वह मुख्य याचिका के साथ दाख़िल होने वाली एक अलग application होती है, और पहली सुनवाई पर बहस उसी पर होती है। notice State को Public Prosecutor के मार्फ़त जाती है, और जहाँ अदालत उचित समझे, de-facto complainant यानी प्रथम सूचनाकर्ता या पीड़ित को भी। इसका व्यावहारिक अर्थ यह है कि फाइल पूरी हो तो पहली तारीख़ पर दो चीज़ें तय हो सकती हैं: notice, और गिरफ़्तारी से संरक्षण।
+ 
+इस अवस्था में अदालत क्या नहीं देखती। धारा 528 की सुनवाई mini-trial नहीं होती। अदालत यह तय करने नहीं बैठती कि किसका कथन सच है और किसका झूठ। जो तथ्य विवादित हैं और साक्ष्य से ही तय हो सकते हैं, वे trial के लिए छोड़ दिए जाते हैं। इसीलिए "हम निर्दोष हैं" अपने आप में quashing का आधार नहीं बनता; आधार यह बनता है कि FIR में लिखी सारी बातें सच मान लेने पर भी कोई अपराध नहीं बनता, या प्रक्रिया का दुरुपयोग (abuse of process) सामने है — धारा 528 का पाठ भी इन्हीं दो शब्दों पर टिका है। जहाँ अनुसंधान अभी शुरुआती अवस्था में है और कागज़ अधूरे हैं, वहाँ अदालत आमतौर पर हस्तक्षेप से बचती है।
+ 
+समझौता और compounding दो अलग रास्ते हैं। यह अंतर सबसे ज़्यादा मिलाया जाता है। धारा 359 BNSS में अपराधों की एक सूची (Table) है जिन्हें पीड़ित पक्ष स्वयं compound कर सकता है, और एक दूसरी सूची जिन्हें उस अदालत की अनुमति से जिसके सामने मुक़दमा लंबित है। यह काम मुक़दमे वाली अदालत में होता है, High Court में नहीं। आरोपी का commitment हो चुका हो, या सज़ा के बाद अपील लंबित हो, तो उस अदालत की leave आवश्यक है जिसके सामने मामला है (धारा 359(5))। compounding का असर उस आरोपी के लिए दोषमुक्ति (acquittal) जैसा होता है (धारा 359(8)), और धारा 359(9) साफ़ कहती है कि इस धारा के बाहर कोई अपराध compound नहीं किया जा सकता। इसका सीधा मतलब यह है: अपराध उस सूची में है, तो समझौते का रास्ता नीचे की अदालत में है; सूची में नहीं है, तो समझौते को आधार बनाकर धारा 528 में High Court आना पड़ता है, और वहाँ अदालत पहले यही देखती है कि विवाद मूलतः निजी है या उसमें जनहित बचा हुआ है।
+
+अक्सर पूछे जाने वाले सवाल
+
+FIR Quashing और Bail में क्या फर्क है?
+Bail गिरफ्तारी के बाद या पहले (anticipatory) मिलने वाली राहत है — केस चलता रहता है। Quashing (BNSS §528) पूरी FIR/proceedings को ही रद्द कर देती है — केस वहीं खत्म। Quashing मिलना कठिन पर permanent relief है; bail मिलना अपेक्षाकृत आसान है।
+
+FIR Quashing में कितना समय लगता है?
+High Court में quashing petition पर interim stay generally 1-4 सुनवाइयों में मिल जाती है। Final quashing में 6 महीने से 2 साल तक लग सकते हैं — court का workload, opposing party का response, और grounds पर निर्भर करता है।
+
+Settlement होने के बाद भी FIR रद्द होगी?
+Compoundable offences में settlement quashing का valid और strong ground है। Supreme Court ने Gian Singh v. State of Punjab (2012) में कहा — personal disputes में जहाँ दोनों parties ने सुलह कर ली, HC justice का उद्देश्य पूरा हुआ मानकर quash कर सकती है। Non-compoundable serious offences में यह ground नहीं चलता।
+
+जो सवाल असल में पूछे जाते हैं
+
+चैम्बर में ये सवाल जिन शब्दों में आते हैं, लगभग उन्हीं शब्दों में।
+
+FIR रद्द (quash) होने का मतलब क्या है, और क्या उसके बाद भी मुक़दमा चलता रहेगा?
+Quashing का मतलब है कि FIR और उससे निकली पूरी criminal proceeding शुरू से ख़त्म मानी जाती है। यह bail से बिल्कुल अलग चीज़ है। Bail में मुक़दमा चलता रहता है और आप बाहर रहते हैं; quashing में मुक़दमा ही नहीं बचता।
+
+Quashing petition दाख़िल करने की कोई समय-सीमा (limitation) है?
+धारा 528 में कोई limitation तय नहीं की गई है। पर देरी का कारण petition में बताना पड़ता है। जितनी देर होगी, court उतना ही यह पूछेगा कि अब तक चुप क्यों रहे।
+
+क्या police ख़ुद FIR रद्द कर सकती है, या Magistrate कर सकता है?
+नहीं। Inherent power केवल High Court के पास है। Police अधिक से अधिक final report लगा सकती है, और उसे स्वीकार या अस्वीकार करना Magistrate का काम है; वह FIR quash करना नहीं कहलाता।
+
+एक ही FIR में पाँच आरोपी हैं और समझौता सिर्फ़ दो से हुआ है। बाक़ियों का क्या होगा?
+Court समझौते के आधार पर केवल उन्हीं आरोपियों के विरुद्ध कार्यवाही रद्द कर सकता है जिनसे समझौता हुआ है। बाक़ियों पर मुक़दमा चलता रहेगा। ऐसे मामलों में हर आरोपी की अलग भूमिका देखी जाती है, इसलिए एक का रद्द होना दूसरे के लिए अपने आप कोई आधार नहीं बनता।
+
+जोधपुर bench में settlement के आधार पर quashing हो तो complainant को जाना ज़रूरी है?
+समझौते वाली petition में court को यह तसल्ली चाहिए कि समझौता असली है और दबाव में नहीं हुआ। इसीलिए व्यवहार में complainant की पहचान और बयान की अपेक्षा की जाती है, और केवल काग़ज़ी affidavit पर बात अक्सर आगे नहीं बढ़ती।
+
+धारा 528 की petition उच्च न्यायालय में जाती है, जोधपुर क्षेत्राधिकार के मामलों में जोधपुर पीठ में, और पहली बैठक में FIR, कोई अंतरिम आदेश तथा समझौते का ब्यौरा साथ चाहिए होता है। चैंबर का विवरण, नामांकन संख्या और समय जोधपुर में अधिवक्ता — किस न्यायालय में कौन-सा काम पृष्ठ पर है। FIR जिस थाने की है, वही प्रायः तय कर देता है कि petition जोधपुर पीठ में जाएगी या जयपुर में; पश्चिमी जिलों की यह कसौटी हिंदी में जोधपुर में वकील पृष्ठ पर है। थाने से उच्च न्यायालय तक पूरा फौजदारी क्रम — मजिस्ट्रेट, सेशन न्यायालय और विशेष न्यायालय — हिंदी में जोधपुर में फौजदारी मामले पृष्ठ पर है।
+
+Roman Hindi me poochhe jaane wale sawal
+
+Ye teen sawal chamber me isi roop me aate hain.
+
+FIR quash kaise hoti hai?
+Rasta ek hi hai: High Court me BNSS dhara 528 ki petition. Police khud FIR radd nahi karti, aur Magistrate ya Sessions Court ke paas yah inherent power nahi hai. Petition FIR ke face value par padhi jaati hai, aur uske saath giraftari ya aage ki karyawahi par rok ki alag arzi lagti hai. Jodhpur ki mukhya peeth ya Jaipur bench — yah us zile se tay hota hai jahan FIR darj hui, na ki aapke pate se.
+
+Samjhauta ho gaya to FIR radd hogi kya?
+Do alag raaste hain. Agar apradh dhara 359 BNSS ki Table me hai, to samjhauta usi adalat me compound hota hai jahan mukadma lambit hai, aur uska asar us aaropi ke liye acquittal jaisa hota hai (dhara 359(8)). Agar apradh us suchi me nahi hai, to samjhaute ko aadhar banakar High Court me 528 ki petition lagti hai. Gambhir aparadhon me samjhauta apne aap me aadhar nahi banta, chahe dono paksh raazi hon.
+
+FIR radd hone me kitna samay lagta hai?
+Koi nishchit avadhi nahi hai. Pehli ya doosri tarikh par interim protection ka faisla aam taur par ho jata hai; final sunwai State ke jawab aur us bench ki cause-list par nirbhar karti hai, aur uska andaza upar diya gaya hai. Samay ko sabse zyada badalne wali cheez file ki taiyari hai — FIR, chargesheet aur samjhauta pehle se saath hon to pehli tarikh hi kaam ki ho jati hai.
+
+यह लेख केवल सामान्य जानकारी हेतु है और इसे विधिक परामर्श नहीं माना जाए। अपने विशिष्ट मामले में मार्गदर्शन हेतु किसी योग्य अधिवक्ता से परामर्श करें।
+
+शुभम ओझा एवं एसोसिएट्स
+ 
+अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर  ·  दूरभाष: +91 70230 51275  ·  WhatsApp
+
+संबंधित लेख
+
+आपराधिक विधि
+गिरफ्तारी के बाद आपके कानूनी अधिकार — BNSS 2023
+ आपराधिक विधि
+Anticipatory Bail: अग्रिम ज़मानत की सम्पूर्ण प्रक्रिया
+ आपराधिक विधि
+FIR Registration: Your Rights Under BNSS 2023
+
+बार काउंसिल ऑफ इंडिया सूचना: यह वेबसाइट केवल सूचना हेतु है और इसे विधिक परामर्श नहीं माना जाए। इस वेबसाइट को देखने मात्र से अधिवक्ता-मुवक्किल संबंध स्थापित नहीं होता।
+
+📞 Call Now
+ 💬 WhatsApp
+
+---
+
 # सरकारी कर्मचारी सेवा विवाद: CAT जोधपुर, Tribunal या High Court
 URL: https://shubhamojhaandassociates.com/articles/sarkari-karmchari-seva-vivad-cat-tribunal-rajasthan-hi.html
 
@@ -2921,7 +3042,7 @@ Railway, डाक विभाग, केंद्रीय मंत्रा�
  
 राज्य कर्मचारियों के लिए अलग व्यवस्था है — राजस्थान सिविल सेवा अपील अधिकरण, जो Rajasthan Civil Services (Service Matters Appellate Tribunals) Act, 1976 के अंतर्गत गठित है। Seniority, promotion, pay fixation, transfer और pension जैसे मामले इसके समक्ष आते हैं। अपील आदेश से 6 माह के भीतर प्रस्तुत करनी होती है, और उससे पहले विभागीय appeal का रास्ता पूरा करना होता है। मुख्य पीठ जयपुर में है। जोधपुर में एक स्थायी बेंच मई 2023 में स्वीकृत की गई थी (उच्च न्यायालय का पुराना heritage भवन); अपील दाख़िल करने से पहले अधिकरण की मौजूदा बैठक-व्यवस्था की पुष्टि कर लेना उचित रहता है।
  
-कुछ श्रेणियाँ अधिकरण की परिधि से बाहर रखी गई हैं — जैसे न्यायपालिका के कर्मचारी और लोक सेवा आयोग से जुड़े मामले — और जहाँ नियम की संवैधानिक वैधता को ही चुनौती देनी हो, वहाँ भी अधिकरण उपयुक्त forum नहीं। ऐसे मामले सीधे राजस्थान उच्च न्यायालय में अनुच्छेद 226 की writ petition से जाते हैं। कौन-सा दरवाज़ा सही है यह तय करना पहला और सबसे महँगा निर्णय होता है — ग़लत forum में वर्ष भर लगाकर लौटना असामान्य नहीं। writ के दायरे पर विस्तार से देखें Writ Petitions under Articles 226 & 227 (English) और Service Law Matters: Challenging Government Orders (English)।
+कुछ श्रेणियाँ अधिकरण की परिधि से बाहर रखी गई हैं — जैसे न्यायपालिका के कर्मचारी और लोक सेवा आयोग से जुड़े मामले — और जहाँ नियम की संवैधानिक वैधता को ही चुनौती देनी हो, वहाँ भी अधिकरण उपयुक्त forum नहीं। ऐसे मामले सीधे राजस्थान उच्च न्यायालय में अनुच्छेद 226 की writ petition से जाते हैं। कौन-सा दरवाज़ा सही है यह तय करना पहला और सबसे महँगा निर्णय होता है — ग़लत forum में वर्ष भर लगाकर लौटना असामान्य नहीं। writ के दायरे पर विस्तार से देखें Writ Petitions under Articles 226 & 227 (English) और Service Matter in the Rajasthan High Court: Pension, Transfer, Suspension (English)।
 
 ## सस्पेंड कर दिया गया है — क्या यह सज़ा है? वेतन मिलेगा?
  
@@ -3001,7 +3122,7 @@ CAT के आदेश से असंतुष्ट हूँ — क्य�
 संबंधित लेख
 
 सेवा विधि
-Service Law Matters: Challenging Government Orders Through Writ Petitions
+Service Matter in the Rajasthan High Court: Pension, Transfer, Suspension
  संवैधानिक विधि
 Writ Petitions under Articles 226 & 227
  सामान्य प्रश्न
@@ -3132,119 +3253,6 @@ How to File a Consumer Complaint Under the Consumer Protection Act 2019
 Bar Council of India Notice: This website is for informational purposes only and does not constitute legal advice. Visiting this website does not create an attorney-client relationship.
 
 📞 Call
- 💬 WhatsApp
-
----
-
-# FIR कैसे रद्द होती है: BNSS धारा 528 Quashing Petition
-URL: https://shubhamojhaandassociates.com/articles/fir-kaise-radad-karaen-bnss-528-hi.html
-
-मुख्य पृष्ठ›
- विधिक जानकारी›
- FIR Quashing — BNSS धारा 528
-
-आपराधिक विधि
-
-# FIR कैसे रद्द होती है — BNSS धारा 528 के तहत Quashing Petition
-
-लेखक: शुभम ओझा, BA LL.B., LL.M., ICWA (Foundation) | अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर
- जून 2026
-
-अगर किसी के खिलाफ FIR दर्ज हो जाए — चाहे सच्ची हो या झूठी — तो सबसे पहला सवाल यही आता है: क्या इसे रद्द कराया जा सकता है? जवाब है: हाँ, कुछ परिस्थितियों में। FIR Quashing वह प्रक्रिया है जिसमें High Court अपनी inherent power का इस्तेमाल करके एक दर्ज FIR या पूरी आपराधिक कार्यवाही को पूरी तरह रद्द कर देती है। BNSS 2023 की धारा 528 (पुराने CrPC की धारा 482 का नया रूप) यही power देती है। Rajasthan HC को यह power प्राप्त है और वह इसका प्रयोग बहुत carefully करती है, क्योंकि यह एक extraordinary remedy है, routine नहीं। एक बात शुरू में ही समझ लें: quashing होती है FIR के face value पर, यानी petition के समय police की final report का इंतज़ार नहीं होता, न ही trial का।
-
-धारा 528 BNSS का मूल पाठ (Bare Act) और हिंदी सार
-
-भारतीय नागरिक सुरक्षा संहिता, 2023 (अधिनियम सं. 46 of 2023)। शीर्ष टिप्पणी: “Saving of inherent powers of High Court.” अंग्रेज़ी पाठ यथावत; हिंदी सार अनौपचारिक अनुवाद है, प्रामाणिक पाठ अंग्रेज़ी ही है। पाठ 23 सितम्बर 2026 को bare Act से मिलाया गया।
-
-528.Nothing in this Sanhita shall be deemed to limit or affect the inherent powers of the High Court to make such orders as may be necessary to give effect to any order under this Sanhita, or to prevent abuse of the process of any Court or otherwise to secure the ends of justice.
-
-हिंदी सार 528: इस संहिता की कोई भी बात High Court की उन अंतर्निहित (inherent) शक्तियों को सीमित या प्रभावित नहीं करेगी, जिनके तहत वह ऐसे आदेश कर सके जो इस संहिता के किसी आदेश को प्रभावी बनाने के लिए, या किसी न्यायालय की प्रक्रिया के दुरुपयोग (abuse of process) को रोकने के लिए, या न्याय के उद्देश्यों की पूर्ति के लिए आवश्यक हों।
-
-धारा 528 पुरानी CrPC की धारा 482 का शब्दशः वही पाठ है। केवल एक शब्द बदला है: “this Code” की जगह “this Sanhita”। इसीलिए धारा 482 पर बने सारे निर्णय R. P. Kapur (1960), Bhajan Lal (1992), Gian Singh (2012) आज भी उतने ही लागू हैं। ध्यान रहे, यह शक्ति केवल High Court के पास है; Sessions Court या Magistrate FIR quash नहीं कर सकते।  ·  Read this section in English →
-
-Rajasthan HC में quashing के जो grounds काम करते हैं वो मुख्यतः Supreme Court के दो landmark cases से आते हैं: R. P. Kapur v. State of Punjab (1960) और State of Haryana v. Bhajan Lal (1992)। सबसे मज़बूत ground यह है कि FIR में कोई cognizable offence face value पर भी नहीं बनता, यानी अगर FIR में लिखी गई सारी बातें सच मान भी लें, तो भी कानूनी अपराध नहीं बनता। दूसरा ground जो Jodhpur में बहुत frequently आता है: किसी civil या property dispute को criminal रंग दे दिया गया हो। पैसे का लेन-देन हो, ज़मीन का झगड़ा हो, business में मतभेद हो, और FIR दबाव बनाने के लिए ठोक दी गई हो। तीसरा ground जो courts बहुत seriously लेते हैं: दोनों parties के बीच genuine settlement हो गई हो। यह खासतौर पर compoundable offences में काम करता है।
- 
-अब एक बात absolutely clear कर दें: कुछ cases में quashing नहीं मिलती, चाहे कितना भी ज़ोर लगाएं। Murder, rape, POCSO, NDPS, corruption जैसे heinous offences में HC quashing petition dismiss कर देती है। Supreme Court ने Narinder Singh v. State of Punjab (2014) में साफ कहा: serious और heinous offences में settlement का ground नहीं चलता, चाहे दोनों parties राज़ी हों। इन cases में quashing की जगह bail application पर focus करना कहीं ज़्यादा practical है। BNSS §482 (sessions court bail) और §483 (HC bail): ये रास्ते उन cases में ज़्यादा काम के हैं जहाँ quashing का scope नहीं है।
- 
-Quashing petition High Court की criminal side में file होती है। इसके साथ सबसे ज़रूरी relief माँगी जाती है: Interim Stay on Arrest। यह petition pending रहने तक कोई गिरफ्तारी नहीं होती। यह practically बहुत valuable होता है। Rajasthan HC में generally petition file होते ही अगली या उसके बाद वाली date पर notice issue होती है और interim protection पर सुनवाई होती है। Timeline के बारे में honestly बताएं: final quashing में 6 महीने से 2 साल तक कुछ भी हो सकता है, court का workload और opposing party का cooperation बहुत कुछ तय करता है। पर interim protection आमतौर पर जल्दी मिल जाती है, और यही कारण है कि quashing petition को लोग जल्दी file करते हैं।
- 
-Documents की बात करें तो quashing petition के लिए कम से कम ये चाहिए: FIR की certified copy (धारा 173(2) BNSS के तहत informant या victim को यह मुफ़्त और तुरंत मिलती है; आरोपी को FIR और बाक़ी police papers धारा 230 BNSS के तहत Magistrate से मिलते हैं, पेशी के चौदह दिन के भीतर, मुफ़्त), chargesheet अगर file हो चुकी है, settlement deed या agreement अगर ground वही है, और जो भी documents यह दिखाएं कि FIR दुर्भावनापूर्ण (malicious) है या civil dispute को criminal बनाया गया है। एक practical बात जो लोग अक्सर miss करते हैं: quashing petition file करने से पहले anticipatory bail का option भी साथ में explore करें। दोनों simultaneously चल सकती हैं। अगर petition में time लगे, तो anticipatory bail उस दौरान protect करती है। यह combined strategy Rajasthan HC में काफी common है और समझदारी भरी भी। अग्रिम और नियमित ज़मानत जोधपुर में किस क्रम में लगती हैं — पहले सेशन न्यायालय, फिर उच्च न्यायालय — और परिवार कौन-से कागज़ पहले जुटाए, यह जोधपुर में ज़मानत की प्रक्रिया में अलग से लिखा है।
-
-## राजस्थान हाईकोर्ट, जोधपुर में धारा 528 की याचिका: क्या लगता है, कैसे चलती है
- 
-कौन-सी पीठ। यह पक्षकार के पते से तय नहीं होता। यह उस ज़िले से तय होता है जहाँ के थाने में FIR दर्ज हुई है। पश्चिमी ज़िलों — जोधपुर, बाड़मेर, जैसलमेर, पाली, सिरोही, जालोर — की FIR पर याचिका जोधपुर की मुख्यपीठ (Principal Seat) पर लगती है, और जयपुर तरफ़ के ज़िलों की जयपुर पीठ पर। कसौटी यही है कि cause of action कहाँ पैदा हुआ, या नीचे की अदालत कहाँ बैठती है। जोधपुर में रहने वाले व्यक्ति के विरुद्ध किसी पूर्वी ज़िले में FIR दर्ज हो जाए, तो याचिका जयपुर की ही होगी। कौन-सा कागज़ जोधपुर में किस अदालत के पास जाता है, यह जोधपुर के न्यायालय — कौन-सा मामला कहाँ पर अलग से लिखा है। याचिका High Court की criminal side में S.B. Criminal Misc. Petition के रूप में दाख़िल होती है, और उस बेंच के सामने लगती है जिसे उस समय लागू roster में criminal miscellaneous matters दिए गए हों।
- 
-फाइल में क्या लगता है। कम से कम चार चीज़ें। FIR की प्रति। chargesheet, अगर दाख़िल हो चुकी है। नीचे की अदालत के वे आदेश जिनका असर मामले पर पड़ा है — remand, cognizance, process। और अगर आधार समझौता है, तो वह समझौता लिखित और विधिवत् हस्ताक्षरित रूप में। FIR की प्रति किस अधिकार से मिलती है, यह ऊपर कागज़ों वाले हिस्से में दिया जा चुका है — धारा 173(2) BNSS informant और victim को वह मुफ़्त और तत्काल (forthwith) दिलाती है। जोधपुर में धारा 528 की याचिका के साथ शपथ-पत्र (affidavit) नहीं लगाया जाता; index, synopsis और petition इसी रूप में पेश होते हैं।
- 
-रोक की प्रार्थना अलग अर्ज़ी में होती है। गिरफ़्तारी पर या आगे की कार्यवाही पर अंतरिम रोक (interim stay) मुख्य याचिका की प्रार्थना के भीतर नहीं माँगी जाती। वह मुख्य याचिका के साथ दाख़िल होने वाली एक अलग application होती है, और पहली सुनवाई पर बहस उसी पर होती है। notice State को Public Prosecutor के मार्फ़त जाती है, और जहाँ अदालत उचित समझे, de-facto complainant यानी प्रथम सूचनाकर्ता या पीड़ित को भी। इसका व्यावहारिक अर्थ यह है कि फाइल पूरी हो तो पहली तारीख़ पर दो चीज़ें तय हो सकती हैं: notice, और गिरफ़्तारी से संरक्षण।
- 
-इस अवस्था में अदालत क्या नहीं देखती। धारा 528 की सुनवाई mini-trial नहीं होती। अदालत यह तय करने नहीं बैठती कि किसका कथन सच है और किसका झूठ। जो तथ्य विवादित हैं और साक्ष्य से ही तय हो सकते हैं, वे trial के लिए छोड़ दिए जाते हैं। इसीलिए "हम निर्दोष हैं" अपने आप में quashing का आधार नहीं बनता; आधार यह बनता है कि FIR में लिखी सारी बातें सच मान लेने पर भी कोई अपराध नहीं बनता, या प्रक्रिया का दुरुपयोग (abuse of process) सामने है — धारा 528 का पाठ भी इन्हीं दो शब्दों पर टिका है। जहाँ अनुसंधान अभी शुरुआती अवस्था में है और कागज़ अधूरे हैं, वहाँ अदालत आमतौर पर हस्तक्षेप से बचती है।
- 
-समझौता और compounding दो अलग रास्ते हैं। यह अंतर सबसे ज़्यादा मिलाया जाता है। धारा 359 BNSS में अपराधों की एक सूची (Table) है जिन्हें पीड़ित पक्ष स्वयं compound कर सकता है, और एक दूसरी सूची जिन्हें उस अदालत की अनुमति से जिसके सामने मुक़दमा लंबित है। यह काम मुक़दमे वाली अदालत में होता है, High Court में नहीं। आरोपी का commitment हो चुका हो, या सज़ा के बाद अपील लंबित हो, तो उस अदालत की leave आवश्यक है जिसके सामने मामला है (धारा 359(5))। compounding का असर उस आरोपी के लिए दोषमुक्ति (acquittal) जैसा होता है (धारा 359(8)), और धारा 359(9) साफ़ कहती है कि इस धारा के बाहर कोई अपराध compound नहीं किया जा सकता। इसका सीधा मतलब यह है: अपराध उस सूची में है, तो समझौते का रास्ता नीचे की अदालत में है; सूची में नहीं है, तो समझौते को आधार बनाकर धारा 528 में High Court आना पड़ता है, और वहाँ अदालत पहले यही देखती है कि विवाद मूलतः निजी है या उसमें जनहित बचा हुआ है।
-
-अक्सर पूछे जाने वाले सवाल
-
-FIR Quashing और Bail में क्या फर्क है?
-Bail गिरफ्तारी के बाद या पहले (anticipatory) मिलने वाली राहत है — केस चलता रहता है। Quashing (BNSS §528) पूरी FIR/proceedings को ही रद्द कर देती है — केस वहीं खत्म। Quashing मिलना कठिन पर permanent relief है; bail मिलना अपेक्षाकृत आसान है।
-
-FIR Quashing में कितना समय लगता है?
-High Court में quashing petition पर interim stay generally 1-4 सुनवाइयों में मिल जाती है। Final quashing में 6 महीने से 2 साल तक लग सकते हैं — court का workload, opposing party का response, और grounds पर निर्भर करता है।
-
-Settlement होने के बाद भी FIR रद्द होगी?
-Compoundable offences में settlement quashing का valid और strong ground है। Supreme Court ने Gian Singh v. State of Punjab (2012) में कहा — personal disputes में जहाँ दोनों parties ने सुलह कर ली, HC justice का उद्देश्य पूरा हुआ मानकर quash कर सकती है। Non-compoundable serious offences में यह ground नहीं चलता।
-
-जो सवाल असल में पूछे जाते हैं
-
-चैम्बर में ये सवाल जिन शब्दों में आते हैं, लगभग उन्हीं शब्दों में।
-
-FIR रद्द (quash) होने का मतलब क्या है, और क्या उसके बाद भी मुक़दमा चलता रहेगा?
-Quashing का मतलब है कि FIR और उससे निकली पूरी criminal proceeding शुरू से ख़त्म मानी जाती है। यह bail से बिल्कुल अलग चीज़ है। Bail में मुक़दमा चलता रहता है और आप बाहर रहते हैं; quashing में मुक़दमा ही नहीं बचता।
-
-Quashing petition दाख़िल करने की कोई समय-सीमा (limitation) है?
-धारा 528 में कोई limitation तय नहीं की गई है। पर देरी का कारण petition में बताना पड़ता है। जितनी देर होगी, court उतना ही यह पूछेगा कि अब तक चुप क्यों रहे।
-
-क्या police ख़ुद FIR रद्द कर सकती है, या Magistrate कर सकता है?
-नहीं। Inherent power केवल High Court के पास है। Police अधिक से अधिक final report लगा सकती है, और उसे स्वीकार या अस्वीकार करना Magistrate का काम है; वह FIR quash करना नहीं कहलाता।
-
-एक ही FIR में पाँच आरोपी हैं और समझौता सिर्फ़ दो से हुआ है। बाक़ियों का क्या होगा?
-Court समझौते के आधार पर केवल उन्हीं आरोपियों के विरुद्ध कार्यवाही रद्द कर सकता है जिनसे समझौता हुआ है। बाक़ियों पर मुक़दमा चलता रहेगा। ऐसे मामलों में हर आरोपी की अलग भूमिका देखी जाती है, इसलिए एक का रद्द होना दूसरे के लिए अपने आप कोई आधार नहीं बनता।
-
-जोधपुर bench में settlement के आधार पर quashing हो तो complainant को जाना ज़रूरी है?
-समझौते वाली petition में court को यह तसल्ली चाहिए कि समझौता असली है और दबाव में नहीं हुआ। इसीलिए व्यवहार में complainant की पहचान और बयान की अपेक्षा की जाती है, और केवल काग़ज़ी affidavit पर बात अक्सर आगे नहीं बढ़ती।
-
-धारा 528 की petition उच्च न्यायालय में जाती है, जोधपुर क्षेत्राधिकार के मामलों में जोधपुर पीठ में, और पहली बैठक में FIR, कोई अंतरिम आदेश तथा समझौते का ब्यौरा साथ चाहिए होता है। चैंबर का विवरण, नामांकन संख्या और समय जोधपुर में अधिवक्ता — किस न्यायालय में कौन-सा काम पृष्ठ पर है। FIR जिस थाने की है, वही प्रायः तय कर देता है कि petition जोधपुर पीठ में जाएगी या जयपुर में; पश्चिमी जिलों की यह कसौटी हिंदी में जोधपुर में वकील पृष्ठ पर है। थाने से उच्च न्यायालय तक पूरा फौजदारी क्रम — मजिस्ट्रेट, सेशन न्यायालय और विशेष न्यायालय — हिंदी में जोधपुर में फौजदारी मामले पृष्ठ पर है।
-
-Roman Hindi me poochhe jaane wale sawal
-
-Ye teen sawal chamber me isi roop me aate hain.
-
-FIR quash kaise hoti hai?
-Rasta ek hi hai: High Court me BNSS dhara 528 ki petition. Police khud FIR radd nahi karti, aur Magistrate ya Sessions Court ke paas yah inherent power nahi hai. Petition FIR ke face value par padhi jaati hai, aur uske saath giraftari ya aage ki karyawahi par rok ki alag arzi lagti hai. Jodhpur ki mukhya peeth ya Jaipur bench — yah us zile se tay hota hai jahan FIR darj hui, na ki aapke pate se.
-
-Samjhauta ho gaya to FIR radd hogi kya?
-Do alag raaste hain. Agar apradh dhara 359 BNSS ki Table me hai, to samjhauta usi adalat me compound hota hai jahan mukadma lambit hai, aur uska asar us aaropi ke liye acquittal jaisa hota hai (dhara 359(8)). Agar apradh us suchi me nahi hai, to samjhaute ko aadhar banakar High Court me 528 ki petition lagti hai. Gambhir aparadhon me samjhauta apne aap me aadhar nahi banta, chahe dono paksh raazi hon.
-
-FIR radd hone me kitna samay lagta hai?
-Koi nishchit avadhi nahi hai. Pehli ya doosri tarikh par interim protection ka faisla aam taur par ho jata hai; final sunwai State ke jawab aur us bench ki cause-list par nirbhar karti hai, aur uska andaza upar diya gaya hai. Samay ko sabse zyada badalne wali cheez file ki taiyari hai — FIR, chargesheet aur samjhauta pehle se saath hon to pehli tarikh hi kaam ki ho jati hai.
-
-यह लेख केवल सामान्य जानकारी हेतु है और इसे विधिक परामर्श नहीं माना जाए। अपने विशिष्ट मामले में मार्गदर्शन हेतु किसी योग्य अधिवक्ता से परामर्श करें।
-
-शुभम ओझा एवं एसोसिएट्स
- 
-अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर  ·  दूरभाष: +91 70230 51275  ·  WhatsApp
-
-संबंधित लेख
-
-आपराधिक विधि
-गिरफ्तारी के बाद आपके कानूनी अधिकार — BNSS 2023
- आपराधिक विधि
-Anticipatory Bail: अग्रिम ज़मानत की सम्पूर्ण प्रक्रिया
- आपराधिक विधि
-FIR Registration: Your Rights Under BNSS 2023
-
-बार काउंसिल ऑफ इंडिया सूचना: यह वेबसाइट केवल सूचना हेतु है और इसे विधिक परामर्श नहीं माना जाए। इस वेबसाइट को देखने मात्र से अधिवक्ता-मुवक्किल संबंध स्थापित नहीं होता।
-
-📞 Call Now
  💬 WhatsApp
 
 ---
