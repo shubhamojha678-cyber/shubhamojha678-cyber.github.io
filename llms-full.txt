@@ -8,7 +8,7 @@ Hours: 12 noon–10:00 PM IST, Monday to Saturday; Sunday closed. Languages: Hin
 The chamber takes matters at Jodhpur in bail and criminal defence, property and mutation (नामांतरण), land revenue, maintenance and family law, cheque bounce, writ petitions and DRT/SARFAESI — at the Rajasthan High Court (Principal Seat, Jodhpur) and the District and Sessions Courts, Jodhpur.
 Full text of the main pages: https://shubhamojhaandassociates.com/llms-full.txt
 
-This file holds the full text of the main pages, current on 2026-11-30. Index: https://shubhamojhaandassociates.com/llms.txt
+This file holds the full text of the main pages, current on 2026-12-01. Index: https://shubhamojhaandassociates.com/llms.txt
 
 
 ---
@@ -235,7 +235,7 @@ URL: https://shubhamojhaandassociates.com/jodhpur-vakil-hi.html
  
 किराएदार की बेदखली राजस्थान किराया नियंत्रण अधिनियम, 2001 के अंतर्गत Rent Tribunal में जाती है, और दुर्घटना का दावा मोटर दुर्घटना दावा अधिकरण में। केन्द्र सरकार के कर्मचारी का सेवा विवाद केन्द्रीय प्रशासनिक अधिकरण (CAT) की जोधपुर पीठ सुनती है, जो इसी शहर में बैठती है। राज्य कर्मचारी का मामला अलग है: वह सामान्यतः उच्च न्यायालय में writ से, या राजस्थान सिविल सेवा अपील अधिकरण में उठता है।
  
-दो कागज़ अक्सर जोधपुर के समझ लिए जाते हैं। दोनों यहाँ नहीं सुने जाते। पहला, बैंक का कब्ज़ा नोटिस: SARFAESI अधिनियम, 2002 (बैंक द्वारा गिरवी सम्पत्ति की वसूली का क़ानून) की धारा 17 का आवेदन DRT, यानी ऋण वसूली अधिकरण, जयपुर में लगता है, और 45 दिन के भीतर। दूसरा, राजस्व अपील प्राधिकारी से आगे का राजस्व मामला, जो अजमेर जाता है। पैंतालीस दिन की परिसीमा में ग़लत जगह दाख़िल याचिका के लिए दिन बचते नहीं।
+दो कागज़ अक्सर जोधपुर के समझ लिए जाते हैं। दोनों यहाँ नहीं सुने जाते। पहला, बैंक का कब्ज़ा नोटिस: SARFAESI अधिनियम, 2002 (बैंक द्वारा गिरवी सम्पत्ति की वसूली का क़ानून) की धारा 17 का आवेदन DRT, यानी ऋण वसूली अधिकरण, जयपुर में लगता है, और 45 दिन के भीतर। नोटिस आने से DRT तक का यह पूरा रास्ता, हर चरण की अपनी घड़ी के साथ, बैंक के SARFAESI नोटिस वाले पृष्ठ पर अंग्रेज़ी में दिया है। दूसरा, राजस्व अपील प्राधिकारी से आगे का राजस्व मामला, जो अजमेर जाता है। पैंतालीस दिन की परिसीमा में ग़लत जगह दाख़िल याचिका के लिए दिन बचते नहीं।
 
 ## कौन-सी पीठ: जिला तय करता है, पता नहीं
  
@@ -1877,7 +1877,7 @@ Pati Ne Ghar Se Nikal Diya? Bharan Poshan Ka Adhikar — BNSS Section 144
 
 पति के पक्ष की भी सुन लीजिए, क्योंकि दोनों तरफ के मुवक्किल मेरे पास आते हैं। बचाव के रास्ते सीमित पर वास्तविक हैं — अगर पत्नी बिना पर्याप्त कारण के अलग रह रही हो, या आपसी सहमति से अलग रहने का समझौता हो, तो claim पर असर पड़ता है। कई बार पति को order की खबर ही तब लगती है जब recovery warrant आता है — ex-parte order ऐसे भी होते हैं। ऐसे में उचित कारण दिखाकर order को set aside कराने का रास्ता खुला है, पर देरी हर दिन महंगी पड़ती है। और परिस्थितियाँ बदलें — नौकरी छूटे, आय घटे-बढ़े — तो धारा 144(4) में order में बदलाव की application दोनों पक्ष कर सकते हैं। किसी भी तरफ हों, दस्तावेज़ ही आपकी असली ताकत हैं: आय के प्रमाण, bank statements, खर्चों का हिसाब। Affidavit सोच-समझकर, सच्चाई से भरिए।
 
-Maintenance की अर्ज़ी Family Court में जाएगी या Magistrate के सामने, और Jodhpur में कौन-सा forum किस तरह का मामला सुनता है, यह अलग से Jodhpur के न्यायालय: कौन-सा मामला कहाँ सुना जाता है वाले पृष्ठ पर लिखा है। जहाँ भरण-पोषण के साथ तलाक की याचिका भी चल रही हो, वहाँ हिन्दू विवाह अधिनियम की धारा 24 का अंतरिम भरण-पोषण और Family Court में पूरा क्रम जोधपुर में तलाक के मामले: फैमिली कोर्ट और आपसी सहमति पर हिन्दी में है।
+Maintenance की अर्ज़ी Family Court में जाएगी या Magistrate के सामने, और Jodhpur में कौन-सा forum किस तरह का मामला सुनता है, यह अलग से Jodhpur के न्यायालय: कौन-सा मामला कहाँ सुना जाता है वाले पृष्ठ पर लिखा है। जहाँ भरण-पोषण के साथ तलाक की याचिका भी चल रही हो, वहाँ हिन्दू विवाह अधिनियम की धारा 24 का अंतरिम भरण-पोषण और Family Court में पूरा क्रम जोधपुर में तलाक के मामले: फैमिली कोर्ट और आपसी सहमति पर हिन्दी में है। कई परिवारों में भरण-पोषण की अर्ज़ी के साथ या उसके बाद पति और उसके परिवार पर क्रूरता (पुरानी धारा 498A, अब BNS धारा 85) की FIR भी दर्ज होती है; ससुराल पक्ष के सदस्यों के लिए अग्रिम ज़मानत का रास्ता 498A / धारा 85 BNS: ससुराल पक्ष के लिए अग्रिम ज़मानत पर है।
  
 यह लेख केवल सामान्य जानकारी हेतु है और इसे विधिक परामर्श नहीं माना जाए। अपने विशिष्ट मामले में मार्गदर्शन हेतु किसी योग्य अधिवक्ता से परामर्श करें।
 
@@ -2789,6 +2789,84 @@ Bar Council of India Notice: This website is for informational purposes only and
 
 ---
 
+# Partition Suit in Rajasthan: Family Property Division Procedure
+URL: https://shubhamojhaandassociates.com/articles/partition-suit-family-property-rajasthan.html
+
+Home
+ ›
+ Legal Insights
+ ›
+ Partition Suits in Rajasthan: How Family Property Is Divided Under Law
+
+Property Law
+
+# Partition Suits in Rajasthan: How Family Property Is Divided Under Law
+
+By Shubham Ojha, BA LL.B., LL.M., ICWA (Foundation) | Advocate, Rajasthan High Court, Jodhpur
+ 
+ June 2026
+
+Few disputes are as common — or as emotionally charged — in Rajasthan as the division of family property. Whether it is an ancestral haveli in the old city, agricultural khasras in the village, or a jointly purchased commercial plot, the legal route to converting an undivided share into separately owned property is the partition suit. Understanding how partition actually works — who can claim, in which court, at what cost, and over what timeline — prevents both unrealistic expectations and avoidable litigation.
+
+Two different things called "partition": In Hindu law, partition has a dual meaning. First, the severance of joint status — the moment a coparcener unequivocally communicates an intention to separate, the joint family status is severed in law and shares crystallise, even before any physical division. Second, the partition by metes and bounds — the actual physical division of properties into separately possessed and owned parcels. A suit for partition seeks both: a declaration of the plaintiff's share, and its physical separation.
+
+Daughters are equal coparceners — Vineeta Sharma: Since the 2005 amendment to the Hindu Succession Act, 1956, a daughter is a coparcener in her father's ancestral (coparcenary) property by birth, with rights equal to a son. The Supreme Court's three-judge bench in Vineeta Sharma v. Rakesh Sharma (2020) settled the controversy conclusively: the daughter's coparcenary right arises by birth and does not depend on the father being alive on the date of the amendment. In practical terms, a married daughter in Rajasthan today has the same right to demand partition of ancestral property as her brothers, and to seek her share of agricultural land in the revenue records.
+
+Civil court or revenue court — choosing the right forum: This is the single most common jurisdictional trap in Rajasthan property litigation. Partition of agricultural land held in khatedari tenure is governed by Section 53 of the Rajasthan Tenancy Act, 1955 and falls within the jurisdiction of the revenue courts (the Sub-Divisional Officer at first instance, with appeals up the revenue hierarchy to the Board of Revenue) — a civil court's decree partitioning khatedari land is open to serious jurisdictional objection. Partition of houses, urban plots, and other non-agricultural property goes to the civil court under the Code of Civil Procedure, 1908. Where a single family corpus includes both kinds of property, parallel proceedings are often unavoidable, and they must be strategically coordinated so that admissions in one do not damage the other.
+
+How a civil partition suit proceeds: The suit is filed by any co-owner against all other co-owners (every co-owner must be a party — a partition decree binds the entire body of co-sharers). The court first determines the shares and passes a preliminary decree declaring them. It then moves to the working-out stage under Order XX Rule 18 CPC: for revenue-paying estates the partition may be referred to the Collector; for other immovable property the court ordinarily appoints a Local Commissioner to propose a division by metes and bounds, adjusting inequalities through owelty (equalisation payments). Where a property is incapable of fair physical division — a single shop, a small dwelling — the court can direct sale and distribution of proceeds, and a co-sharer may invoke the Partition Act, 1893 to buy out the share of another at valuation. The final decree then records the division, and it is this decree that is executed and mutated.
+
+Common defences and complications: (1) Prior partition — the defendants assert that an oral partition already occurred decades ago; the court examines conduct, separate possession, separate revenue entries and tax records. (2) Family settlement — a fair and bona fide family arrangement, even oral, is binding under the principles of Kale v. Deputy Director of Consolidation (1976); a memorandum that merely records a past settlement does not require registration. (3) Self-acquired versus ancestral character — only coparcenary property is partible as of right; self-acquired property of a living owner is not. (4) Ouster and limitation — possession of one co-owner is ordinarily possession of all; a co-owner pleading adverse possession against their own family must prove open and hostile ouster for the statutory period, a deliberately difficult standard. (5) Alienations — sales by one co-sharer of specific portions bind only that sharer's undivided interest, and the purchaser steps into an undivided share, subject to equities at the time of final division.
+
+Court fees and timeline in Rajasthan: Under the Rajasthan Court Fees and Suits Valuation Act, 1961, a plaintiff who is in joint possession of the property pays only a fixed court fee; a plaintiff who has been excluded from possession must pay ad valorem fee on the value of their share — a difference that can run into lakhs and that shapes how the plaint is drafted. A contested partition suit through preliminary decree, commissioner proceedings and final decree typically runs several years; an uncontested or settled partition can conclude far faster. After the final decree, mutation of the divided parcels in the Jamabandi (for land) or municipal records (for urban property) completes the process.
+
+The settlement-first approach: Because every co-sharer must eventually live with the division, mediated family settlements deserve serious consideration before — or during — litigation. A comprehensive registered partition deed, or a court decree in terms of a compromise under Order XXIII CPC, gives the family finality at a fraction of the cost of a fought-out suit. Where relations permit, a well-drafted family settlement is almost always the superior instrument; where they do not, a properly framed partition suit with interim protection (receiver, injunction against alienation, status-quo orders) safeguards the corpus while the shares are worked out.
+
+When a co-sharer lives abroad: a partition in which one branch of the family is overseas raises questions the CPC does not answer on its own — how the absent co-sharer validly authorises an appearance, whether the twelve-year period under Article 65 of the Limitation Act, 1963 has begun to run against them, and whether a mutation already entered in the other sharers' names has to be undone before the shares can be worked out. Those are dealt with in securing inherited land in Rajasthan from abroad.
+
+A practical note from matters of this kind at Jodhpur: where one family corpus holds a haveli in the walled city and khatedari land out in the tehsil, the two halves are heard in two different buildings. One corpus, two forums. A compromise drafted for one of them therefore has to be worded so that it concedes nothing in the other. Which court at Jodhpur receives which paper, and the chamber, hours and enrolment particulars of this office, are set out on the page for an advocate in Jodhpur.
+
+Questions asked most often
+
+Can a married daughter claim a share in ancestral property in Rajasthan?
+Yes. After the 2005 amendment to the Hindu Succession Act and the Supreme Court's ruling in Vineeta Sharma v. Rakesh Sharma (2020), a daughter — married or unmarried — is a coparcener by birth with rights equal to a son in ancestral (coparcenary) property, including agricultural land. She can demand partition and seek mutation of her share.
+
+Which court hears partition cases of agricultural land in Rajasthan?
+Partition of khatedari agricultural land is governed by Section 53 of the Rajasthan Tenancy Act, 1955 and lies before the revenue courts (Sub-Divisional Officer at first instance, with appeals to the revenue appellate hierarchy and the Board of Revenue). Houses, urban plots and other non-agricultural property are partitioned by the civil courts.
+
+What court fee is payable in a partition suit in Rajasthan?
+If the plaintiff is in joint possession of the property, only a fixed court fee is payable under the Rajasthan Court Fees and Suits Valuation Act, 1961. If the plaintiff has been excluded from possession, ad valorem court fee on the value of the plaintiff's share is payable.
+
+Can family property be divided without going to court?
+Yes. A fair and bona fide family settlement is binding on the parties, and a registered partition deed conclusively divides the property. Courts strongly favour family settlements; even an oral settlement acted upon is enforceable under the principles laid down in Kale v. Deputy Director of Consolidation (1976).
+
+This article is for informational purposes only and does not constitute legal advice. For specific legal guidance on your matter, please consult a qualified advocate.
+
+Shubham Ojha & Associates
+ 
+Advocates, Rajasthan High Court, Jodhpur  ·  +91 70230 51275  ·  WhatsApp
+
+Related Articles
+
+Property Law
+ 
+Property Disputes in Rajasthan: Partition, Title and the Revenue Courts
+
+Property Law
+ 
+Land Revenue Laws in Rajasthan: Mutation, Khasra & Revenue Court Proceedings
+
+Civil Law
+ 
+Specific Performance of Contracts: When Can You Force a Sale?
+
+Bar Council of India Notice: This website is for informational purposes only and does not constitute legal advice. Visiting this website does not create an attorney-client relationship.
+
+📞 Call
+ 💬 WhatsApp
+
+---
+
 # धारा 53 Rajasthan Tenancy Act: कृषि भूमि का बँटवारा कैसे होता है
 URL: https://shubhamojhaandassociates.com/articles/agricultural-land-partition-rajasthan-tenancy-act-hi.html
 
@@ -2876,119 +2954,6 @@ URL: https://shubhamojhaandassociates.com/articles/agricultural-land-partition-r
 बेटी का पैतृक संपत्ति में अधिकार: विनीता शर्मा के बाद
  संपत्ति विधि
 राजस्थान में भू-राजस्व विधि: नामांतरण, खसरा एवं राजस्व न्यायालय
-
-बार काउंसिल ऑफ इंडिया सूचना: यह वेबसाइट केवल सूचना हेतु है और इसे विधिक परामर्श नहीं माना जाए। इस वेबसाइट को देखने मात्र से अधिवक्ता-मुवक्किल संबंध स्थापित नहीं होता।
-
-📞 Call Now
- 💬 WhatsApp
-
----
-
-# FIR कैसे रद्द होती है: BNSS धारा 528 Quashing Petition
-URL: https://shubhamojhaandassociates.com/articles/fir-kaise-radad-karaen-bnss-528-hi.html
-
-मुख्य पृष्ठ›
- विधिक जानकारी›
- FIR Quashing — BNSS धारा 528
-
-आपराधिक विधि
-
-# FIR कैसे रद्द होती है — BNSS धारा 528 के तहत Quashing Petition
-
-लेखक: शुभम ओझा, BA LL.B., LL.M., ICWA (Foundation) | अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर
- जून 2026
-
-अगर किसी के खिलाफ FIR दर्ज हो जाए — चाहे सच्ची हो या झूठी — तो सबसे पहला सवाल यही आता है: क्या इसे रद्द कराया जा सकता है? जवाब है: हाँ, कुछ परिस्थितियों में। FIR Quashing वह प्रक्रिया है जिसमें High Court अपनी inherent power का इस्तेमाल करके एक दर्ज FIR या पूरी आपराधिक कार्यवाही को पूरी तरह रद्द कर देती है। BNSS 2023 की धारा 528 (पुराने CrPC की धारा 482 का नया रूप) यही power देती है। Rajasthan HC को यह power प्राप्त है और वह इसका प्रयोग बहुत carefully करती है, क्योंकि यह एक extraordinary remedy है, routine नहीं। एक बात शुरू में ही समझ लें: quashing होती है FIR के face value पर, यानी petition के समय police की final report का इंतज़ार नहीं होता, न ही trial का।
-
-धारा 528 BNSS का मूल पाठ (Bare Act) और हिंदी सार
-
-भारतीय नागरिक सुरक्षा संहिता, 2023 (अधिनियम सं. 46 of 2023)। शीर्ष टिप्पणी: “Saving of inherent powers of High Court.” अंग्रेज़ी पाठ यथावत; हिंदी सार अनौपचारिक अनुवाद है, प्रामाणिक पाठ अंग्रेज़ी ही है। पाठ 23 सितम्बर 2026 को bare Act से मिलाया गया।
-
-528.Nothing in this Sanhita shall be deemed to limit or affect the inherent powers of the High Court to make such orders as may be necessary to give effect to any order under this Sanhita, or to prevent abuse of the process of any Court or otherwise to secure the ends of justice.
-
-हिंदी सार 528: इस संहिता की कोई भी बात High Court की उन अंतर्निहित (inherent) शक्तियों को सीमित या प्रभावित नहीं करेगी, जिनके तहत वह ऐसे आदेश कर सके जो इस संहिता के किसी आदेश को प्रभावी बनाने के लिए, या किसी न्यायालय की प्रक्रिया के दुरुपयोग (abuse of process) को रोकने के लिए, या न्याय के उद्देश्यों की पूर्ति के लिए आवश्यक हों।
-
-धारा 528 पुरानी CrPC की धारा 482 का शब्दशः वही पाठ है। केवल एक शब्द बदला है: “this Code” की जगह “this Sanhita”। इसीलिए धारा 482 पर बने सारे निर्णय R. P. Kapur (1960), Bhajan Lal (1992), Gian Singh (2012) आज भी उतने ही लागू हैं। ध्यान रहे, यह शक्ति केवल High Court के पास है; Sessions Court या Magistrate FIR quash नहीं कर सकते।  ·  Read this section in English →
-
-Rajasthan HC में quashing के जो grounds काम करते हैं वो मुख्यतः Supreme Court के दो landmark cases से आते हैं: R. P. Kapur v. State of Punjab (1960) और State of Haryana v. Bhajan Lal (1992)। सबसे मज़बूत ground यह है कि FIR में कोई cognizable offence face value पर भी नहीं बनता, यानी अगर FIR में लिखी गई सारी बातें सच मान भी लें, तो भी कानूनी अपराध नहीं बनता। दूसरा ground जो Jodhpur में बहुत frequently आता है: किसी civil या property dispute को criminal रंग दे दिया गया हो। पैसे का लेन-देन हो, ज़मीन का झगड़ा हो, business में मतभेद हो, और FIR दबाव बनाने के लिए ठोक दी गई हो। तीसरा ground जो courts बहुत seriously लेते हैं: दोनों parties के बीच genuine settlement हो गई हो। यह खासतौर पर compoundable offences में काम करता है।
- 
-अब एक बात absolutely clear कर दें: कुछ cases में quashing नहीं मिलती, चाहे कितना भी ज़ोर लगाएं। Murder, rape, POCSO, NDPS, corruption जैसे heinous offences में HC quashing petition dismiss कर देती है। Supreme Court ने Narinder Singh v. State of Punjab (2014) में साफ कहा: serious और heinous offences में settlement का ground नहीं चलता, चाहे दोनों parties राज़ी हों। इन cases में quashing की जगह bail application पर focus करना कहीं ज़्यादा practical है। BNSS §482 (sessions court bail) और §483 (HC bail): ये रास्ते उन cases में ज़्यादा काम के हैं जहाँ quashing का scope नहीं है।
- 
-Quashing petition High Court की criminal side में file होती है। इसके साथ सबसे ज़रूरी relief माँगी जाती है: Interim Stay on Arrest। यह petition pending रहने तक कोई गिरफ्तारी नहीं होती। यह practically बहुत valuable होता है। Rajasthan HC में generally petition file होते ही अगली या उसके बाद वाली date पर notice issue होती है और interim protection पर सुनवाई होती है। Timeline के बारे में honestly बताएं: final quashing में 6 महीने से 2 साल तक कुछ भी हो सकता है, court का workload और opposing party का cooperation बहुत कुछ तय करता है। पर interim protection आमतौर पर जल्दी मिल जाती है, और यही कारण है कि quashing petition को लोग जल्दी file करते हैं।
- 
-Documents की बात करें तो quashing petition के लिए कम से कम ये चाहिए: FIR की certified copy (धारा 173(2) BNSS के तहत informant या victim को यह मुफ़्त और तुरंत मिलती है; आरोपी को FIR और बाक़ी police papers धारा 230 BNSS के तहत Magistrate से मिलते हैं, पेशी के चौदह दिन के भीतर, मुफ़्त), chargesheet अगर file हो चुकी है, settlement deed या agreement अगर ground वही है, और जो भी documents यह दिखाएं कि FIR दुर्भावनापूर्ण (malicious) है या civil dispute को criminal बनाया गया है। एक practical बात जो लोग अक्सर miss करते हैं: quashing petition file करने से पहले anticipatory bail का option भी साथ में explore करें। दोनों simultaneously चल सकती हैं। अगर petition में time लगे, तो anticipatory bail उस दौरान protect करती है। यह combined strategy Rajasthan HC में काफी common है और समझदारी भरी भी। अग्रिम और नियमित ज़मानत जोधपुर में किस क्रम में लगती हैं — पहले सेशन न्यायालय, फिर उच्च न्यायालय — और परिवार कौन-से कागज़ पहले जुटाए, यह जोधपुर में ज़मानत की प्रक्रिया में अलग से लिखा है।
-
-## राजस्थान हाईकोर्ट, जोधपुर में धारा 528 की याचिका: क्या लगता है, कैसे चलती है
- 
-कौन-सी पीठ। यह पक्षकार के पते से तय नहीं होता। यह उस ज़िले से तय होता है जहाँ के थाने में FIR दर्ज हुई है। पश्चिमी ज़िलों — जोधपुर, बाड़मेर, जैसलमेर, पाली, सिरोही, जालोर — की FIR पर याचिका जोधपुर की मुख्यपीठ (Principal Seat) पर लगती है, और जयपुर तरफ़ के ज़िलों की जयपुर पीठ पर। कसौटी यही है कि cause of action कहाँ पैदा हुआ, या नीचे की अदालत कहाँ बैठती है। जोधपुर में रहने वाले व्यक्ति के विरुद्ध किसी पूर्वी ज़िले में FIR दर्ज हो जाए, तो याचिका जयपुर की ही होगी। कौन-सा कागज़ जोधपुर में किस अदालत के पास जाता है, यह जोधपुर के न्यायालय — कौन-सा मामला कहाँ पर अलग से लिखा है। याचिका High Court की criminal side में S.B. Criminal Misc. Petition के रूप में दाख़िल होती है, और उस बेंच के सामने लगती है जिसे उस समय लागू roster में criminal miscellaneous matters दिए गए हों।
- 
-फाइल में क्या लगता है। कम से कम चार चीज़ें। FIR की प्रति। chargesheet, अगर दाख़िल हो चुकी है। नीचे की अदालत के वे आदेश जिनका असर मामले पर पड़ा है — remand, cognizance, process। और अगर आधार समझौता है, तो वह समझौता लिखित और विधिवत् हस्ताक्षरित रूप में। FIR की प्रति किस अधिकार से मिलती है, यह ऊपर कागज़ों वाले हिस्से में दिया जा चुका है — धारा 173(2) BNSS informant और victim को वह मुफ़्त और तत्काल (forthwith) दिलाती है। जोधपुर में धारा 528 की याचिका के साथ शपथ-पत्र (affidavit) नहीं लगाया जाता; index, synopsis और petition इसी रूप में पेश होते हैं।
- 
-रोक की प्रार्थना अलग अर्ज़ी में होती है। गिरफ़्तारी पर या आगे की कार्यवाही पर अंतरिम रोक (interim stay) मुख्य याचिका की प्रार्थना के भीतर नहीं माँगी जाती। वह मुख्य याचिका के साथ दाख़िल होने वाली एक अलग application होती है, और पहली सुनवाई पर बहस उसी पर होती है। notice State को Public Prosecutor के मार्फ़त जाती है, और जहाँ अदालत उचित समझे, de-facto complainant यानी प्रथम सूचनाकर्ता या पीड़ित को भी। इसका व्यावहारिक अर्थ यह है कि फाइल पूरी हो तो पहली तारीख़ पर दो चीज़ें तय हो सकती हैं: notice, और गिरफ़्तारी से संरक्षण।
- 
-इस अवस्था में अदालत क्या नहीं देखती। धारा 528 की सुनवाई mini-trial नहीं होती। अदालत यह तय करने नहीं बैठती कि किसका कथन सच है और किसका झूठ। जो तथ्य विवादित हैं और साक्ष्य से ही तय हो सकते हैं, वे trial के लिए छोड़ दिए जाते हैं। इसीलिए "हम निर्दोष हैं" अपने आप में quashing का आधार नहीं बनता; आधार यह बनता है कि FIR में लिखी सारी बातें सच मान लेने पर भी कोई अपराध नहीं बनता, या प्रक्रिया का दुरुपयोग (abuse of process) सामने है — धारा 528 का पाठ भी इन्हीं दो शब्दों पर टिका है। जहाँ अनुसंधान अभी शुरुआती अवस्था में है और कागज़ अधूरे हैं, वहाँ अदालत आमतौर पर हस्तक्षेप से बचती है।
- 
-समझौता और compounding दो अलग रास्ते हैं। यह अंतर सबसे ज़्यादा मिलाया जाता है। धारा 359 BNSS में अपराधों की एक सूची (Table) है जिन्हें पीड़ित पक्ष स्वयं compound कर सकता है, और एक दूसरी सूची जिन्हें उस अदालत की अनुमति से जिसके सामने मुक़दमा लंबित है। यह काम मुक़दमे वाली अदालत में होता है, High Court में नहीं। आरोपी का commitment हो चुका हो, या सज़ा के बाद अपील लंबित हो, तो उस अदालत की leave आवश्यक है जिसके सामने मामला है (धारा 359(5))। compounding का असर उस आरोपी के लिए दोषमुक्ति (acquittal) जैसा होता है (धारा 359(8)), और धारा 359(9) साफ़ कहती है कि इस धारा के बाहर कोई अपराध compound नहीं किया जा सकता। इसका सीधा मतलब यह है: अपराध उस सूची में है, तो समझौते का रास्ता नीचे की अदालत में है; सूची में नहीं है, तो समझौते को आधार बनाकर धारा 528 में High Court आना पड़ता है, और वहाँ अदालत पहले यही देखती है कि विवाद मूलतः निजी है या उसमें जनहित बचा हुआ है।
-
-अक्सर पूछे जाने वाले सवाल
-
-FIR Quashing और Bail में क्या फर्क है?
-Bail गिरफ्तारी के बाद या पहले (anticipatory) मिलने वाली राहत है — केस चलता रहता है। Quashing (BNSS §528) पूरी FIR/proceedings को ही रद्द कर देती है — केस वहीं खत्म। Quashing मिलना कठिन पर permanent relief है; bail मिलना अपेक्षाकृत आसान है।
-
-FIR Quashing में कितना समय लगता है?
-High Court में quashing petition पर interim stay generally 1-4 सुनवाइयों में मिल जाती है। Final quashing में 6 महीने से 2 साल तक लग सकते हैं — court का workload, opposing party का response, और grounds पर निर्भर करता है।
-
-Settlement होने के बाद भी FIR रद्द होगी?
-Compoundable offences में settlement quashing का valid और strong ground है। Supreme Court ने Gian Singh v. State of Punjab (2012) में कहा — personal disputes में जहाँ दोनों parties ने सुलह कर ली, HC justice का उद्देश्य पूरा हुआ मानकर quash कर सकती है। Non-compoundable serious offences में यह ground नहीं चलता।
-
-जो सवाल असल में पूछे जाते हैं
-
-चैम्बर में ये सवाल जिन शब्दों में आते हैं, लगभग उन्हीं शब्दों में।
-
-FIR रद्द (quash) होने का मतलब क्या है, और क्या उसके बाद भी मुक़दमा चलता रहेगा?
-Quashing का मतलब है कि FIR और उससे निकली पूरी criminal proceeding शुरू से ख़त्म मानी जाती है। यह bail से बिल्कुल अलग चीज़ है। Bail में मुक़दमा चलता रहता है और आप बाहर रहते हैं; quashing में मुक़दमा ही नहीं बचता।
-
-Quashing petition दाख़िल करने की कोई समय-सीमा (limitation) है?
-धारा 528 में कोई limitation तय नहीं की गई है। पर देरी का कारण petition में बताना पड़ता है। जितनी देर होगी, court उतना ही यह पूछेगा कि अब तक चुप क्यों रहे।
-
-क्या police ख़ुद FIR रद्द कर सकती है, या Magistrate कर सकता है?
-नहीं। Inherent power केवल High Court के पास है। Police अधिक से अधिक final report लगा सकती है, और उसे स्वीकार या अस्वीकार करना Magistrate का काम है; वह FIR quash करना नहीं कहलाता।
-
-एक ही FIR में पाँच आरोपी हैं और समझौता सिर्फ़ दो से हुआ है। बाक़ियों का क्या होगा?
-Court समझौते के आधार पर केवल उन्हीं आरोपियों के विरुद्ध कार्यवाही रद्द कर सकता है जिनसे समझौता हुआ है। बाक़ियों पर मुक़दमा चलता रहेगा। ऐसे मामलों में हर आरोपी की अलग भूमिका देखी जाती है, इसलिए एक का रद्द होना दूसरे के लिए अपने आप कोई आधार नहीं बनता।
-
-जोधपुर bench में settlement के आधार पर quashing हो तो complainant को जाना ज़रूरी है?
-समझौते वाली petition में court को यह तसल्ली चाहिए कि समझौता असली है और दबाव में नहीं हुआ। इसीलिए व्यवहार में complainant की पहचान और बयान की अपेक्षा की जाती है, और केवल काग़ज़ी affidavit पर बात अक्सर आगे नहीं बढ़ती।
-
-धारा 528 की petition उच्च न्यायालय में जाती है, जोधपुर क्षेत्राधिकार के मामलों में जोधपुर पीठ में, और पहली बैठक में FIR, कोई अंतरिम आदेश तथा समझौते का ब्यौरा साथ चाहिए होता है। चैंबर का विवरण, नामांकन संख्या और समय जोधपुर में अधिवक्ता — किस न्यायालय में कौन-सा काम पृष्ठ पर है। FIR जिस थाने की है, वही प्रायः तय कर देता है कि petition जोधपुर पीठ में जाएगी या जयपुर में; पश्चिमी जिलों की यह कसौटी हिंदी में जोधपुर में वकील पृष्ठ पर है। थाने से उच्च न्यायालय तक पूरा फौजदारी क्रम — मजिस्ट्रेट, सेशन न्यायालय और विशेष न्यायालय — हिंदी में जोधपुर में फौजदारी मामले पृष्ठ पर है।
-
-Roman Hindi me poochhe jaane wale sawal
-
-Ye teen sawal chamber me isi roop me aate hain.
-
-FIR quash kaise hoti hai?
-Rasta ek hi hai: High Court me BNSS dhara 528 ki petition. Police khud FIR radd nahi karti, aur Magistrate ya Sessions Court ke paas yah inherent power nahi hai. Petition FIR ke face value par padhi jaati hai, aur uske saath giraftari ya aage ki karyawahi par rok ki alag arzi lagti hai. Jodhpur ki mukhya peeth ya Jaipur bench — yah us zile se tay hota hai jahan FIR darj hui, na ki aapke pate se.
-
-Samjhauta ho gaya to FIR radd hogi kya?
-Do alag raaste hain. Agar apradh dhara 359 BNSS ki Table me hai, to samjhauta usi adalat me compound hota hai jahan mukadma lambit hai, aur uska asar us aaropi ke liye acquittal jaisa hota hai (dhara 359(8)). Agar apradh us suchi me nahi hai, to samjhaute ko aadhar banakar High Court me 528 ki petition lagti hai. Gambhir aparadhon me samjhauta apne aap me aadhar nahi banta, chahe dono paksh raazi hon.
-
-FIR radd hone me kitna samay lagta hai?
-Koi nishchit avadhi nahi hai. Pehli ya doosri tarikh par interim protection ka faisla aam taur par ho jata hai; final sunwai State ke jawab aur us bench ki cause-list par nirbhar karti hai, aur uska andaza upar diya gaya hai. Samay ko sabse zyada badalne wali cheez file ki taiyari hai — FIR, chargesheet aur samjhauta pehle se saath hon to pehli tarikh hi kaam ki ho jati hai.
-
-यह लेख केवल सामान्य जानकारी हेतु है और इसे विधिक परामर्श नहीं माना जाए। अपने विशिष्ट मामले में मार्गदर्शन हेतु किसी योग्य अधिवक्ता से परामर्श करें।
-
-शुभम ओझा एवं एसोसिएट्स
- 
-अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर  ·  दूरभाष: +91 70230 51275  ·  WhatsApp
-
-संबंधित लेख
-
-आपराधिक विधि
-गिरफ्तारी के बाद आपके कानूनी अधिकार — BNSS 2023
- आपराधिक विधि
-Anticipatory Bail: अग्रिम ज़मानत की सम्पूर्ण प्रक्रिया
- आपराधिक विधि
-FIR Registration: Your Rights Under BNSS 2023
 
 बार काउंसिल ऑफ इंडिया सूचना: यह वेबसाइट केवल सूचना हेतु है और इसे विधिक परामर्श नहीं माना जाए। इस वेबसाइट को देखने मात्र से अधिवक्ता-मुवक्किल संबंध स्थापित नहीं होता।
 
@@ -3139,70 +3104,6 @@ Writ Petitions under Articles 226 & 227
 
 ---
 
-# Partition Suit in Rajasthan: Family Property Division Procedure
-URL: https://shubhamojhaandassociates.com/articles/partition-suit-family-property-rajasthan.html
-
-Home
- ›
- Legal Insights
- ›
- Partition Suits in Rajasthan: How Family Property Is Divided Under Law
-
-Property Law
-
-# Partition Suits in Rajasthan: How Family Property Is Divided Under Law
-
-By Shubham Ojha, BA LL.B., LL.M., ICWA (Foundation) | Advocate, Rajasthan High Court, Jodhpur
- 
- June 2026
-
-Few disputes are as common — or as emotionally charged — in Rajasthan as the division of family property. Whether it is an ancestral haveli in the old city, agricultural khasras in the village, or a jointly purchased commercial plot, the legal route to converting an undivided share into separately owned property is the partition suit. Understanding how partition actually works — who can claim, in which court, at what cost, and over what timeline — prevents both unrealistic expectations and avoidable litigation.
-
-Two different things called "partition": In Hindu law, partition has a dual meaning. First, the severance of joint status — the moment a coparcener unequivocally communicates an intention to separate, the joint family status is severed in law and shares crystallise, even before any physical division. Second, the partition by metes and bounds — the actual physical division of properties into separately possessed and owned parcels. A suit for partition seeks both: a declaration of the plaintiff's share, and its physical separation.
-
-Daughters are equal coparceners — Vineeta Sharma: Since the 2005 amendment to the Hindu Succession Act, 1956, a daughter is a coparcener in her father's ancestral (coparcenary) property by birth, with rights equal to a son. The Supreme Court's three-judge bench in Vineeta Sharma v. Rakesh Sharma (2020) settled the controversy conclusively: the daughter's coparcenary right arises by birth and does not depend on the father being alive on the date of the amendment. In practical terms, a married daughter in Rajasthan today has the same right to demand partition of ancestral property as her brothers, and to seek her share of agricultural land in the revenue records.
-
-Civil court or revenue court — choosing the right forum: This is the single most common jurisdictional trap in Rajasthan property litigation. Partition of agricultural land held in khatedari tenure is governed by Section 53 of the Rajasthan Tenancy Act, 1955 and falls within the jurisdiction of the revenue courts (the Sub-Divisional Officer at first instance, with appeals up the revenue hierarchy to the Board of Revenue) — a civil court's decree partitioning khatedari land is open to serious jurisdictional objection. Partition of houses, urban plots, and other non-agricultural property goes to the civil court under the Code of Civil Procedure, 1908. Where a single family corpus includes both kinds of property, parallel proceedings are often unavoidable, and they must be strategically coordinated so that admissions in one do not damage the other.
-
-How a civil partition suit proceeds: The suit is filed by any co-owner against all other co-owners (every co-owner must be a party — a partition decree binds the entire body of co-sharers). The court first determines the shares and passes a preliminary decree declaring them. It then moves to the working-out stage under Order XX Rule 18 CPC: for revenue-paying estates the partition may be referred to the Collector; for other immovable property the court ordinarily appoints a Local Commissioner to propose a division by metes and bounds, adjusting inequalities through owelty (equalisation payments). Where a property is incapable of fair physical division — a single shop, a small dwelling — the court can direct sale and distribution of proceeds, and a co-sharer may invoke the Partition Act, 1893 to buy out the share of another at valuation. The final decree then records the division, and it is this decree that is executed and mutated.
-
-Common defences and complications: (1) Prior partition — the defendants assert that an oral partition already occurred decades ago; the court examines conduct, separate possession, separate revenue entries and tax records. (2) Family settlement — a fair and bona fide family arrangement, even oral, is binding under the principles of Kale v. Deputy Director of Consolidation (1976); a memorandum that merely records a past settlement does not require registration. (3) Self-acquired versus ancestral character — only coparcenary property is partible as of right; self-acquired property of a living owner is not. (4) Ouster and limitation — possession of one co-owner is ordinarily possession of all; a co-owner pleading adverse possession against their own family must prove open and hostile ouster for the statutory period, a deliberately difficult standard. (5) Alienations — sales by one co-sharer of specific portions bind only that sharer's undivided interest, and the purchaser steps into an undivided share, subject to equities at the time of final division.
-
-Court fees and timeline in Rajasthan: Under the Rajasthan Court Fees and Suits Valuation Act, 1961, a plaintiff who is in joint possession of the property pays only a fixed court fee; a plaintiff who has been excluded from possession must pay ad valorem fee on the value of their share — a difference that can run into lakhs and that shapes how the plaint is drafted. A contested partition suit through preliminary decree, commissioner proceedings and final decree typically runs several years; an uncontested or settled partition can conclude far faster. After the final decree, mutation of the divided parcels in the Jamabandi (for land) or municipal records (for urban property) completes the process.
-
-The settlement-first approach: Because every co-sharer must eventually live with the division, mediated family settlements deserve serious consideration before — or during — litigation. A comprehensive registered partition deed, or a court decree in terms of a compromise under Order XXIII CPC, gives the family finality at a fraction of the cost of a fought-out suit. Where relations permit, a well-drafted family settlement is almost always the superior instrument; where they do not, a properly framed partition suit with interim protection (receiver, injunction against alienation, status-quo orders) safeguards the corpus while the shares are worked out.
-
-When a co-sharer lives abroad: a partition in which one branch of the family is overseas raises questions the CPC does not answer on its own — how the absent co-sharer validly authorises an appearance, whether the twelve-year period under Article 65 of the Limitation Act, 1963 has begun to run against them, and whether a mutation already entered in the other sharers' names has to be undone before the shares can be worked out. Those are dealt with in securing inherited land in Rajasthan from abroad.
-
-A practical note from matters of this kind at Jodhpur: where one family corpus holds a haveli in the walled city and khatedari land out in the tehsil, the two halves are heard in two different buildings. One corpus, two forums. A compromise drafted for one of them therefore has to be worded so that it concedes nothing in the other. Which court at Jodhpur receives which paper, and the chamber, hours and enrolment particulars of this office, are set out on the page for an advocate in Jodhpur.
- 
-This article is for informational purposes only and does not constitute legal advice. For specific legal guidance on your matter, please consult a qualified advocate.
-
-Shubham Ojha & Associates
- 
-Advocates, Rajasthan High Court, Jodhpur  ·  +91 70230 51275  ·  WhatsApp
-
-Related Articles
-
-Property Law
- 
-Property Disputes in Rajasthan: Partition, Title and the Revenue Courts
-
-Property Law
- 
-Land Revenue Laws in Rajasthan: Mutation, Khasra & Revenue Court Proceedings
-
-Civil Law
- 
-Specific Performance of Contracts: When Can You Force a Sale?
-
-Bar Council of India Notice: This website is for informational purposes only and does not constitute legal advice. Visiting this website does not create an attorney-client relationship.
-
-📞 Call
- 💬 WhatsApp
-
----
-
 # Motor Accident Claim in Rajasthan: MACT Procedure, Compensation
 URL: https://shubhamojhaandassociates.com/articles/motor-accident-mact-rajasthan.html
 
@@ -3257,6 +3158,119 @@ How to File a Consumer Complaint Under the Consumer Protection Act 2019
 Bar Council of India Notice: This website is for informational purposes only and does not constitute legal advice. Visiting this website does not create an attorney-client relationship.
 
 📞 Call
+ 💬 WhatsApp
+
+---
+
+# FIR कैसे रद्द होती है: BNSS धारा 528 Quashing Petition
+URL: https://shubhamojhaandassociates.com/articles/fir-kaise-radad-karaen-bnss-528-hi.html
+
+मुख्य पृष्ठ›
+ विधिक जानकारी›
+ FIR Quashing — BNSS धारा 528
+
+आपराधिक विधि
+
+# FIR कैसे रद्द होती है — BNSS धारा 528 के तहत Quashing Petition
+
+लेखक: शुभम ओझा, BA LL.B., LL.M., ICWA (Foundation) | अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर
+ जून 2026
+
+अगर किसी के खिलाफ FIR दर्ज हो जाए — चाहे सच्ची हो या झूठी — तो सबसे पहला सवाल यही आता है: क्या इसे रद्द कराया जा सकता है? जवाब है: हाँ, कुछ परिस्थितियों में। FIR Quashing वह प्रक्रिया है जिसमें High Court अपनी inherent power का इस्तेमाल करके एक दर्ज FIR या पूरी आपराधिक कार्यवाही को पूरी तरह रद्द कर देती है। BNSS 2023 की धारा 528 (पुराने CrPC की धारा 482 का नया रूप) यही power देती है। Rajasthan HC को यह power प्राप्त है और वह इसका प्रयोग बहुत carefully करती है, क्योंकि यह एक extraordinary remedy है, routine नहीं। एक बात शुरू में ही समझ लें: quashing होती है FIR के face value पर, यानी petition के समय police की final report का इंतज़ार नहीं होता, न ही trial का।
+
+धारा 528 BNSS का मूल पाठ (Bare Act) और हिंदी सार
+
+भारतीय नागरिक सुरक्षा संहिता, 2023 (अधिनियम सं. 46 of 2023)। शीर्ष टिप्पणी: “Saving of inherent powers of High Court.” अंग्रेज़ी पाठ यथावत; हिंदी सार अनौपचारिक अनुवाद है, प्रामाणिक पाठ अंग्रेज़ी ही है। पाठ 23 सितम्बर 2026 को bare Act से मिलाया गया।
+
+528.Nothing in this Sanhita shall be deemed to limit or affect the inherent powers of the High Court to make such orders as may be necessary to give effect to any order under this Sanhita, or to prevent abuse of the process of any Court or otherwise to secure the ends of justice.
+
+हिंदी सार 528: इस संहिता की कोई भी बात High Court की उन अंतर्निहित (inherent) शक्तियों को सीमित या प्रभावित नहीं करेगी, जिनके तहत वह ऐसे आदेश कर सके जो इस संहिता के किसी आदेश को प्रभावी बनाने के लिए, या किसी न्यायालय की प्रक्रिया के दुरुपयोग (abuse of process) को रोकने के लिए, या न्याय के उद्देश्यों की पूर्ति के लिए आवश्यक हों।
+
+धारा 528 पुरानी CrPC की धारा 482 का शब्दशः वही पाठ है। केवल एक शब्द बदला है: “this Code” की जगह “this Sanhita”। इसीलिए धारा 482 पर बने सारे निर्णय R. P. Kapur (1960), Bhajan Lal (1992), Gian Singh (2012) आज भी उतने ही लागू हैं। ध्यान रहे, यह शक्ति केवल High Court के पास है; Sessions Court या Magistrate FIR quash नहीं कर सकते।  ·  Read this section in English →
+
+Rajasthan HC में quashing के जो grounds काम करते हैं वो मुख्यतः Supreme Court के दो landmark cases से आते हैं: R. P. Kapur v. State of Punjab (1960) और State of Haryana v. Bhajan Lal (1992)। सबसे मज़बूत ground यह है कि FIR में कोई cognizable offence face value पर भी नहीं बनता, यानी अगर FIR में लिखी गई सारी बातें सच मान भी लें, तो भी कानूनी अपराध नहीं बनता। दूसरा ground जो Jodhpur में बहुत frequently आता है: किसी civil या property dispute को criminal रंग दे दिया गया हो। पैसे का लेन-देन हो, ज़मीन का झगड़ा हो, business में मतभेद हो, और FIR दबाव बनाने के लिए ठोक दी गई हो। तीसरा ground जो courts बहुत seriously लेते हैं: दोनों parties के बीच genuine settlement हो गई हो। यह खासतौर पर compoundable offences में काम करता है।
+ 
+अब एक बात absolutely clear कर दें: कुछ cases में quashing नहीं मिलती, चाहे कितना भी ज़ोर लगाएं। Murder, rape, POCSO, NDPS, corruption जैसे heinous offences में HC quashing petition dismiss कर देती है। Supreme Court ने Narinder Singh v. State of Punjab (2014) में साफ कहा: serious और heinous offences में settlement का ground नहीं चलता, चाहे दोनों parties राज़ी हों। इन cases में quashing की जगह bail application पर focus करना कहीं ज़्यादा practical है। BNSS §482 (sessions court bail) और §483 (HC bail): ये रास्ते उन cases में ज़्यादा काम के हैं जहाँ quashing का scope नहीं है।
+ 
+Quashing petition High Court की criminal side में file होती है। इसके साथ सबसे ज़रूरी relief माँगी जाती है: Interim Stay on Arrest। यह petition pending रहने तक कोई गिरफ्तारी नहीं होती। यह practically बहुत valuable होता है। Rajasthan HC में generally petition file होते ही अगली या उसके बाद वाली date पर notice issue होती है और interim protection पर सुनवाई होती है। Timeline के बारे में honestly बताएं: final quashing में 6 महीने से 2 साल तक कुछ भी हो सकता है, court का workload और opposing party का cooperation बहुत कुछ तय करता है। पर interim protection आमतौर पर जल्दी मिल जाती है, और यही कारण है कि quashing petition को लोग जल्दी file करते हैं।
+ 
+Documents की बात करें तो quashing petition के लिए कम से कम ये चाहिए: FIR की certified copy (धारा 173(2) BNSS के तहत informant या victim को यह मुफ़्त और तुरंत मिलती है; आरोपी को FIR और बाक़ी police papers धारा 230 BNSS के तहत Magistrate से मिलते हैं, पेशी के चौदह दिन के भीतर, मुफ़्त), chargesheet अगर file हो चुकी है, settlement deed या agreement अगर ground वही है, और जो भी documents यह दिखाएं कि FIR दुर्भावनापूर्ण (malicious) है या civil dispute को criminal बनाया गया है। एक practical बात जो लोग अक्सर miss करते हैं: quashing petition file करने से पहले anticipatory bail का option भी साथ में explore करें। दोनों simultaneously चल सकती हैं। अगर petition में time लगे, तो anticipatory bail उस दौरान protect करती है। यह combined strategy Rajasthan HC में काफी common है और समझदारी भरी भी। अग्रिम और नियमित ज़मानत जोधपुर में किस क्रम में लगती हैं — पहले सेशन न्यायालय, फिर उच्च न्यायालय — और परिवार कौन-से कागज़ पहले जुटाए, यह जोधपुर में ज़मानत की प्रक्रिया में अलग से लिखा है।
+
+## राजस्थान हाईकोर्ट, जोधपुर में धारा 528 की याचिका: क्या लगता है, कैसे चलती है
+ 
+कौन-सी पीठ। यह पक्षकार के पते से तय नहीं होता। यह उस ज़िले से तय होता है जहाँ के थाने में FIR दर्ज हुई है। पश्चिमी ज़िलों — जोधपुर, बाड़मेर, जैसलमेर, पाली, सिरोही, जालोर — की FIR पर याचिका जोधपुर की मुख्यपीठ (Principal Seat) पर लगती है, और जयपुर तरफ़ के ज़िलों की जयपुर पीठ पर। कसौटी यही है कि cause of action कहाँ पैदा हुआ, या नीचे की अदालत कहाँ बैठती है। जोधपुर में रहने वाले व्यक्ति के विरुद्ध किसी पूर्वी ज़िले में FIR दर्ज हो जाए, तो याचिका जयपुर की ही होगी। कौन-सा कागज़ जोधपुर में किस अदालत के पास जाता है, यह जोधपुर के न्यायालय — कौन-सा मामला कहाँ पर अलग से लिखा है। याचिका High Court की criminal side में S.B. Criminal Misc. Petition के रूप में दाख़िल होती है, और उस बेंच के सामने लगती है जिसे उस समय लागू roster में criminal miscellaneous matters दिए गए हों।
+ 
+फाइल में क्या लगता है। कम से कम चार चीज़ें। FIR की प्रति। chargesheet, अगर दाख़िल हो चुकी है। नीचे की अदालत के वे आदेश जिनका असर मामले पर पड़ा है — remand, cognizance, process। और अगर आधार समझौता है, तो वह समझौता लिखित और विधिवत् हस्ताक्षरित रूप में। FIR की प्रति किस अधिकार से मिलती है, यह ऊपर कागज़ों वाले हिस्से में दिया जा चुका है — धारा 173(2) BNSS informant और victim को वह मुफ़्त और तत्काल (forthwith) दिलाती है। जोधपुर में धारा 528 की याचिका के साथ शपथ-पत्र (affidavit) नहीं लगाया जाता; index, synopsis और petition इसी रूप में पेश होते हैं।
+ 
+रोक की प्रार्थना अलग अर्ज़ी में होती है। गिरफ़्तारी पर या आगे की कार्यवाही पर अंतरिम रोक (interim stay) मुख्य याचिका की प्रार्थना के भीतर नहीं माँगी जाती। वह मुख्य याचिका के साथ दाख़िल होने वाली एक अलग application होती है, और पहली सुनवाई पर बहस उसी पर होती है। notice State को Public Prosecutor के मार्फ़त जाती है, और जहाँ अदालत उचित समझे, de-facto complainant यानी प्रथम सूचनाकर्ता या पीड़ित को भी। इसका व्यावहारिक अर्थ यह है कि फाइल पूरी हो तो पहली तारीख़ पर दो चीज़ें तय हो सकती हैं: notice, और गिरफ़्तारी से संरक्षण।
+ 
+इस अवस्था में अदालत क्या नहीं देखती। धारा 528 की सुनवाई mini-trial नहीं होती। अदालत यह तय करने नहीं बैठती कि किसका कथन सच है और किसका झूठ। जो तथ्य विवादित हैं और साक्ष्य से ही तय हो सकते हैं, वे trial के लिए छोड़ दिए जाते हैं। इसीलिए "हम निर्दोष हैं" अपने आप में quashing का आधार नहीं बनता; आधार यह बनता है कि FIR में लिखी सारी बातें सच मान लेने पर भी कोई अपराध नहीं बनता, या प्रक्रिया का दुरुपयोग (abuse of process) सामने है — धारा 528 का पाठ भी इन्हीं दो शब्दों पर टिका है। जहाँ अनुसंधान अभी शुरुआती अवस्था में है और कागज़ अधूरे हैं, वहाँ अदालत आमतौर पर हस्तक्षेप से बचती है।
+ 
+समझौता और compounding दो अलग रास्ते हैं। यह अंतर सबसे ज़्यादा मिलाया जाता है। धारा 359 BNSS में अपराधों की एक सूची (Table) है जिन्हें पीड़ित पक्ष स्वयं compound कर सकता है, और एक दूसरी सूची जिन्हें उस अदालत की अनुमति से जिसके सामने मुक़दमा लंबित है। यह काम मुक़दमे वाली अदालत में होता है, High Court में नहीं। आरोपी का commitment हो चुका हो, या सज़ा के बाद अपील लंबित हो, तो उस अदालत की leave आवश्यक है जिसके सामने मामला है (धारा 359(5))। compounding का असर उस आरोपी के लिए दोषमुक्ति (acquittal) जैसा होता है (धारा 359(8)), और धारा 359(9) साफ़ कहती है कि इस धारा के बाहर कोई अपराध compound नहीं किया जा सकता। इसका सीधा मतलब यह है: अपराध उस सूची में है, तो समझौते का रास्ता नीचे की अदालत में है; सूची में नहीं है, तो समझौते को आधार बनाकर धारा 528 में High Court आना पड़ता है, और वहाँ अदालत पहले यही देखती है कि विवाद मूलतः निजी है या उसमें जनहित बचा हुआ है।
+
+अक्सर पूछे जाने वाले सवाल
+
+FIR Quashing और Bail में क्या फर्क है?
+Bail गिरफ्तारी के बाद या पहले (anticipatory) मिलने वाली राहत है — केस चलता रहता है। Quashing (BNSS §528) पूरी FIR/proceedings को ही रद्द कर देती है — केस वहीं खत्म। Quashing मिलना कठिन पर permanent relief है; bail मिलना अपेक्षाकृत आसान है।
+
+FIR Quashing में कितना समय लगता है?
+High Court में quashing petition पर interim stay generally 1-4 सुनवाइयों में मिल जाती है। Final quashing में 6 महीने से 2 साल तक लग सकते हैं — court का workload, opposing party का response, और grounds पर निर्भर करता है।
+
+Settlement होने के बाद भी FIR रद्द होगी?
+Compoundable offences में settlement quashing का valid और strong ground है। Supreme Court ने Gian Singh v. State of Punjab (2012) में कहा — personal disputes में जहाँ दोनों parties ने सुलह कर ली, HC justice का उद्देश्य पूरा हुआ मानकर quash कर सकती है। Non-compoundable serious offences में यह ground नहीं चलता।
+
+जो सवाल असल में पूछे जाते हैं
+
+चैम्बर में ये सवाल जिन शब्दों में आते हैं, लगभग उन्हीं शब्दों में।
+
+FIR रद्द (quash) होने का मतलब क्या है, और क्या उसके बाद भी मुक़दमा चलता रहेगा?
+Quashing का मतलब है कि FIR और उससे निकली पूरी criminal proceeding शुरू से ख़त्म मानी जाती है। यह bail से बिल्कुल अलग चीज़ है। Bail में मुक़दमा चलता रहता है और आप बाहर रहते हैं; quashing में मुक़दमा ही नहीं बचता।
+
+Quashing petition दाख़िल करने की कोई समय-सीमा (limitation) है?
+धारा 528 में कोई limitation तय नहीं की गई है। पर देरी का कारण petition में बताना पड़ता है। जितनी देर होगी, court उतना ही यह पूछेगा कि अब तक चुप क्यों रहे।
+
+क्या police ख़ुद FIR रद्द कर सकती है, या Magistrate कर सकता है?
+नहीं। Inherent power केवल High Court के पास है। Police अधिक से अधिक final report लगा सकती है, और उसे स्वीकार या अस्वीकार करना Magistrate का काम है; वह FIR quash करना नहीं कहलाता।
+
+एक ही FIR में पाँच आरोपी हैं और समझौता सिर्फ़ दो से हुआ है। बाक़ियों का क्या होगा?
+Court समझौते के आधार पर केवल उन्हीं आरोपियों के विरुद्ध कार्यवाही रद्द कर सकता है जिनसे समझौता हुआ है। बाक़ियों पर मुक़दमा चलता रहेगा। ऐसे मामलों में हर आरोपी की अलग भूमिका देखी जाती है, इसलिए एक का रद्द होना दूसरे के लिए अपने आप कोई आधार नहीं बनता।
+
+जोधपुर bench में settlement के आधार पर quashing हो तो complainant को जाना ज़रूरी है?
+समझौते वाली petition में court को यह तसल्ली चाहिए कि समझौता असली है और दबाव में नहीं हुआ। इसीलिए व्यवहार में complainant की पहचान और बयान की अपेक्षा की जाती है, और केवल काग़ज़ी affidavit पर बात अक्सर आगे नहीं बढ़ती।
+
+धारा 528 की petition उच्च न्यायालय में जाती है, जोधपुर क्षेत्राधिकार के मामलों में जोधपुर पीठ में, और पहली बैठक में FIR, कोई अंतरिम आदेश तथा समझौते का ब्यौरा साथ चाहिए होता है। चैंबर का विवरण, नामांकन संख्या और समय जोधपुर में अधिवक्ता — किस न्यायालय में कौन-सा काम पृष्ठ पर है। FIR जिस थाने की है, वही प्रायः तय कर देता है कि petition जोधपुर पीठ में जाएगी या जयपुर में; पश्चिमी जिलों की यह कसौटी हिंदी में जोधपुर में वकील पृष्ठ पर है। थाने से उच्च न्यायालय तक पूरा फौजदारी क्रम — मजिस्ट्रेट, सेशन न्यायालय और विशेष न्यायालय — हिंदी में जोधपुर में फौजदारी मामले पृष्ठ पर है।
+
+Roman Hindi me poochhe jaane wale sawal
+
+Ye teen sawal chamber me isi roop me aate hain.
+
+FIR quash kaise hoti hai?
+Rasta ek hi hai: High Court me BNSS dhara 528 ki petition. Police khud FIR radd nahi karti, aur Magistrate ya Sessions Court ke paas yah inherent power nahi hai. Petition FIR ke face value par padhi jaati hai, aur uske saath giraftari ya aage ki karyawahi par rok ki alag arzi lagti hai. Jodhpur ki mukhya peeth ya Jaipur bench — yah us zile se tay hota hai jahan FIR darj hui, na ki aapke pate se.
+
+Samjhauta ho gaya to FIR radd hogi kya?
+Do alag raaste hain. Agar apradh dhara 359 BNSS ki Table me hai, to samjhauta usi adalat me compound hota hai jahan mukadma lambit hai, aur uska asar us aaropi ke liye acquittal jaisa hota hai (dhara 359(8)). Agar apradh us suchi me nahi hai, to samjhaute ko aadhar banakar High Court me 528 ki petition lagti hai. Gambhir aparadhon me samjhauta apne aap me aadhar nahi banta, chahe dono paksh raazi hon.
+
+FIR radd hone me kitna samay lagta hai?
+Koi nishchit avadhi nahi hai. Pehli ya doosri tarikh par interim protection ka faisla aam taur par ho jata hai; final sunwai State ke jawab aur us bench ki cause-list par nirbhar karti hai, aur uska andaza upar diya gaya hai. Samay ko sabse zyada badalne wali cheez file ki taiyari hai — FIR, chargesheet aur samjhauta pehle se saath hon to pehli tarikh hi kaam ki ho jati hai.
+
+यह लेख केवल सामान्य जानकारी हेतु है और इसे विधिक परामर्श नहीं माना जाए। अपने विशिष्ट मामले में मार्गदर्शन हेतु किसी योग्य अधिवक्ता से परामर्श करें।
+
+शुभम ओझा एवं एसोसिएट्स
+ 
+अधिवक्ता, राजस्थान उच्च न्यायालय, जोधपुर  ·  दूरभाष: +91 70230 51275  ·  WhatsApp
+
+संबंधित लेख
+
+आपराधिक विधि
+गिरफ्तारी के बाद आपके कानूनी अधिकार — BNSS 2023
+ आपराधिक विधि
+Anticipatory Bail: अग्रिम ज़मानत की सम्पूर्ण प्रक्रिया
+ आपराधिक विधि
+FIR Registration: Your Rights Under BNSS 2023
+
+बार काउंसिल ऑफ इंडिया सूचना: यह वेबसाइट केवल सूचना हेतु है और इसे विधिक परामर्श नहीं माना जाए। इस वेबसाइट को देखने मात्र से अधिवक्ता-मुवक्किल संबंध स्थापित नहीं होता।
+
+📞 Call Now
  💬 WhatsApp
 
 ---
