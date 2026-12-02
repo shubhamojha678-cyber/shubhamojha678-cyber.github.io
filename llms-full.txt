@@ -8,7 +8,7 @@ Hours: 12 noon–10:00 PM IST, Monday to Saturday; Sunday closed. Languages: Hin
 The chamber takes matters at Jodhpur in bail and criminal defence, property and mutation (नामांतरण), land revenue, maintenance and family law, cheque bounce, writ petitions and DRT/SARFAESI — at the Rajasthan High Court (Principal Seat, Jodhpur) and the District and Sessions Courts, Jodhpur.
 Full text of the main pages: https://shubhamojhaandassociates.com/llms-full.txt
 
-This file holds the full text of the main pages, current on 2026-12-01. Index: https://shubhamojhaandassociates.com/llms.txt
+This file holds the full text of the main pages, current on 2026-12-02. Index: https://shubhamojhaandassociates.com/llms.txt
 
 
 ---
@@ -52,7 +52,7 @@ Rajasthan High Court cause list search · राजस्थान हाईक�
 
 ## Work in the courts at Jodhpur
  
-Below the High Court the chamber takes matters in the District and Sessions Court, Jodhpur, and the courts under it. Sessions-triable matters start there, and so do criminal appeals and revisions from the magistrates. Complaints for a dishonoured cheque under Section 138 of the Negotiable Instruments Act, 1881 are tried by the Judicial Magistrate. Maintenance under Section 144 BNSS and divorce and matrimonial cases go to the Family Court. Eviction under the Rajasthan Rent Control Act, 2001 goes to the Rent Tribunal, and accident claims to the Motor Accident Claims Tribunal.
+Below the High Court the chamber takes matters in the District and Sessions Court, Jodhpur, and the courts under it. Sessions-triable matters start there, and so do criminal appeals and revisions from the magistrates. Complaints for a dishonoured cheque under Section 138 of the Negotiable Instruments Act, 1881 are tried by the Judicial Magistrate; the notice, the complaint, the appeal to the Sessions Court and what follows are on the page on cheque bounce cases at Jodhpur. Maintenance under Section 144 BNSS and divorce and matrimonial cases go to the Family Court. Eviction under the Rajasthan Rent Control Act, 2001 goes to the Rent Tribunal, and accident claims to the Motor Accident Claims Tribunal.
  
 Agricultural land is different. Partition of khatedari land is a revenue suit under Section 53 of the Rajasthan Tenancy Act, 1955, and mutation is decided by the revenue officers, not a civil court. The revenue ladder itself, in Hindi — Tehsildar, Assistant Collector, the Revenue Appellate Authority, the Board of Revenue at Ajmer, and the thirty, sixty and ninety-day appeal periods under Section 78 of the Rajasthan Land Revenue Act, 1956 — is set out on जोधपुर में सम्पत्ति और राजस्व के मामले. The criminal ladder at Jodhpur and the full map of which court in Jodhpur hears which matter are set out on their own pages.
 
@@ -1243,6 +1243,332 @@ Bar Council of India Notice: This website is for informational purposes only and
 
 ---
 
+# Bank Notice Under SARFAESI at Jodhpur: 13(2) Reply, Section 14, DRT Jaipur
+URL: https://shubhamojhaandassociates.com/bank-notice-sarfaesi-drt-jodhpur.html
+
+Home›Practice Areas›Bank Notice, SARFAESI and DRT at Jodhpur
+
+Banking & Debt Recovery
+
+# Bank Notice Under SARFAESI at Jodhpur: 13(2) Reply, Section 14, DRT Jaipur
+ 
+A bank’s notice under the SARFAESI Act, 2002 is not the beginning of a case. It is the start of a clock, and so is every paper that follows it. This page sets out each stage for a borrower whose property lies in Jodhpur or the Marwar districts, the number of days that stage allows, and the counter — a branch, a Collectorate, a Tribunal at Jaipur, this Bench — at which it is answered.
+
+By Shubham Ojha, BA LL.B., LL.M., ICWA (Foundation) | Advocate, Rajasthan High Court, Jodhpur
+ 
+ November 2026
+
+Papers in hand? A photo of the notice, with its envelope and date, can be sent on WhatsApp to +91 70230 51275, or call the same number (Mon–Sat, 12 noon – 10 PM). यही विषय हिन्दी में: SARFAESI धारा 13(2) नोटिस: 60 दिन की मियाद, कब्ज़ा और DRT.
+
+In short. A Section 13(2) notice gives sixty days to pay. Inside those days a written objection goes in under Section 13(3A), which the bank must answer with reasons in fifteen days. Possession comes next, through the District Magistrate of the district where the asset lies (Section 14). The borrower’s remedy is an application to the Debts Recovery Tribunal under Section 17 within forty-five days of that measure — for Rajasthan, the Tribunal at Jaipur, not the High Court here.
+
+At a glance — the stage, the clock, the counter
+
+Section 13(2) demand notice — sixty days from the date of notice to discharge the liabilities in full; the account must already stand classified as a non-performing asset. Counter: the bank.
+ 
+Section 13(3A) objection — filed inside those sixty days; the secured creditor must communicate reasons for non-acceptance within fifteen days. It does not open the Tribunal. Counter: the bank.
+ 
+Section 13(4) measures — possession, lease, assignment or sale of the secured asset; take-over of management; notice to a debtor of the borrower under clause (d).
+ 
+Section 14 possession — written request plus an affidavit of nine declarations to the District Magistrate of the district where the asset lies; order within thirty days, extendable on recorded reasons to not more than sixty in the aggregate. Counter: the Collectorate.
+ 
+Section 17 application — forty-five days from the date the measure was taken, before the Debts Recovery Tribunal; for Rajasthan, the Tribunal at Jaipur. Disposal in sixty days, four months in all (Section 17(5)).
+ 
+Section 13(8) redemption — the whole dues with costs, charges and expenses, tendered before the date of publication of the auction, quotation, tender or private-treaty notice.
+ 
+Section 18 appeal — thirty days from receipt of the Tribunal’s order, with a deposit of fifty per cent of the debt due, reducible for reasons recorded in writing to not less than twenty-five per cent.
+ 
+Outside the Act — a security interest created in agricultural land (Section 31(i)); a financial asset not exceeding one lakh rupees (clause (h)); dues below twenty per cent of principal and interest (clause (j)).
+
+## Why the file that arrives here is usually two months old
+
+The folder that reaches the chamber at Ratanada in a bank matter almost never arrives on the day the first notice did. It arrives after the branch visit, after the one-time-settlement conversation, after a relative has said the High Court is five minutes away and will stop everything. By then the sixty days of Section 13(2) are gone, the objection that should have been filed inside them was never filed, and what the party now wants is a stay of an auction whose notice has already been published. The Act is unusually indifferent to good faith and unusually attentive to dates. Which is the whole reason this page is arranged by clock and not by argument.
+
+Two structural facts explain most of the surprise. First, Section 35 gives the Act effect notwithstanding anything inconsistent in any other law, and Section 34 bars a civil court from entertaining any suit or proceeding in respect of a matter the Tribunal is empowered to determine — and bars any court from granting an injunction against action taken under the Act. The civil court at Jodhpur is therefore not an option, however near it is. Second, the Tribunal that is the option does not sit in this city.
+
+## The sixty days of Section 13(2) are for a reply, not for waiting
+
+Section 13(2) is conditional on two things, and both are worth checking before anything is conceded: the borrower must be in default of a secured debt or an instalment of it, and the account must have been classified by the secured creditor as a non-performing asset. Only then may the creditor require payment in full within sixty days from the date of notice, failing which the Section 13(4) rights arise. Section 13(3) requires the notice itself to give details of the amount payable and of the secured assets intended to be enforced — a notice silent on the assets is not the complete document the section contemplates. What the full English treatment of this stage looks like, including the bar in Section 13(13) on transferring the secured asset after the notice without written consent, is on SARFAESI Section 13(2) notice: what a borrower can actually do.
+
+## Section 13(3A): the one step that is cheap, local and usually skipped
+
+On receipt of the 13(2) notice the borrower may make a representation or raise an objection; the secured creditor must consider it, and if it is not accepted, must communicate the reasons within fifteen days. That sub-section was inserted in 2004 after Mardia Chemicals Ltd. v. Union of India (Supreme Court, 8 April 2004, (2004) 4 SCC 311), and it is the borrower’s only statutory hearing before possession. It costs a registered post receipt. It also does the quiet work that matters later: the objection is where the quantum, the NPA date, the service of the notice and the character of the security are first put on paper, and the bank’s reply — or its failure to reply in fifteen days — becomes an annexure to the Section 17 application. The proviso to Section 13(3A) is equally important to know in advance: neither the reasons communicated nor the likely action confers any right to apply to the Tribunal. So the objection is a record, not a remedy. File it anyway, and keep the postal proof.
+
+## Section 14: the possession order is made at the Collectorate, not at a court
+
+Where physical possession is wanted, the secured creditor applies in writing to the Chief Metropolitan Magistrate or the District Magistrate within whose jurisdiction the secured asset or its documents are situated or found. For a house at Shastri Nagar or a shop near Sojati Gate that is the District Magistrate at Jodhpur; for a cold store in Pali or a plot in Barmer it is that district’s. The application must be accompanied by an affidavit of the authorised officer making nine declarations — among them the NPA classification, service of the sixty-day notice, and that the borrower’s objection was considered and reasons communicated. The order is to be passed after satisfying the contents of that affidavit within thirty days, and for reasons beyond his control recorded in writing, within a further period not exceeding sixty days in the aggregate. Section 14(1A) lets him authorise a subordinate officer to take possession; Section 14(2) permits such force as in his opinion is necessary; Section 14(3) puts his act beyond question in any court or before any authority. The practical consequence is the one borrowers resist most: this is not a hearing. In R.D. Jain and Co. v. Capital First Ltd. (Supreme Court, 27 July 2022) the step was held to be ministerial, with no adjudication of the borrower’s contentions, and exercisable by an Additional District Magistrate. A tenant’s claim is no different — Balkrishna Rama Tarle v. Phoenix ARC Pvt. Ltd. (Supreme Court, 26 September 2022) sends it to Section 17 as well. Objections raised at the Collectorate are therefore not lost; they are simply filed at the wrong counter. The stage is set out at length in the bank took possession through the District Magistrate under Section 14 — was that legal?
+
+## Section 17: forty-five days, and a Tribunal at Jaipur
+
+This is the real remedy, and it lies only against a measure under Section 13(4) — not against the 13(2) notice, and not against the rejection of the representation. The application goes to the Debts Recovery Tribunal within forty-five days from the date on which the measure was taken. For a borrower in this part of Rajasthan the Tribunal is at Jaipur: the application is drafted here and heard there, and clients from western Rajasthan are regularly taken aback that a Jodhpur property will be argued in Jaipur. Section 17(1A) does give a choice of Tribunal — where the cause of action wholly or in part arises, where the secured asset is located, or where the branch maintaining the account is — which is a live question for a Jodhpur trader whose account runs from a metro branch. There is no deposit to be heard: the seventy-five per cent condition once in Section 17(2) was struck down in Mardia Chemicals. The Tribunal may declare the recourse invalid and restore possession or management under Section 17(3), and must dispose of the application within sixty days, the total pendency not exceeding four months under Section 17(5). The filing mechanics, the caveat the bank may already have lodged under Section 18C, and what a stay actually requires are on how a Section 17 application is filed in the DRT.
+
+## Auction: the publication date is the date everything is measured from
+
+Section 13(8) as substituted in 2016 keeps the asset out of a lease, assignment or sale if the whole of the dues together with all costs, charges and expenses is tendered at any time before the date of publication of the notice for public auction, for inviting quotations or tender, or for a private treaty. After that publication the right of redemption is extinguished — Celir LLP v. Bafna Motors (Mumbai) Pvt. Ltd. (Supreme Court, 21 September 2023). So a family arranging funds from a sale of other land, which in Marwar is rarely a quick exercise, is working against the newspaper and not against the auction date printed in it. What remains after publication is an attack on the process itself under Section 17, and defects in valuation, reserve price and the sale notice are where those applications are won. Both routes, with the Security Interest (Enforcement) Rules, 2002 that govern the sale, are set out on can a bank auction be stopped? Section 13(8) and the DRT.
+
+## If the Tribunal’s order goes against you: Section 18 and its deposit
+
+An appeal lies to the Appellate Tribunal within thirty days from the date of receipt of the Tribunal’s order — from receipt, not from pronouncement. The second proviso to Section 18(1) is the hurdle: no appeal shall be entertained unless the borrower has deposited with the Appellate Tribunal fifty per cent of the amount of debt due from him as claimed by the secured creditors or as determined by the Tribunal, whichever is less; the third proviso allows that to be reduced, for reasons recorded in writing, to not less than twenty-five per cent. It cannot be waived altogether — Narayan Chandra Ghosh v. UCO Bank (Supreme Court, 18 March 2011) — and the limit was reaffirmed on the parallel provision in Kotak Mahindra Bank Pvt. Ltd. v. Ambuj A. Kasliwal (Supreme Court, 16 February 2021). Where both a claimed figure and a determined figure exist, the lower governs, so both must be placed on record. The appeal stage is treated separately in the DRT has dismissed my application — can I appeal under Section 18?
+
+## When this Bench is, and is not, the answer
+
+The Rajasthan High Court’s Principal Seat is in this city and takes matters from Jodhpur along with Barmer, Jaisalmer, Pali, Jalore and Sirohi, so a petition under Article 226 is the instinctive first move for a borrower here. It is also the commonest wasted month. United Bank of India v. Satyawati Tondon (Supreme Court, 26 July 2010) holds that a High Court will ordinarily not entertain an Article 226 petition where an effective statutory remedy exists, and applies that with greater rigour to the recovery of bank dues. Article 226 is not taken away by Section 34 — nothing in a statute can take it away — but it is exercised sparingly, and in these matters it survives where there is a question of jurisdiction, where the Act does not apply to the security at all, or where a mandatory requirement has simply not been performed. The general shape of the jurisdiction is set out on writ petitions under Articles 226 and 227; which of the forums at Jodhpur takes which matter is on which court in Jodhpur hears your matter, and the chamber page is advocates in Jodhpur and which court hears your matter.
+
+## Two checks to make before any of the above
+
+Before a single day is spent on strategy, two questions decide whether the Act applies to this borrower at all. Is the security agricultural land? Section 31(i) excludes any security interest created in agricultural land, and in the Marwar districts a sanction secured on khatedari land is not unusual; the same section excludes a financial asset not exceeding one lakh rupees (clause (h)) and any case where the amount due is less than twenty per cent of the principal amount and interest on it (clause (j)). If the Act does not apply, the enforcement is without jurisdiction, and that goes in first. And is the person served a guarantor? Section 2(1)(f) makes a borrower of anyone who has given a guarantee or created a mortgage or pledge as security for financial assistance granted to another, so a guarantor is served, and a guarantor also applies under Section 17 in his own right — and carries the Section 18 deposit if he appeals. One more thing worth remembering on timing: Section 36 bars the measures altogether unless the claim was made within the period of limitation under the Limitation Act, 1963, which is a defence on an old account and not merely a technical plea.
+
+## What to bring to a first meeting
+
+Loan sanction letter and the security documents
+ 
+Statement of account, and the NPA intimation if any
+ 
+Every notice — 13(2), 13(4), Section 14 — with its envelope
+ 
+The newspaper auction notice, complete, with its date
+ 
+Valuation report or reserve price paper, if received
+ 
+Jamabandi and khasra, where the security is land
+
+The paper without which nothing can be advised is the envelope. The forty-five days of Section 17 run from the date the measure was taken, and the thirty days of Section 18 from the date the order was received, so the postal date is not a formality in these matters — it is the pleading. A three-page note setting out the same date-spine with the statutory text reproduced from the bare Act can be downloaded here: After the Bank’s Notice — SARFAESI Act, 2002 (PDF, 219 KB, published 25 August 2026).
+
+## Questions asked across the table at Ratanada
+
+The bank has sent a 13(2) notice for my Jodhpur property. Can I file in the High Court here?
+ 
+A notice under Section 13(2) is a demand, not a measure, and the Tribunal’s door does not open on it at all — Section 17(1) lies against a measure taken under Section 13(4), and the Explanation to Section 17(1) says the bank’s communication of reasons for rejecting your representation does not by itself entitle you to apply. The High Court at Jodhpur is close by and the Tribunal is at Jaipur, which is why the writ petition is still the commonest false start in these matters. Article 226 is not excluded, but in United Bank of India v. Satyawati Tondon (Supreme Court, 26 July 2010) it was held that a High Court will ordinarily not entertain a petition under Article 226 where an effective statutory remedy exists, and with greater rigour where the dues of a bank are concerned. What the sixty days are for is a reply, not a petition.
+
+Where is the Debts Recovery Tribunal for a borrower in Jodhpur, and how long do I have?
+ 
+The Tribunal that hears Rajasthan matters sits at Jaipur, so an application from Jodhpur, Pali, Barmer, Jaisalmer, Jalore or Sirohi is prepared here and heard there. Section 17(1) allows forty-five days, counted from the date on which the measure was taken — not from the date you learnt of it, and not from the date of the 13(2) notice. Section 17(1A) then gives three alternative Tribunals: where the cause of action wholly or in part arises, where the secured asset is located, or where the branch maintaining the account is. A trader whose mortgaged shop is in Jodhpur but whose working-capital account is run from a branch in another State therefore has a choice to make, and it has to be made before the forty-five days are spent.
+
+My loan is secured on agricultural land in a Marwar village. Does SARFAESI apply at all?
+ 
+Section 31(i) says the provisions of the Act shall not apply to any security interest created in agricultural land. Two other clauses of the same section matter here as well: clause (h) excludes a security interest securing a financial asset not exceeding one lakh rupees, and clause (j) excludes any case in which the amount due is less than twenty per cent of the principal amount and interest on it. Whether the land is agricultural is decided on its character and record, which is why the jamabandi and the khasra entry are asked for at the first meeting in a bank matter just as they are in a revenue matter. If the Act does not apply, the whole enforcement — notice, possession, auction — is without jurisdiction, and that is a defence worth taking before any other.
+
+I only signed as a guarantor. Why have I been served?
+ 
+Because Section 2(1)(f) defines a borrower as any person who has been granted financial assistance by a bank or financial institution, or who has given any guarantee, or created any mortgage or pledge as security for financial assistance granted to someone else. A guarantor and a third-party mortgagor are borrowers for the purposes of this Act. That cuts both ways: the demand and the enforcement reach them, and so do the remedies — a guarantor may apply under Section 17 in his own right, and if he appeals under Section 18 the pre-deposit applies to him as it does to the principal borrower.
+
+The auction notice has been published. Is it too late to pay and keep the property?
+ 
+For redemption under Section 13(8), yes. As substituted in 2016 the sub-section protects the asset only where the whole of the dues together with all costs, charges and expenses is tendered before the date of publication of the notice for public auction, or for inviting quotations or tender, or for a private treaty. Celir LLP v. Bafna Motors (Mumbai) Pvt. Ltd. (Supreme Court, 21 September 2023) treats the right of redemption as extinguished on that publication. What survives after publication is different in kind — an application under Section 17 attacking the measures and the sale process itself, on which the Tribunal may stay the sale, declare the recourse invalid under Section 17(3) and restore possession. The date on the newspaper notice is the date to work backwards from.
+
+Bank ne notice bheja hai aur Jodhpur me makaan hai — pehle kya saath laana hai?
+ 
+Loan sanction letter, statement of account, aur sabhi notices — 13(2), 13(4), Section 14 ka aadesh — apne lifaafe (envelope) ke saath, kyunki service aur taarikh wahin se sabit hoti hai. Akhbaar me chhapa auction notice ki poori copy, date ke saath. Agar valuation report ya reserve price ka kagaz mila hai to woh bhi. Gehan (mortgage) ki property agar krishi bhoomi hai to jamabandi aur khasra. Jis ek kagaz ke bina kaam rukta hai woh notice ka lifaafa hai: Section 17 ke pentaalis (45) din us measure ki taarikh se chalte hain, aur woh taarikh kaagaz se hi tay hoti hai.
+
+Shubham Ojha & Associates, Advocates
+
+Rajasthan High Court, Jodhpur Bench
+ H. No. 245, Opp. Sardar Club, Ratanada, Jodhpur 342001
+ +91 70230 51275  ·  shubham@shubhamojhaandassociates.com  ·  WhatsApp
+ Office hours: Mon–Sat, 12 noon – 10 PM (Sunday closed)
+
+This page is informational and provided on the reader's own enquiry. As per the Rules of the Bar Council of India, advocates do not advertise or solicit work; nothing here is an advertisement, a solicitation, or legal advice, and reading it does not create an advocate–client relationship. The SARFAESI Act, 2002 is a central statute and applies across India.
+
+Related Reading
+
+हिन्दी
+ 
+SARFAESI धारा 13(2) नोटिस: 60 दिन, कब्ज़ा और DRT
+
+SARFAESI
+ 
+Section 13(2) Notice: What a Borrower Can Actually Do
+
+SARFAESI
+ 
+Section 14: Possession Through the District Magistrate
+
+DRT
+ 
+Section 17 Application to the DRT: 45 Days and Stay
+
+Auction
+ 
+Can a Bank Auction Be Stopped? Section 13(8) and the DRT
+
+DRAT
+ 
+Section 18 Appeal: 30 Days and the Pre-Deposit
+
+Bar Council of India Notice: This website is for informational purposes only and does not constitute legal advice. Visiting this website does not create an attorney-client relationship.
+
+📞 Call Now
+ 💬 WhatsApp
+
+---
+
+# Cheque Bounce Cases at Jodhpur: Notice, Complaint, Appeal and Revision
+URL: https://shubhamojhaandassociates.com/cheque-bounce-lawyer-jodhpur.html
+
+Home›Practice Areas›Cheque Bounce Cases at Jodhpur
+
+Cheque Bounce & Recovery
+
+# Cheque Bounce Cases at Jodhpur: Notice, Complaint, Appeal and Revision
+ 
+A cheque that comes back unpaid is not yet a case. It becomes one only if three dates are kept, in order, and it stops being one the moment any of them is missed. This page sets out the two routes that start at this chamber — one for the person holding the cheque, one for the person who has received the notice — with the counter at Jodhpur at which each step is taken.
+
+By Shubham Ojha, BA LL.B., LL.M., ICWA (Foundation) | Advocate, Rajasthan High Court, Jodhpur
+ 
+ December 2026
+
+Papers in hand? A photo of the cheque, the bank’s return memo and the notice — with the envelope and its date — can be sent on WhatsApp to +91 70230 51275, or call the same number (Mon–Sat, 12 noon – 10 PM). यही विषय हिन्दी में: चेक बाउंस: धारा 138 नोटिस, शिकायत और अपील.
+
+In short. A returned cheque becomes an offence under Section 138 only through three dates: a written demand inside thirty days of the bank’s intimation of return, fifteen days for the drawer to pay, and a complaint within one month after those fifteen days. At Jodhpur it is filed before a Judicial Magistrate of the first class, because Section 142(2) fixes jurisdiction at the payee’s own bank branch.
+
+At a glance — the stage, the clock, the counter
+
+Presentation — the cheque must reach the bank within six months of the date it bears, or within the period of its validity, whichever is earlier (proviso (a) to Section 138). Counter: the branch.
+ 
+The demand notice — in writing, within thirty days of the day the holder received the bank’s information that the cheque was returned unpaid (proviso (b)). Counter: the post office.
+ 
+Fifteen days — the drawer’s own window: payment of that amount within fifteen days of receipt of the notice and no offence is complete (proviso (c)).
+ 
+The complaint — in writing, by the payee or the holder in due course, within one month of the day the cause of action arose under proviso (c) (Section 142(1)). Later than that, only if the court is satisfied of sufficient cause.
+ 
+Which court — a court not inferior to a Judicial Magistrate of the first class, in the local jurisdiction of the branch where the payee maintains the account through which the cheque was sent for collection (Section 142(1)(c) and 142(2)(a)). Counter: the Magistrate’s court at Jodhpur.
+ 
+The trial — summary, continued day to day so far as practicable, with the endeavour of concluding within six months of the filing of the complaint (Section 143).
+ 
+Interim compensation — up to twenty per cent of the cheque amount on a plea of not guilty, payable in sixty days, extendable by not more than thirty (Section 143A).
+ 
+Appeal — to the Court of Session, with a deposit of a minimum of twenty per cent of the fine or compensation awarded, within sixty days and not more than ninety (Section 148 read with Section 415(3) BNSS). Counter: the Sessions Court at Jodhpur.
+ 
+Revision — before the Sessions Judge or this Court, not both, and never against an interlocutory order (Section 438 BNSS). Counter: the Rajasthan High Court, Jodhpur.
+
+## The one paper that decides whether there is a case at all
+
+In a cheque matter the file that reaches the chamber at Ratanada is usually thin and almost always incomplete in the same way. The cheque is there. The bank’s return memo is there, folded into it. What is missing is the envelope in which the notice travelled, and sometimes the notice itself, because a munshi or an accountant sent it and kept no copy. That envelope is not housekeeping. The fifteen days of proviso (c) run from the drawer’s receipt of the notice and the one month of Section 142(1)(b) runs from the end of those fifteen days, so the entire limitation of the complaint is built on a postal date that exists on paper or does not exist at all.
+
+The second thing that is read before anything else is the memo’s reason for return. Section 138 is attracted where the cheque is returned unpaid because the balance standing to the credit of the account is insufficient to honour it, or because it exceeds the amount arranged to be paid from that account by an agreement with the bank. That is the provision’s own language, and the opening words — a cheque drawn for payment for the discharge, in whole or in part, of any debt or other liability, which the Explanation confines to a legally enforceable debt or liability — are what the defence will work on later. A cheque handed over as security, or against a liability that is itself unenforceable, is argued on those words and not on the memo.
+
+## Track one: you are holding the cheque
+
+Three steps, each with its own clock, and none of them in court to begin with.
+
+Present it in time. Proviso (a) to Section 138 requires presentation within six months of the date on the cheque or within the period of its validity, whichever is earlier. The date written on the instrument therefore matters more than the date the money was promised.
+
+Send the demand inside thirty days. Proviso (b) counts the thirty days from the receipt of information by the holder from the bank regarding the return of the cheque as unpaid — that is, from the memo reaching you, not from the dishonour at the drawer’s branch. The notice must be in writing and must make a demand for payment of the said amount of money. It is sent by a route that produces a date and an acknowledgement, because that is the paper the complaint will stand on.
+
+Then wait out the fifteen days, and file within one month. The cause of action arises when the drawer fails to pay within fifteen days of receiving the notice, and Section 142(1)(b) gives one month from that day for a written complaint by the payee or the holder in due course. A complaint filed on the second or the tenth day of the fifteen is premature; a complaint filed in the fifth week needs the proviso to Section 142(1)(b), under which the court may still take cognizance if the complainant satisfies it that he had sufficient cause for not filing in time. Satisfying a court of sufficient cause is an application supported by material, not a sentence in the complaint.
+
+## Why a Jodhpur holder files at Jodhpur
+
+This is the point on which most enquiries from the handicraft, stone and commission trades here turn, and the answer in the Act is friendlier than people expect. Section 142(2)(a) places the trial in the court within whose local jurisdiction the branch of the bank where the payee or holder in due course maintains the account is situated, where the cheque is delivered for collection through an account. The Explanation adds that where the cheque is delivered for collection at any branch of the payee’s bank, it is deemed to have been delivered to the branch at which the payee maintains the account.
+
+So a Jodhpur exporter who deposits a buyer’s cheque into his own current account at his own Jodhpur branch is the one who chooses the forum, and the forum is here — whatever city the drawer sits in and whichever bank he draws on. The mirror image is the unpleasant half of the same rule: a Jodhpur businessman who gave a cheque to a party banking in Surat or Delhi will be summoned to that court, and Section 144 allows the Magistrate to direct service by speed post or by an approved courier at the place where he ordinarily resides or carries on business or personally works for gain, with an acknowledgement — or an endorsed refusal to take delivery — enough for the court to declare the summons duly served. Only where the cheque was presented for payment otherwise than through an account does clause (b) apply and the drawee bank’s branch fix the court instead.
+
+One consequence is worth deciding early, because it cannot be undone later. Section 142A(2) provides that where a complaint against a drawer is pending in the court having jurisdiction under Section 142(2), all subsequent complaints arising out of Section 138 against the same drawer shall be filed before that same court, irrespective of whether those later cheques were delivered for collection or presented for payment within its territorial jurisdiction. Where a single party has given a run of cheques — a dealer paying in instalments, a contractor clearing a running account — the first filing fixes the court for all of them. That is an argument for filing the first complaint where it is convenient to appear for the next three years.
+
+## Which court at Jodhpur, and how the trial actually moves
+
+Section 142(1)(c) bars any court inferior to a Metropolitan Magistrate or a Judicial Magistrate of the first class from trying the offence, and Section 143(1) repeats the same forum while directing that these cases be tried summarily, the summary-trial provisions of the Code applying as far as may be. Two provisos shape the sentence. The first permits the Magistrate, on conviction in a summary trial, to pass imprisonment for a term not exceeding one year and a fine exceeding five thousand rupees. The second provides that if it appears at the commencement or in the course of the trial that a sentence beyond one year may have to be passed, or that summary trial is for any other reason undesirable, the Magistrate records an order to that effect after hearing the parties, recalls any witness already examined, and hears the case afresh in the regular manner. Punishment under Section 138 itself extends to two years, or a fine up to twice the amount of the cheque, or both.
+
+Section 143(2) and (3) are the two sub-sections a complainant should read before complaining about delay: the trial is to be continued from day to day until its conclusion so far as practicable, unless the court finds an adjournment beyond the following day necessary for reasons recorded in writing, and every such trial is to be conducted as expeditiously as possible with an endeavour to conclude it within six months from the date of filing. Six months is the Act’s direction. It is not the ordinary experience of these files, here or anywhere, and a holder who understands that from the first meeting makes better decisions about settlement than one who does not.
+
+What does make these trials shorter than an ordinary criminal case is the evidentiary structure. Under Section 145 the complainant’s evidence may be given on affidavit and read in evidence, subject to all just exceptions, with the court bound to summon and examine the deponent on an application by either side. Section 146 requires the court to presume the fact of dishonour on production of the bank’s slip or memo bearing the official mark denoting it, unless the fact is disproved. Section 139 raises the presumption that the holder received the cheque for the discharge, in whole or in part, of a debt or other liability. And Section 140 shuts out one argument altogether: it is not a defence that the drawer had no reason to believe, when he issued the cheque, that it might be dishonoured for the reasons stated in Section 138. The provision-by-provision treatment of all of this, with the text reproduced, is on the article: Cheque Bounce Case: Section 138 Notice, Complaint, Appeal Deposit.
+
+## Track two: the notice has come to you
+
+The fifteen days in proviso (c) belong to the drawer and they are the cheapest fifteen days in this entire chapter. Payment of the amount demanded within fifteen days of receipt of the notice means the third condition of the proviso is never satisfied and the offence does not become complete on that dishonour. Nothing is filed, nothing is compounded, and nothing is on record. A reply that disputes the debt is a different thing from payment and does not stop the complaint, but it is still worth sending within those days, because the reply is the first and the only statement of the defence that will exist before the complainant chooses what to put in his affidavit.
+
+Once the complaint is filed, two provisions matter early. Section 143A allows the court trying the offence to order the drawer to pay interim compensation — in a summary trial or a summons case where he pleads not guilty, and in any other case upon framing of charge — not exceeding twenty per cent of the amount of the cheque, payable within sixty days of the order and within not more than thirty days further on sufficient cause shown. If the drawer is acquitted the complainant repays it with interest at the Reserve Bank of India’s bank rate prevalent at the beginning of the relevant financial year, and any fine under Section 138, or compensation awarded under the Code, is reduced by what has been paid or recovered as interim compensation. Section 147 then makes every offence punishable under the Act compoundable, and in practice that is the sub-section around which most of these matters end — frequently at the stage where a deposit has just been ordered and both sides have, for the first time, the same number in front of them.
+
+Where the cheque was drawn on a firm or a company, Section 141 decides who stands in the dock. Every person who at the time of the offence was in charge of, and responsible to, the company for the conduct of its business is deemed guilty along with the company, with a proviso protecting a person who proves that the offence was committed without his knowledge or that he exercised all due diligence to prevent it, and a further proviso excluding a director nominated by virtue of an office or employment in the Central or a State Government or in a Government-owned or controlled financial corporation. Sub-section (2) separately reaches any director, manager, secretary or other officer with whose consent or connivance, or by reason of whose neglect, the offence was committed. The Explanation is the part that surprises people in this city, where most trade is in partnership: “company” means any body corporate and includes a firm or other association of individuals, and “director”, in relation to a firm, means a partner. A sleeping partner is served on that Explanation and answers on the first proviso.
+
+## After judgment: the Sessions Court, the deposit, and this Bench
+
+A conviction by a Judicial Magistrate of the first class is appealable to the Court of Session under Section 415(3)(a) of the Bharatiya Nagarik Suraksha Sanhita, 2023 — so at Jodhpur the appeal is filed in the Sessions Court here, not in the High Court. Section 148 of the Negotiable Instruments Act then governs what it costs to maintain it: in an appeal by the drawer against a conviction under Section 138 the appellate court may order a deposit of a minimum of twenty per cent of the fine or compensation awarded by the trial court, and the proviso makes that amount additional to any interim compensation already paid under Section 143A. It is payable within sixty days of the order, extendable by not more than thirty on sufficient cause. Sub-section (3) permits the appellate court to release the deposit to the complainant at any time during the pendency of the appeal, with repayment and interest on an acquittal.
+
+The other half of the appeal is the sentence itself. Section 430(1) BNSS allows the appellate court, for reasons recorded in writing, to suspend the execution of the sentence or order appealed against and to release the appellant on bail or on his own bond. Section 430(3) is the one that is needed at the trial court on the day of conviction: where a convicted person on bail is sentenced to imprisonment for a term not exceeding three years, and satisfies the convicting court that he intends to appeal, that court is to release him on bail unless there are special reasons for refusing it, for a period sufficient to present the appeal and obtain the appellate court’s orders — and the sentence stands suspended for so long. A Section 138 sentence is within that limit. Whether it is asked for before the court rises is a matter of preparation, not of law.
+
+Revision is where this Bench comes in, and the sequence is strict. Section 438(1) BNSS allows the High Court or the Sessions Judge to call for and examine the record of a proceeding before an inferior criminal court to satisfy itself about the correctness, legality or propriety of a finding, sentence or order and the regularity of the proceedings, and to direct suspension of the sentence meanwhile. Sub-section (2) bars the revisional power in relation to an interlocutory order, and sub-section (3) is the trap: once an application has been made by a person to either the High Court or the Sessions Judge, no further application by the same person will be entertained by the other. One revision, one forum, chosen once. Section 528 BNSS preserves the inherent power of this Court to make such orders as are necessary to give effect to an order under the Sanhita, to prevent abuse of the process of any court, or otherwise to secure the ends of justice — which is the provision under which a compromise arrived at after conviction is placed before the High Court in these matters, Section 147 having already made the offence compoundable. Where the question is which court in this city hears what, the forum guide sets it out: Which Court in Jodhpur Hears Your Matter.
+
+## What to bring to a first meeting
+
+The cheque, both sides, and the bank’s return memo
+ 
+The demand notice with its envelope and postal receipt
+ 
+Any reply received from, or sent to, the other side
+ 
+Proof of the debt — invoice, ledger, account statement
+ 
+The partnership deed or company papers, if a firm drew it
+ 
+Every later cheque from the same party, with its memo
+
+The paper that cannot be reconstructed afterwards is the postal one. Three of the four clocks in this chapter — the fifteen days, the one month, and the sixty days of a Section 143A or Section 148 deposit — are counted from a receipt or an order date, and a complaint that cannot prove when the notice was received is defended on that alone. When the papers are of a Jodhpur business whose buyer is in another State, bring the bank deposit slip too: under Section 142(2)(a) that slip is what keeps the case in this city.
+
+## Questions asked across the table at Ratanada
+
+The cheque was given by a buyer in another State. Must I file the case in his city?
+ 
+Not where you banked it yourself. Section 142(2)(a) places the trial in the court within whose local jurisdiction lies the branch of the bank where the payee or holder in due course maintains the account, when the cheque is delivered for collection through an account, and the Explanation deems a cheque handed in at any branch of your bank to have been delivered to the branch where you maintain the account. A Jodhpur trader who deposited the cheque into his own Jodhpur account therefore complains at Jodhpur, whatever city the drawer sits in. Clause (b) sends the case to the drawee bank’s branch only where the cheque was presented for payment otherwise than through an account. Keep the deposit slip: it is the paper that proves which clause applies.
+
+The one month for filing the complaint has gone. Is it over?
+ 
+Not necessarily. Section 142(1)(b) requires the complaint within one month of the date on which the cause of action arose under clause (c) of the proviso to Section 138, but its proviso allows the court to take cognizance after that period if the complainant satisfies it that he had sufficient cause for not making the complaint within time. That is an application with material behind it — what happened, on which dates, and why it prevented filing — and not a line in the complaint. The thirty-day notice window of proviso (b) is a different matter: it is a condition of the offence itself, and no court is given the power to extend it.
+
+A notice has reached me. If I pay now, does the case end?
+ 
+If you pay the amount demanded within fifteen days of receiving the notice, there is no case to end: proviso (c) to Section 138 is then not satisfied and the offence is not complete on that dishonour. After those fifteen days payment alone does not close the file, and the route becomes Section 147, which makes every offence under the Act compoundable — most often used when a deposit has just been ordered under Section 143A, where the court may direct interim compensation not exceeding twenty per cent of the cheque amount, payable in sixty days. A reply disputing the debt is worth sending inside the fifteen days even when nothing is paid, because it is the only account of your defence that will exist before the complainant files his affidavit.
+
+I am only a partner in the firm and did not sign the cheque. Why am I an accused?
+ 
+Because of the Explanation to Section 141. For this chapter a “company” means any body corporate and includes a firm or other association of individuals, and a “director”, in relation to a firm, means a partner. Section 141(1) deems guilty every person who at the time of the offence was in charge of, and responsible to, the company for the conduct of its business, along with the company itself; the first proviso saves a person who proves that the offence was committed without his knowledge or that he exercised all due diligence to prevent it. Section 141(2) is separate and reaches a director, manager, secretary or other officer by whose consent or connivance, or by reason of whose neglect, the offence was committed. For a partner who took no part in the business, the answer is built on that first proviso, and it is built with the firm’s own records.
+
+Cheque bounce ka case Jodhpur me kitna lamba chalta hai, aur saath kya laana hai?
+ 
+Dhara 143 kehti hai ki yeh mukadma summary trial me chalega, din-pratidin (day to day) jahan tak vyavaharik ho, aur shikayat dakhil hone se chhah maheene me niptaane ka prayaas kiya jayega. Woh chhah maheene Act ka nirdesh hai, anubhav nahin — isliye settlement ka faisla shuru me hi soch kar lena behtar hai, kyunki dhara 147 ke tehat yeh aparadh compoundable hai. Saath laana hai: cheque ki dono taraf, bank ka return memo, notice apne lifaafe aur postal receipt ke saath, udhaar ka saboot (bill, bahi-khata, statement), aur agar firm ne cheque diya hai to partnership deed. Jodhpur me shikayat Judicial Magistrate First Class ke samne lagti hai; apeel Sessions Court me, aur revision is Hon’ble Court me.
+
+Shubham Ojha & Associates, Advocates
+
+Rajasthan High Court, Jodhpur Bench
+ H. No. 245, Opp. Sardar Club, Ratanada, Jodhpur 342001
+ +91 70230 51275  ·  shubham@shubhamojhaandassociates.com  ·  WhatsApp
+ Office hours: Mon–Sat, 12 noon – 10 PM (Sunday closed)
+
+This page is informational and provided on the reader's own enquiry. As per the Rules of the Bar Council of India, advocates do not advertise or solicit work; nothing here is an advertisement, a solicitation, or legal advice, and reading it does not create an advocate–client relationship. The Negotiable Instruments Act, 1881 is a central statute and applies across India; the courts named are those at Jodhpur, Rajasthan.
+
+Related Reading
+
+Section 138
+ 
+Cheque Bounce Case: Notice, Complaint, Appeal Deposit
+
+हिन्दी
+ 
+चेक बाउंस: धारा 138 नोटिस, शिकायत और अपील
+
+Jodhpur
+ 
+Which Court in Jodhpur Hears Your Matter
+
+Jodhpur
+ 
+Advocates in Jodhpur — Rajasthan High Court
+
+Trade
+ 
+Exporter Disputes at Jodhpur: Payment and Recovery
+
+Banking
+ 
+Bank Notice Under SARFAESI at Jodhpur
+
+Bar Council of India Notice: This website is for informational purposes only and does not constitute legal advice. Visiting this website does not create an attorney-client relationship.
+
+📞 Call Now
+ 💬 WhatsApp
+
+---
+
 # जोधपुर में ज़मानत की प्रक्रिया | शुभम ओझा एवं एसोसिएट्स, अधिवक्ता
 URL: https://shubhamojhaandassociates.com/jodhpur-jamanat-prakriya-hi.html
 
@@ -1350,7 +1676,7 @@ Section 482 BNSS — Anticipatory Bail: Provision & Procedure
 
 ---
 
-# जोधपुर में सम्पत्ति और राजस्व के मामले | शुभम ओझा एवं एसोसिएट्स
+# जोधपुर में प्रॉपर्टी और ज़मीन के मामले: कौन-सी अदालत, कितने दिन
 URL: https://shubhamojhaandassociates.com/jodhpur-sampatti-rajasva-mamle-hi.html
 
 होम›कार्यक्षेत्र›जोधपुर में सम्पत्ति और राजस्व के मामले
@@ -3104,64 +3430,6 @@ Writ Petitions under Articles 226 & 227
 
 ---
 
-# Motor Accident Claim in Rajasthan: MACT Procedure, Compensation
-URL: https://shubhamojhaandassociates.com/articles/motor-accident-mact-rajasthan.html
-
-Home
- ›
- Legal Insights
- ›
- Motor Accident Claims in Rajasthan: MACT Proceedings and Compensation
-
-Personal Injury Law
-
-# Motor Accident Claims in Rajasthan: MACT Proceedings and Compensation
-
-By Shubham Ojha, BA LL.B., LL.M., ICWA (Foundation) | Advocate, Rajasthan High Court, Jodhpur
- 
- June 2026
-
-Road accidents are among the most common causes of personal injury litigation in India. The Motor Vehicles Act, 1988 (MVA) — substantially amended by the Motor Vehicles (Amendment) Act, 2019 — creates a specialised adjudicatory framework: Motor Accidents Claims Tribunals (MACTs). Every District in Rajasthan has at least one MACT, functioning under the jurisdiction of a District Judge or a designated Additional District Judge. The Tribunal has all the powers of a Civil Court for the purpose of trying a claim, and its proceedings are summary in nature — designed to deliver faster relief than regular civil litigation, though in practice, complex MACT matters can take several years.
-
-Who can file a claim — and against whom: A claim petition under Section 166 MVA can be filed by: (i) the injured person themselves; (ii) the owner of damaged property; (iii) the legal representatives of a person killed in an accident. The respondents are typically the driver of the offending vehicle, the registered owner of the vehicle, and the insurance company that issued the third-party insurance policy. Third-party insurance under Section 146 MVA is compulsory for every motor vehicle in India — an owner who allows a vehicle to be used without valid third-party insurance commits an offence. The insurer's liability is not unlimited; it is governed by the policy terms and the conditions of Section 149 MVA, but the insurer must first pay and then recover from the owner if there is a policy breach (the "pay and recover" principle settled in National Insurance Co. Ltd. v. Swaran Singh, 2004).
-
-The multiplier method for compensation: The Supreme Court in Sarla Verma v. Delhi Transport Corporation (2009) and the Constitution Bench in National Insurance Co. Ltd. v. Pranay Sethi (2017) established a uniform framework for computing compensation in fatal accident cases. The formula has three principal components: (1) Loss of dependency — annual income of the deceased (after deducting personal expenses, typically 1/3rd or 1/4th depending on number of dependants) multiplied by a "multiplier" based on the victim's age at the time of death. The multipliers — ranging from 18 (for a victim aged 15–20) down to 5 (for a victim aged 65+) — are set out in the Second Schedule to the MVA and have been reaffirmed by the Supreme Court. Notional annual income for a non-earning victim (e.g., a homemaker) was fixed at ₹15,000 per month by Pranay Sethi, with periodic enhancement for inflation. (2) Future prospects — an addition of 40% of annual income for victims below 40 years, 25% for those between 40 and 50, and 10% for those between 50 and 60 (as directed by Pranay Sethi). (3) Conventional heads — loss of estate (₹15,000), loss of consortium for each claimant (₹40,000), and funeral expenses (₹15,000) are fixed conventional amounts under Pranay Sethi.
-
-No-fault liability under Section 164 MVA (amended 2019): The 2019 amendment introduced Section 164, which provides for payment of compensation by the insurer on a "no-fault basis" — without the claimant having to prove negligence — at fixed amounts: ₹5 lakh for a death (reduced from what was previously available under Section 163A) and ₹2.5 lakh for grievous injury. This is in addition to the structured compensation available under Section 166. The no-fault compensation is payable within 30 days of receipt of the application; failure to pay within this period attracts interest. Section 164(3) provides that acceptance of no-fault compensation does not bar the claimant from claiming further compensation under Section 166 (structured claim), though any amount received under Section 164 is deducted from the final award.
-
-Hit-and-run accidents — the Solatium Scheme: Where a victim is killed or grievously injured by a motor vehicle whose driver and owner cannot be identified, the Solatium Scheme under Section 161 MVA (enhanced by the 2019 amendment) applies. The compensation for a hit-and-run death is ₹2 lakh and for grievous injury is ₹50,000, paid through the General Insurance Council. The scheme is administered at the district level and claims must be filed before the Claims Enquiry Officer appointed under the Scheme. This scheme is crucial in Rajasthan where highway fatalities involving unidentified trucks are not uncommon on NH-62, NH-25, and NH-58 passing through the state.
-
-Practical steps after an accident in Rajasthan: (1) Lodge an FIR immediately at the nearest police station under Section 173 BNSS — the FIR is critical evidence before the MACT. (2) Obtain a medico-legal case (MLC) report from the hospital and preserve all medical records, bills, and receipts. (3) Identify the vehicle registration number and obtain the insurance policy details — the insurer's name and policy number are ascertainable from the vehicle's RC book. (4) File the claim petition before the appropriate MACT (where the accident occurred, or where the claimant ordinarily resides, or where the vehicle is registered — Section 166(2) MVA gives the claimant this choice). (5) Apply for interim compensation under Section 140 MVA, which provides ₹50,000 (death) or ₹25,000 (permanent disablement) on a no-fault, no-contest basis as a preliminary relief. A lawyer experienced in MACT practice can significantly improve the outcome by correctly valuing the claim, producing necessary evidence, and cross-examining the insurer's witnesses on policy defences.
-
-A claimant unsure whether the Tribunal, the Sessions Court or the High Court is the right place to begin will find the Jodhpur forums listed in a note on choosing the forum.
- 
-This article is for informational purposes only and does not constitute legal advice. For specific legal guidance on your matter, please consult a qualified advocate.
-
-Shubham Ojha & Associates
- 
-Advocates, Rajasthan High Court, Jodhpur  ·  +91 70230 51275  ·  WhatsApp
-
-Related Articles
-
-Property Law
- 
-Property Disputes in Rajasthan: Partition, Title and the Revenue Courts
-
-Criminal Law
- 
-FIR Registration: Your Right Under Law and What to Do If Police Refuse
-
-Consumer Law
- 
-How to File a Consumer Complaint Under the Consumer Protection Act 2019
-
-Bar Council of India Notice: This website is for informational purposes only and does not constitute legal advice. Visiting this website does not create an attorney-client relationship.
-
-📞 Call
- 💬 WhatsApp
-
----
-
 # FIR कैसे रद्द होती है: BNSS धारा 528 Quashing Petition
 URL: https://shubhamojhaandassociates.com/articles/fir-kaise-radad-karaen-bnss-528-hi.html
 
@@ -3363,6 +3631,64 @@ Service Law Matters: Challenging Government Orders Through Writ Petitions
 Criminal Law
  
 FIR Registration: Your Right Under Law and What to Do If Police Refuse
+
+Bar Council of India Notice: This website is for informational purposes only and does not constitute legal advice. Visiting this website does not create an attorney-client relationship.
+
+📞 Call
+ 💬 WhatsApp
+
+---
+
+# Motor Accident Claim in Rajasthan: MACT Procedure, Compensation
+URL: https://shubhamojhaandassociates.com/articles/motor-accident-mact-rajasthan.html
+
+Home
+ ›
+ Legal Insights
+ ›
+ Motor Accident Claims in Rajasthan: MACT Proceedings and Compensation
+
+Personal Injury Law
+
+# Motor Accident Claims in Rajasthan: MACT Proceedings and Compensation
+
+By Shubham Ojha, BA LL.B., LL.M., ICWA (Foundation) | Advocate, Rajasthan High Court, Jodhpur
+ 
+ June 2026
+
+Road accidents are among the most common causes of personal injury litigation in India. The Motor Vehicles Act, 1988 (MVA) — substantially amended by the Motor Vehicles (Amendment) Act, 2019 — creates a specialised adjudicatory framework: Motor Accidents Claims Tribunals (MACTs). Every District in Rajasthan has at least one MACT, functioning under the jurisdiction of a District Judge or a designated Additional District Judge. The Tribunal has all the powers of a Civil Court for the purpose of trying a claim, and its proceedings are summary in nature — designed to deliver faster relief than regular civil litigation, though in practice, complex MACT matters can take several years.
+
+Who can file a claim — and against whom: A claim petition under Section 166 MVA can be filed by: (i) the injured person themselves; (ii) the owner of damaged property; (iii) the legal representatives of a person killed in an accident. The respondents are typically the driver of the offending vehicle, the registered owner of the vehicle, and the insurance company that issued the third-party insurance policy. Third-party insurance under Section 146 MVA is compulsory for every motor vehicle in India — an owner who allows a vehicle to be used without valid third-party insurance commits an offence. The insurer's liability is not unlimited; it is governed by the policy terms and the conditions of Section 149 MVA, but the insurer must first pay and then recover from the owner if there is a policy breach (the "pay and recover" principle settled in National Insurance Co. Ltd. v. Swaran Singh, 2004).
+
+The multiplier method for compensation: The Supreme Court in Sarla Verma v. Delhi Transport Corporation (2009) and the Constitution Bench in National Insurance Co. Ltd. v. Pranay Sethi (2017) established a uniform framework for computing compensation in fatal accident cases. The formula has three principal components: (1) Loss of dependency — annual income of the deceased (after deducting personal expenses, typically 1/3rd or 1/4th depending on number of dependants) multiplied by a "multiplier" based on the victim's age at the time of death. The multipliers — ranging from 18 (for a victim aged 15–20) down to 5 (for a victim aged 65+) — are set out in the Second Schedule to the MVA and have been reaffirmed by the Supreme Court. Notional annual income for a non-earning victim (e.g., a homemaker) was fixed at ₹15,000 per month by Pranay Sethi, with periodic enhancement for inflation. (2) Future prospects — an addition of 40% of annual income for victims below 40 years, 25% for those between 40 and 50, and 10% for those between 50 and 60 (as directed by Pranay Sethi). (3) Conventional heads — loss of estate (₹15,000), loss of consortium for each claimant (₹40,000), and funeral expenses (₹15,000) are fixed conventional amounts under Pranay Sethi.
+
+No-fault liability under Section 164 MVA (amended 2019): The 2019 amendment introduced Section 164, which provides for payment of compensation by the insurer on a "no-fault basis" — without the claimant having to prove negligence — at fixed amounts: ₹5 lakh for a death (reduced from what was previously available under Section 163A) and ₹2.5 lakh for grievous injury. This is in addition to the structured compensation available under Section 166. The no-fault compensation is payable within 30 days of receipt of the application; failure to pay within this period attracts interest. Section 164(3) provides that acceptance of no-fault compensation does not bar the claimant from claiming further compensation under Section 166 (structured claim), though any amount received under Section 164 is deducted from the final award.
+
+Hit-and-run accidents — the Solatium Scheme: Where a victim is killed or grievously injured by a motor vehicle whose driver and owner cannot be identified, the Solatium Scheme under Section 161 MVA (enhanced by the 2019 amendment) applies. The compensation for a hit-and-run death is ₹2 lakh and for grievous injury is ₹50,000, paid through the General Insurance Council. The scheme is administered at the district level and claims must be filed before the Claims Enquiry Officer appointed under the Scheme. This scheme is crucial in Rajasthan where highway fatalities involving unidentified trucks are not uncommon on NH-62, NH-25, and NH-58 passing through the state.
+
+Practical steps after an accident in Rajasthan: (1) Lodge an FIR immediately at the nearest police station under Section 173 BNSS — the FIR is critical evidence before the MACT. (2) Obtain a medico-legal case (MLC) report from the hospital and preserve all medical records, bills, and receipts. (3) Identify the vehicle registration number and obtain the insurance policy details — the insurer's name and policy number are ascertainable from the vehicle's RC book. (4) File the claim petition before the appropriate MACT (where the accident occurred, or where the claimant ordinarily resides, or where the vehicle is registered — Section 166(2) MVA gives the claimant this choice). (5) Apply for interim compensation under Section 140 MVA, which provides ₹50,000 (death) or ₹25,000 (permanent disablement) on a no-fault, no-contest basis as a preliminary relief. A lawyer experienced in MACT practice can significantly improve the outcome by correctly valuing the claim, producing necessary evidence, and cross-examining the insurer's witnesses on policy defences.
+
+A claimant unsure whether the Tribunal, the Sessions Court or the High Court is the right place to begin will find the Jodhpur forums listed in a note on choosing the forum.
+ 
+This article is for informational purposes only and does not constitute legal advice. For specific legal guidance on your matter, please consult a qualified advocate.
+
+Shubham Ojha & Associates
+ 
+Advocates, Rajasthan High Court, Jodhpur  ·  +91 70230 51275  ·  WhatsApp
+
+Related Articles
+
+Property Law
+ 
+Property Disputes in Rajasthan: Partition, Title and the Revenue Courts
+
+Criminal Law
+ 
+FIR Registration: Your Right Under Law and What to Do If Police Refuse
+
+Consumer Law
+ 
+How to File a Consumer Complaint Under the Consumer Protection Act 2019
 
 Bar Council of India Notice: This website is for informational purposes only and does not constitute legal advice. Visiting this website does not create an attorney-client relationship.
 
