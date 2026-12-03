@@ -563,21 +563,25 @@ Not the drafting. At the Jodhpur bench an appeal or a revision cannot be present
 
 ## Questions asked across the table at Ratanada
 
-The police station refuses to register my FIR. What is the next step?
+The police station refuses to register my FIR. What is the next step at Jodhpur?
  
-Section 173(4) BNSS sets the order: the substance of the information in writing, by post, to the Superintendent of Police. Only on that failing does an application go to the Magistrate, and under Section 175(3) it must be supported by an affidavit, which Section 156(3) of the old Code did not require. Unsworn applications come back from the counter.
+Section 173(4) BNSS sets the order. The substance of the information goes in writing, by post, to the Superintendent of Police, who must investigate or direct an investigation if it discloses a cognizable offence. Only on that failing does an application go to the Magistrate, and under Section 175(3) that application has to be supported by an affidavit, which the old Section 156(3) CrPC did not require. Affidavits are the commonest reason such applications are returned at the counter.
 
 Can the Sessions Court at Jodhpur quash an FIR?
  
-No. Section 528 belongs to the High Court alone. A Sessions Court can discharge an accused under Section 250 or Section 262 once the case is before it, which is a different remedy answering a different test.
+No. Section 528 BNSS keeps the inherent power with the High Court alone, so a quashing petition arising from a Jodhpur, Barmer, Pali, Jalore, Jaisalmer or Sirohi FIR is filed at the Jodhpur Bench of the Rajasthan High Court. A Sessions Court can discharge an accused under Section 250 or 262 BNSS once the case is before it, which is a different remedy with a different test.
 
 My case is at Jodhpur but I live outside Rajasthan. Must I attend every date?
  
-Personal appearance is dispensed with date by date, on application, and Section 530 BNSS now permits trials, inquiries and appellate proceedings in electronic mode. The dates courts rarely excuse are framing of charge, examination of the accused, and identification.
+Personal appearance is dispensed with on an application, date by date, and the discretion belongs to the trial court. Section 530 BNSS now permits trials, inquiries and appellate proceedings to be held in electronic mode, including the examination of witnesses. Dates on which the accused is examined or identified, and the date of framing of charge, are the ones courts rarely excuse.
 
-Is the case finished if the chargesheet came after ninety days?
+The chargesheet came after ninety days. Is the case finished?
  
-No. The delay does not end a prosecution; it opens a right to release on bail under Section 187(3), claimable only until the police report is filed. After that the matter is back to ordinary bail under Section 483.
+No. Delay in filing the police report does not end a prosecution. What the delay gives is a right to release on bail under Section 187(3) BNSS on expiry of sixty or ninety days of custody, depending on the offence, and that right has to be claimed before the report is filed. Once the chargesheet is on record the window is gone and the matter returns to ordinary bail under Section 483 BNSS.
+
+A Magistrate at Jodhpur convicted me. Where does the appeal go?
+ 
+To the Court of Session at Jodhpur, under Section 415(3) BNSS. An appeal reaches the High Court under Section 415(2) where the conviction is by a Sessions Judge or an Additional Sessions Judge, or where any person convicted at the same trial was sentenced to more than seven years. The certified copy of the judgment has to be on the file before the appeal is presented, and obtaining it usually takes longer than drafting the appeal.
 
 The FIR names me but I was never arrested. Is there anything to do now?
  
@@ -1569,7 +1573,7 @@ Bar Council of India Notice: This website is for informational purposes only and
 
 ---
 
-# जोधपुर में ज़मानत की प्रक्रिया | शुभम ओझा एवं एसोसिएट्स, अधिवक्ता
+# जोधपुर में ज़मानत: सेशन कोर्ट से हाईकोर्ट तक | शुभम ओझा, अधिवक्ता
 URL: https://shubhamojhaandassociates.com/jodhpur-jamanat-prakriya-hi.html
 
 होम›कार्यक्षेत्र›जोधपुर में ज़मानत की प्रक्रिया
@@ -1644,19 +1648,19 @@ FIR संख्या और सम्बन्धित पुलिस था
 
 सेशन कोर्ट ने ज़मानत ख़ारिज कर दी — क्या अब हाईकोर्ट में कोई गुंजाइश नहीं?
  
-ऐसा नहीं है। सेशन का इनकार एक पड़ाव है, अंत नहीं। उच्च न्यायालय धारा 483 BNSS के अंतर्गत मामले को नए सिरे से देखता है, और parity, बदली हुई परिस्थितियाँ या जाँच पूरी हो जाना — ये आधार सेशन के इनकार के बाद भी प्रायः सफल होते हैं।
+ऐसा नहीं है। सेशन का इनकार एक पड़ाव है, अंत नहीं। उच्च न्यायालय धारा 483 BNSS के अंतर्गत मामले को नए सिरे से देखता है, और parity, बदली हुई परिस्थितियाँ या जाँच पूरी हो जाना — ये आधार सेशन के इनकार के बाद भी प्रायः सफल होते हैं। उच्च न्यायालय यह अपेक्षा रखता है कि आप स्पष्ट बताएँ कि सेशन न्यायाधीश ने क्या माना और वह तर्क क्यों नहीं टिकता।
 
 क्या FIR दर्ज होने से पहले भी अग्रिम ज़मानत माँगी जा सकती है?
  
-हाँ। गुरबख़्श सिंह सिब्बिया के बाद FIR का दर्ज होना पूर्व-शर्त नहीं है — गिरफ़्तारी की ठोस आशंका पर्याप्त है, बशर्ते आवेदन यह दिखा सके कि आशंका वास्तविक है, कल्पना नहीं।
+हाँ। गुरबख़्श सिंह सिब्बिया बनाम पंजाब राज्य के बाद FIR का दर्ज होना पूर्व-शर्त नहीं है — गिरफ़्तारी की ठोस आशंका पर्याप्त है। पर आवेदन में यह दिखाना होता है कि आशंका वास्तविक है, कल्पना नहीं। जोधपुर बेंच में धारा 35 BNSS का नोटिस या लिखित परिवाद की प्रति साथ लगी हो तो आवेदन कहीं मज़बूत खड़ा होता है।
 
-60 या 90 दिन में चालान नहीं आया — अब क्या?
+60 या 90 दिन में चालान (chargesheet) नहीं आया — अब क्या करें?
  
-तुरंत धारा 187(3) BNSS के अंतर्गत डिफ़ॉल्ट ज़मानत का आवेदन दीजिए। यह अक्षुण्ण अधिकार है, पर केवल तब तक जब तक चालान दाखिल न हो जाए। आवेदन देना पड़ता है, और समय पर — अदालत यह अपने आप नहीं देती।
+तुरंत धारा 187(3) BNSS के अंतर्गत डिफ़ॉल्ट ज़मानत का आवेदन दीजिए। अपराध के अनुसार 60 या 90 दिन बीतने पर यह अक्षुण्ण अधिकार बन जाता है — पर केवल तब तक, जब तक चालान दाखिल न हो जाए। आवेदन देना पड़ता है, और समय पर देना पड़ता है; अदालत यह अपने आप नहीं देती।
 
-SC/ST एक्ट में विशेष न्यायालय ने इनकार कर दिया — नियमित ज़मानत अर्ज़ी लगेगी?
+SC/ST एक्ट के मामले में विशेष न्यायालय ने ज़मानत से इनकार कर दिया — क्या नियमित ज़मानत अर्ज़ी लगेगी?
  
-नहीं। उपाय अत्याचार निवारण अधिनियम की धारा 14A(2) की अपील है, धारा 483 BNSS का आवेदन नहीं, और उस पर 90 दिन की परिसीमा है (अधिकतम 180 दिन)। यह इस क्षेत्र की सबसे आम और सबसे महँगी चूक है।
+नहीं। विशेष न्यायालय के इनकार के विरुद्ध उपाय अत्याचार निवारण अधिनियम की धारा 14A(2) की अपील है, धारा 483 BNSS का आवेदन नहीं, और उस पर 90 दिन की परिसीमा लगती है (अधिकतम 180 दिन)। यह इस क्षेत्र की सबसे आम और सबसे महँगी चूक है, क्योंकि ग़लत अर्ज़ी लंबित रहते-रहते अपील की परिसीमा निकल जाती है।
 
 जोधपुर में ज़मानत का वकील: पहली मुलाकात में क्या पूछें? (Jodhpur me jamanat ka vakil)
  
