@@ -1,5 +1,6 @@
 /* Rajasthan High Court cause-list search - client. No framework, no network calls except
-   same-origin JSON. Party names are rendered here only, from data/ (never as static pages). */
+   same-origin JSON (+ the deferred Google tag in the page head, 05-Dec-2026: usage counts by category only,
+   never the text typed). Party names are rendered here only, from data/ (never as static pages). */
 (function () {
   'use strict';
   var CONFIRM = 'always confirm on hcraj.nic.in';
@@ -152,6 +153,19 @@
   function todayIso() { return istNow().toISOString().slice(0, 10); }
   var BOOT = window.__boot || {}, HI = /^hi/.test(body.getAttribute('data-lang') || '');
   function T(en, hi) { return HI ? hi : en; }
+  // ---- usage counting (05-Dec-2026). Google receives CATEGORIES ONLY - never the words, names, case numbers or CNR
+  // typed, never a board's court name; the page address it sees is scrubbed in the page head (no #q= / ?q=). ----
+  function track(name, p) { try { if (typeof window.gtag === 'function') window.gtag('event', name, p || {}); } catch (e) { /* counting must never break the page */ } }
+  function bucket(n) { return n <= 0 ? '0' : n === 1 ? '1' : n <= 5 ? '2-5' : n <= 20 ? '6-20' : n <= 100 ? '21-100' : '100+'; }
+  D.addEventListener('click', function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null, h, u, src = location.pathname;
+    if (!a) return;
+    h = a.getAttribute('href') || '';
+    // (no call / chat links on the tool by design - BCI Rule 36 - so only the way through to the firm's own pages is counted)
+    try { u = new URL(h, location.href); } catch (e) { return; }
+    if (u.hostname === location.hostname && u.pathname.indexOf('/rhc-causelist/') !== 0) track('cl_to_firm', { target_path: u.pathname, source_page: src });
+    else if (/(^|\.)hcraj\.nic\.in$/.test(u.hostname)) track('cl_to_court_site', { source_page: src });
+  }, true);
   // ---- offline copy: the service worker marks a SAVED answer with the time it was saved ----
   var offAt = BOOT.off || 0, staleMsg = '';
   function paintStale() {
@@ -240,7 +254,7 @@
   var form = $('f'), qIn = $('q'), whenSel = $('when'), dateIn = $('date'), seatSel = $('seat'), out = $('res'), state = $('state'), countEl = $('count');
   var PAGE = 50;
   var PH0 = out.innerHTML, cnShards = {}, cnrCtx = null;      // PH0 = the picture guide shown before a search
-  var boardOn = false, backY = null, lastHash = location.hash;
+  var boardOn = false, backY = null, lastHash = location.hash, trackT = 0, lastSig = '';
   function hp() {                    // #q=..&b=..&h=..&d=..&seat=..  ->  {q, b, h, d, seat}
     var o = {};
     location.hash.replace(/^#/, '').split('&').forEach(function (kv) {
@@ -289,7 +303,8 @@
     return h;
   }
 
-  // ---- My list: saved cases and names. Kept in THIS browser only (localStorage); nothing is sent anywhere. ----
+  // ---- My list: saved cases and names. Kept in THIS browser only (localStorage); the saved items are never sent anywhere
+  //      (since 05-Dec-2026 only the fact 'a case / a name was added or removed' is counted, see track()). ----
   var MYK = 'rhc_my_v1', MYMAX = { c: 40, a: 15 }, myBox = $('my'), myOpen = false, myRun = 0;
   function myLoad() { try { var j = JSON.parse(localStorage.getItem(MYK) || '{}') || {}; return { c: j.c || [], a: j.a || [] }; } catch (e) { return { c: [], a: [] }; } }
   function myStore() { try { localStorage.setItem(MYK, JSON.stringify(MY)); } catch (e) { /* private mode: kept until the page closes */ } }
@@ -399,6 +414,7 @@
       if (had) MY[kind] = MY[kind].filter(function (x) { return x.k !== k; });
       else if (MY[kind].length >= MYMAX[kind]) { b.textContent = T('My list is full (' + MYMAX[kind] + ')', 'मेरी सूची भर गई है (' + MYMAX[kind] + ')'); return; }
       else MY[kind].unshift({ k: k, l: b.getAttribute('data-l') });
+      track('cl_mylist', { action: had ? 'remove' : 'add', item_type: kind === 'c' ? 'case' : 'name' });
       myStore(); syncSv(); myRefresh();
       return;
     }
@@ -655,7 +671,7 @@
   function run(live, keep) {
     var raw = qIn.value.trim(), my = ++runId;
     window.__runId = my;
-    clearTimeout(fuzzT);
+    clearTimeout(fuzzT); clearTimeout(trackT);
     boardOn = false;
     if (!keep) backY = null;
     if (!meta) { show('', 'Loading today’s list…'); pending = true; return; }
@@ -669,7 +685,7 @@
         show('', 'Looking up CNR…');
         cnrLookup(cnr).then(function (rec) {
           if (my !== runId) return;
-          if (!rec) { cnrMiss(cnr); window.__searchDone = my; return; }
+          if (!rec) { cnrMiss(cnr); window.__searchDone = my; countSearch('cnr', 0, 'cnr', live, raw); return; }
           cnrCtx = rec; run(live);
         }, function () {
           if (my !== runId) return;
@@ -766,6 +782,8 @@
       if (my !== runId) return;
       ms = Math.round(performance.now() - t0); window.__lastSearchMs = ms;
       paint(true);
+      if (!keep) countSearch(cm ? 'cnr' : q.kind, Math.max(dates.reduce(function (n, d) { return n + (parts[d] && parts[d].hits ? parts[d].hits.length : 0); }, 0), card && card.length ? card.length : 0),
+        sc.all ? 'all_dates' : sc.one ? 'one_date' : sc.range ? 'range' : 'default', live, raw + '|' + whenSel.value + '|' + seat);
       restoreY();
       window.__keyMs = Math.round(performance.now() - keyAt);
       window.__searchDone = my;
@@ -926,6 +944,17 @@
       })();
     }, function () { if (my === runId) fail('Published data is not available to us right now — ' + CONFIRM); });
   }
+  // one 'cl_search' per settled search: typing is debounced 2.5 s; the same search twice in a row counts once.
+  // sig (what was typed) stays in this page's memory for the de-duplication only - it is NEVER sent.
+  function countSearch(kind, n, scopeName, live, sig) {
+    var my = runId;
+    clearTimeout(trackT);
+    trackT = setTimeout(function () {
+      if (my !== runId || sig === lastSig) return;
+      lastSig = sig;
+      track('cl_search', { search_kind: kind, results: bucket(n), found: n > 0 ? 'yes' : 'no', date_scope: scopeName, seat: seatSel.value || 'both', ui_lang: HI ? 'hi' : 'en' });
+    }, live ? 2500 : 300);
+  }
   // ---- court board: every item of one court for one date, in the order printed (names as in the day file: redaction applies) ----
   function board(bk, hl, auto) {
     var m = /^(\d{4}-\d\d-\d\d)\.(jdp|jp)\.(.+)$/.exec(bk || ''), my = ++runId, today = todayIso();
@@ -933,6 +962,7 @@
     window.__runId = my; clearTimeout(fuzzT); boardOn = true; printAll = null;
     function fail(t) { show(back + '<div class="held nf">' + t + '</div>', ''); window.__searchDone = my; }
     if (!m) { fail('This board link is not complete — ' + CONFIRM); return; }
+    track('cl_board', { seat: m[2], opened_from: auto ? 'link' : 'tap', ui_lang: HI ? 'hi' : 'en' });
     var iso = m[1], seat = m[2], n = m[3];
     if (!meta.days[iso]) {
       fail(meta.dates.indexOf(iso) >= 0 ? '<b>The full list for ' + dmy(iso) + ' is not shown on this site</b>It is in our database, but full lists here cover the last ' + meta.site_days + ' days. Search by case number with “All dates” to see the court and item — ' + CONFIRM + HI_CONFIRM :
