@@ -8,6 +8,12 @@
      (page_location and page_referrer are scrubbed; app.js events carry categories only); no Google signals / ad personalisation. -->
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+/* GA_SEARCH_STRIP: GA4 'site search' reads ?q= / ?s= / ?search= / ?query= / ?keyword= straight from the address bar and would send
+   a typed name as search_term. Move ?q= into #q= (app.js reads it there - same behaviour) and drop the others before gtag.js loads. */
+(function(){try{var L=location,sp=new URLSearchParams(L.search),K=['q','s','search','query','keyword'],hit=false,q=sp.get('q');
+K.forEach(function(k){if(sp.has(k)){sp.delete(k);hit=true;}});
+if(hit){var h=L.hash;if(q!==null&&!/(^#|&)q=/.test(h))h='#q='+encodeURIComponent(q)+(h&&h!=='#'?'&'+h.replace(/^#/,''):'');
+var rest=sp.toString();history.replaceState(history.state,'',L.pathname+(rest?'?'+rest:'')+h);}}catch(e){}})();
 (function(){var L=location,P=L.origin+L.pathname,R=(document.referrer||'').split(/[?#]/)[0];
 gtag('js',new Date());
 gtag('set',{page_location:P,page_referrer:R,content_group:'rhc-causelist',allow_google_signals:false,allow_ad_personalization_signals:false});
